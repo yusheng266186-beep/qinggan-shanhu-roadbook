@@ -1,0 +1,306 @@
+{
+  "image_count": 57,
+  "places": [
+    {
+      "id": "tfu",
+      "name": "成都天府国际机场 TFU",
+      "category": "transport",
+      "gallery": [
+        "tfu-1",
+        "tfu-2"
+      ],
+      "notice": ""
+    },
+    {
+      "id": "lhw",
+      "name": "兰州中川国际机场 LHW",
+      "category": "transport",
+      "gallery": [
+        "lhw-1",
+        "lhw-2"
+      ],
+      "notice": ""
+    },
+    {
+      "id": "zhongshan",
+      "name": "中山桥南侧步行入口",
+      "category": "sight",
+      "gallery": [
+        "lanzhou",
+        "lanzhou-second"
+      ],
+      "notice": ""
+    },
+    {
+      "id": "labrang",
+      "name": "拉卜楞寺游客接待处",
+      "category": "sight",
+      "gallery": [
+        "labrang",
+        "temple-detail"
+      ],
+      "notice": ""
+    },
+    {
+      "id": "ganjia",
+      "name": "甘加草原公共道路许可停车点",
+      "category": "sight",
+      "gallery": [
+        "ganjia",
+        "ganjia-second"
+      ],
+      "notice": ""
+    },
+    {
+      "id": "longwu",
+      "name": "隆务寺接待入口",
+      "category": "sight",
+      "gallery": [
+        "longwu",
+        "longwu-second"
+      ],
+      "notice": ""
+    },
+    {
+      "id": "museum",
+      "name": "青海藏文化博物院",
+      "category": "sight",
+      "gallery": [
+        "museum",
+        "museum-second"
+      ],
+      "notice": ""
+    },
+    {
+      "id": "erlangjian",
+      "name": "青海湖二郎剑景区游客中心",
+      "category": "sight",
+      "gallery": [
+        "hero",
+        "hero-second"
+      ],
+      "notice": ""
+    },
+    {
+      "id": "heimahe",
+      "name": "黑马河镇",
+      "category": "stay",
+      "gallery": [
+        "heimahe",
+        "heimahe-second"
+      ],
+      "notice": "以下是已核实的所在城市景观，非具体酒店外观或房型；设施请看酒店资料核对。"
+    },
+    {
+      "id": "chaka",
+      "name": "茶卡盐湖景区游客中心",
+      "category": "sight",
+      "gallery": [
+        "chaka",
+        "chaka-second"
+      ],
+      "notice": ""
+    },
+    {
+      "id": "riyue",
+      "name": "日月山景区游客中心",
+      "category": "sight",
+      "gallery": [
+        "riyue",
+        "riyue-second"
+      ],
+      "notice": ""
+    },
+    {
+      "id": "xnn",
+      "name": "西宁曹家堡国际机场 XNN",
+      "category": "transport",
+      "gallery": [
+        "xnn-1",
+        "xnn-2"
+      ],
+      "notice": ""
+    },
+    {
+      "id": "lanzhou-stay",
+      "name": "兰州中山桥/西关住宿片区",
+      "category": "stay",
+      "gallery": [
+        "lanzhou",
+        "lanzhou-second"
+      ],
+      "notice": "以下是已核实的所在城市景观，非具体酒店外观或房型；设施请看酒店资料核对。"
+    },
+    {
+      "id": "xiahe-stay",
+      "name": "夏河拉卜楞镇住宿片区",
+      "category": "stay",
+      "gallery": [
+        "labrang",
+        "temple-detail"
+      ],
+      "notice": "以下是已核实的所在城市景观，非具体酒店外观或房型；设施请看酒店资料核对。"
+    },
+    {
+      "id": "tongren-stay",
+      "name": "同仁迎宾大道住宿片区",
+      "category": "stay",
+      "gallery": [
+        "longwu",
+        "longwu-second"
+      ],
+      "notice": "以下是已核实的所在城市景观，非具体酒店外观或房型；设施请看酒店资料核对。"
+    },
+    {
+      "id": "xining-stay",
+      "name": "西宁大十字住宿片区",
+      "category": "stay",
+      "gallery": [
+        "xining",
+        "xining-second"
+      ],
+      "notice": "以下是已核实的所在城市景观，非具体酒店外观或房型；设施请看酒店资料核对。"
+    },
+    {
+      "id": "nanguan",
+      "name": "南关民族风味一条街",
+      "category": "food",
+      "gallery": [
+        "noodles",
+        "handgrab"
+      ],
+      "notice": "以下为当地菜式或片区景观参考，不代表某店当天出品。"
+    },
+    {
+      "id": "tibetan-food",
+      "name": "珠穆朗玛音乐藏餐吧",
+      "category": "food",
+      "gallery": [
+        "tibetan",
+        "juema"
+      ],
+      "notice": "以下为当地菜式或片区景观参考，不代表某店当天出品。"
+    },
+    {
+      "id": "tongren-food",
+      "name": "隆务老城德合隆路餐饮片区",
+      "category": "food",
+      "gallery": [
+        "mianpian",
+        "handgrab"
+      ],
+      "notice": "以下为当地菜式或片区景观参考，不代表某店当天出品。"
+    },
+    {
+      "id": "xining-food",
+      "name": "莫家街与大十字餐饮片区",
+      "category": "food",
+      "gallery": [
+        "niangpi",
+        "tianpei"
+      ],
+      "notice": "以下为当地菜式或片区景观参考，不代表某店当天出品。"
+    },
+    {
+      "id": "chaka-food",
+      "name": "茶卡镇餐饮片区",
+      "category": "food",
+      "gallery": [
+        "handgrab",
+        "mianpian"
+      ],
+      "notice": "以下为当地菜式或片区景观参考，不代表某店当天出品。"
+    },
+    {
+      "id": "linxia",
+      "name": "临夏市中心住宿片区（保守变体）",
+      "category": "stay",
+      "gallery": [
+        "linxia-1",
+        "linxia-2"
+      ],
+      "notice": "以下是已核实的所在城市景观，非具体酒店外观或房型；设施请看酒店资料核对。"
+    },
+    {
+      "id": "huanghe-mother",
+      "name": "黄河母亲雕塑",
+      "category": "sight",
+      "gallery": [
+        "mother-1",
+        "mother-2"
+      ],
+      "notice": ""
+    },
+    {
+      "id": "baita-park",
+      "name": "白塔山公园近处台地",
+      "category": "sight",
+      "gallery": [
+        "baita-2",
+        "baita-1"
+      ],
+      "notice": "第1幅是低层牌楼；第2幅是较高处白塔的景观参考。本次短行只走低处台地，不要求登至塔旁。"
+    },
+    {
+      "id": "gansu-museum",
+      "name": "甘肃省博物馆",
+      "category": "sight",
+      "gallery": [
+        "gansu-museum-1",
+        "gansu-museum-2"
+      ],
+      "notice": ""
+    },
+    {
+      "id": "sangke-wetland",
+      "name": "桑科湿地与草原开放步道",
+      "category": "sight",
+      "gallery": [
+        "sangke",
+        "sangke-second"
+      ],
+      "notice": ""
+    },
+    {
+      "id": "wutun-lower",
+      "name": "吾屯下寺与吾屯村",
+      "category": "sight",
+      "gallery": [
+        "wutun-1",
+        "wutun-2"
+      ],
+      "notice": ""
+    },
+    {
+      "id": "qinghai-prov-museum",
+      "name": "青海省博物馆",
+      "category": "sight",
+      "gallery": [
+        "qinghai-museum-1",
+        "qinghai-museum-2"
+      ],
+      "notice": ""
+    },
+    {
+      "id": "shuijingxiang",
+      "name": "水井巷·巷中井",
+      "category": "sight",
+      "gallery": [
+        "shuijing-1",
+        "shuijing-2"
+      ],
+      "notice": ""
+    },
+    {
+      "id": "heimahe-view",
+      "name": "黑马河景区正规观景点",
+      "category": "sight",
+      "gallery": [
+        "heimahe",
+        "heimahe-second"
+      ],
+      "notice": ""
+    }
+  ],
+  "same_reference_warnings": []
+}

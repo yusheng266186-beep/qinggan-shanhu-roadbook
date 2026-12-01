@@ -1,0 +1,1564 @@
+{
+  "version": 1,
+  "checked_at": "2026-11-24",
+  "notice": "地点图文为路线编辑资料；未更改8天7晚主线、酒店候选或原预算。补充停留只在明示时间窗内替换，不能全部叠加。image_plan不是已完成图集，周边景观与真实入口须分开标注。",
+  "place_details": [
+    {
+      "place_id": "tfu",
+      "short_name": "天府机场",
+      "group": "成都",
+      "intro": "成都天府国际机场是本次四川端的航空门户，机场代码TFU。它与成都双流CTU是两处机场，接送地址不可混用。",
+      "why": "自贡两端整车接送直接落航站楼，省去搬箱换乘。D1去兰州、D8从西宁回来使用同一机场更便于签接送合同。",
+      "onsite": "T1/T2和出发/到达层按真实票面及航司推送核验。出境大厅、铁路站或CTU的照片均不能替代本次登机入口。",
+      "visit_duration": "出发前至少2小时到航站楼；到达提行李预留约1小时",
+      "entry": "TFU票面指定航站楼出发层；返程约定到达出口外合法接车区。",
+      "image_plan": [
+        {
+          "subject": "成都天府国际机场航站区",
+          "view": "TFU实际航站楼外观与标识",
+          "asset_id": null,
+          "caption": "TFU实际航站楼外观与标识；需对应实拍后重绘",
+          "status": "reference_required"
+        },
+        {
+          "subject": "成都天府国际机场航站区",
+          "view": "TFU陆侧交通接驳标识，避免虚构登机口",
+          "asset_id": null,
+          "caption": "TFU陆侧交通接驳标识，避免虚构登机口；需独立实拍后重绘",
+          "status": "reference_required"
+        }
+      ],
+      "source_urls": [
+        "https://www.cdairport.com/"
+      ]
+    },
+    {
+      "place_id": "lhw",
+      "short_name": "中川机场",
+      "group": "兰州",
+      "intro": "兰州中川国际机场是D1抵达点，机场代码LHW。落地后还需车行进入兰州市区，不能把落地时间当成开始游览的时间。",
+      "why": "先落在海拔较低的兰州过一晚，再于D2进夏河。接机车连同行李直送酒店，适合6人合同行动。",
+      "onsite": "先取齐托运行李再联系司机，核对当日航站楼与出口。市区车程约1–1.5小时是规划估算，晚到便取消黄河散步。",
+      "visit_duration": "落地至出发约45–60分钟；进城另留1–1.5小时",
+      "entry": "LHW实际到达航站楼指定出口与停车接车区。",
+      "image_plan": [
+        {
+          "subject": "兰州中川国际机场到达区",
+          "view": "LHW实际航站楼外立面与名称",
+          "asset_id": null,
+          "caption": "LHW实际航站楼外立面与名称；需对应实拍后重绘",
+          "status": "reference_required"
+        },
+        {
+          "subject": "兰州中川国际机场到达区",
+          "view": "同一机场合法接车区/接驳指示实拍",
+          "asset_id": null,
+          "caption": "同一机场合法接车区/接驳指示实拍；需独立实拍后重绘",
+          "status": "reference_required"
+        }
+      ],
+      "source_urls": [
+        "https://jtys.gansu.gov.cn/jtys/c115625/202503/174094965/files/4b9bc73ee54e464ba68328cf5888a8d6.pdf"
+      ],
+      "source_note": "甘肃省交通运输厅转载省民航机场集团的2025年T3投运提示；未来航站楼与接机出口仍按真实票面核验。"
+    },
+    {
+      "place_id": "zhongshan",
+      "short_name": "中山桥",
+      "group": "兰州",
+      "intro": "中山桥跨在兰州市区黄河两岸，钢桁架与铆钉是容易辨认的细节。南侧步道可把河流、铁桥与北岸山体放进同一个视野。",
+      "why": "D1晚餐后只留40–60分钟平路散步，不再叠加登山或坐船。入住西关片区后到这里方便，疲惫时也容易取消。",
+      "onsite": "车停许可停车处后步行到南侧，不在桥上接送人。遇河道警戒、暴雨或全团疲惫直接回酒店。",
+      "visit_duration": "40–60分钟",
+      "entry": "兰州市城关区中山桥南侧临河步道入口。",
+      "image_plan": [
+        {
+          "subject": "兰州中山桥",
+          "view": "从黄河南岸看钢桥与白塔山的宽幅",
+          "asset_id": "lanzhou",
+          "caption": "从黄河南岸看钢桥与白塔山的宽幅；据实拍生成",
+          "status": "existing_generated",
+          "source_url": "https://xgs.newgscloud.com/pages/2024/09/14/c6e038dc05fc4ef6a2ba16b98d5cae2d.html"
+        },
+        {
+          "subject": "兰州中山桥",
+          "view": "铁桥钢桁架与河面近景；必须来自中山桥另一独立视角",
+          "asset_id": "lanzhou-second",
+          "caption": "铁桥钢桁架与河面近景；必须来自中山桥另一独立视角；需独立实拍后重绘",
+          "status": "generation_pending"
+        }
+      ],
+      "source_urls": [
+        "https://wglj.linxia.gov.cn/wlj/zmhd/HDJL/art/2026/art_d607ffe15a154e5481eaa1e48c0bf579.html"
+      ]
+    },
+    {
+      "place_id": "labrang",
+      "short_name": "拉卜楞寺",
+      "group": "夏河",
+      "intro": "拉卜楞寺位于夏河拉卜楞镇，是由多处殿堂、院落和转经空间组成的寺院群。外围山谷全景与转经廊木色、经筒是两种不同看法。",
+      "why": "它是D2唯一主要文化游览，午餐后慢看约2小时。初到近3000米的夏河，不爬高处观景台，把休息留给首个高原夜。",
+      "onsite": "先在游客接待处核对当日开放殿堂与导览批次，再买所需票种。殿内拍摄与通行听从现场，转经不挡礼拜者。",
+      "visit_duration": "约2小时，可缩为外围慢走1小时",
+      "entry": "夏河县拉卜楞镇拉卜楞寺景区游客接待处。",
+      "image_plan": [
+        {
+          "subject": "拉卜楞寺",
+          "view": "寺院群与夏河山谷真实全景",
+          "asset_id": "labrang",
+          "caption": "寺院群与夏河山谷真实全景；据实拍生成",
+          "status": "existing_generated",
+          "source_url": "https://www.xiahe.gov.cn/info/1160/5088.htm"
+        },
+        {
+          "subject": "拉卜楞寺",
+          "view": "拉卜楞寺转经廊/经筒独立近景，不能借用隆务或其他寺院",
+          "asset_id": null,
+          "caption": "拉卜楞寺转经廊/经筒独立近景，不能借用隆务或其他寺院；需独立实拍后重绘",
+          "status": "reference_required"
+        }
+      ],
+      "source_urls": [
+        "https://you.ctrip.com/sight/xiahe2792/15540.html"
+      ]
+    },
+    {
+      "place_id": "ganjia",
+      "short_name": "甘加草原",
+      "group": "夏河",
+      "intro": "甘加在夏河县城西北方向，草甸、村落与远处崖壁共同构成景观。这里平均海拔约3300米，不是高原不适后的低处休息点。",
+      "why": "D3给草原半天，午后直接去同仁。主线只在确认开放的公共道路许可停车点远观，避免为收费区深入游览打乱16:30入住目标。",
+      "onsite": "司机前晚确定实际可停车点与跨省道路；“甘加镇”定位不能保证停车合法。白石崖、溶洞、牧场与收费区不因位于沿线就可自行进入。",
+      "visit_duration": "沿线合计1.5–2小时，单点15–25分钟",
+      "entry": "甘加镇沿线由司机核实的合法开放停车处；出发前补具体定位。",
+      "image_plan": [
+        {
+          "subject": "甘加草原",
+          "view": "同主体草甸、村落与远山宽幅",
+          "asset_id": "ganjia",
+          "caption": "同主体草甸、村落与远山宽幅；据实拍生成",
+          "status": "existing_generated",
+          "source_url": "https://www.tibet.cn/cn/news/zcdt/202308/t20230822_7471185.html"
+        },
+        {
+          "subject": "甘加草原",
+          "view": "甘加另一独立道路许可观景角度，保留白石崖实际相对位置",
+          "asset_id": "ganjia-second",
+          "caption": "甘加另一独立道路许可观景角度，保留白石崖实际相对位置；需独立实拍后重绘",
+          "status": "generation_pending"
+        }
+      ],
+      "source_urls": [
+        "https://www.xiahe.gov.cn/info/1133/36531.htm",
+        "https://www.xiahe.gov.cn/info/1141/3015.htm"
+      ]
+    },
+    {
+      "place_id": "longwu",
+      "short_name": "隆务寺",
+      "group": "同仁",
+      "intro": "隆务寺在同仁隆务老城，是观察热贡寺院建筑与街巷关系的主站。黄墙、彩檐和门庭细部适合与夏河的大景形成对照。",
+      "why": "D3傍晚只看外围，D4上午再决定进入开放殿堂。只安排一座主要寺院，午前离开同仁，下午回西宁休息。",
+      "onsite": "接待处先问开放殿堂、票务和仪轨安排；未开放就只走许可外围。酒店在迎宾大道，往返需要车接，不能当成楼下步行。",
+      "visit_duration": "外围30–45分钟；正式游览1–1.5小时",
+      "entry": "同仁市隆务镇德合隆南路隆务寺接待入口。",
+      "image_plan": [
+        {
+          "subject": "同仁隆务寺",
+          "view": "隆务寺彩檐黄墙与门庭",
+          "asset_id": "longwu",
+          "caption": "隆务寺彩檐黄墙与门庭；据实拍生成",
+          "status": "existing_generated",
+          "source_url": "https://www.tibetcul.com/zhuanti/whzt/42537.html"
+        },
+        {
+          "subject": "同仁隆务寺",
+          "view": "同一寺院门外街巷与入口独立实拍；殿内须有拍摄许可",
+          "asset_id": "longwu-second",
+          "caption": "同一寺院门外街巷与入口独立实拍；殿内须有拍摄许可；需独立实拍后重绘",
+          "status": "generation_pending"
+        }
+      ],
+      "source_urls": [
+        "https://you.ctrip.com/sight/tongren895/67806.html"
+      ]
+    },
+    {
+      "place_id": "museum",
+      "short_name": "藏文化博物院",
+      "group": "西宁",
+      "intro": "青海藏文化博物院在西宁城北生物园区，以藏文化与藏医药等展陈见长。南馆与北馆、基础展与特展并非同一票种。",
+      "why": "作为D7早返西宁的室内替换，与日月山二选一。文化主题比继续加一座寺院更有区别，保留2.5–3小时才值得进馆。",
+      "onsite": "需前一天核开放、票种和末次入场，不能照搬省博物馆的周一规则。若14:00前无法入馆，改休息而不是赶闭馆。",
+      "visit_duration": "2.5–3小时",
+      "entry": "西宁市城北区生物科技产业园区经二路36号，核对青海藏文化博物院。",
+      "image_plan": [
+        {
+          "subject": "青海藏文化博物院",
+          "view": "确为该院的建筑与馆名",
+          "asset_id": "museum",
+          "caption": "确为该院的建筑与馆名；需对应实拍后重绘",
+          "status": "generation_pending"
+        },
+        {
+          "subject": "青海藏文化博物院",
+          "view": "获准拍摄的藏文化展陈/长卷细节；不得使用青海省博物馆替代",
+          "asset_id": "museum-second",
+          "caption": "获准拍摄的藏文化展陈/长卷细节；不得使用青海省博物馆替代；需独立实拍后重绘",
+          "status": "generation_pending"
+        }
+      ],
+      "source_urls": [
+        "https://www.museumschina.cn/museums/details?id=202208231356330308",
+        "https://www.qhnews.com/newscenter/system/2025/04/30/030387564.shtml"
+      ]
+    },
+    {
+      "place_id": "erlangjian",
+      "short_name": "二郎剑",
+      "group": "青海湖",
+      "intro": "二郎剑是青海湖南岸的正规游览入口，可沿开放步道看湖岸与不同层次的蓝色水面。它与黑马河镇的日出观景点承担不同任务。",
+      "why": "D5中午到达，吃饭后留2–2.5小时轻看湖。下午继续去黑马河连住，既有正规入口也不过度增加湖边项目。",
+      "onsite": "在游客中心区分门票、景交和船票，是否买船票由天气和体力决定。游览只走开放范围，不从牧场或野入口下湖。",
+      "visit_duration": "约2–2.5小时；风大可缩为1小时",
+      "entry": "青海湖二郎剑景区游客中心正规入园口。",
+      "image_plan": [
+        {
+          "subject": "青海湖二郎剑景区",
+          "view": "二郎剑实际湖岸与开放步道，不用泛青海湖照片冒充入口",
+          "asset_id": null,
+          "caption": "二郎剑实际湖岸与开放步道，不用泛青海湖照片冒充入口；需对应实拍后重绘",
+          "status": "reference_required"
+        },
+        {
+          "subject": "青海湖二郎剑景区",
+          "view": "二郎剑游客中心或景区方向指示独立角度",
+          "asset_id": null,
+          "caption": "二郎剑游客中心或景区方向指示独立角度；需独立实拍后重绘",
+          "status": "reference_required"
+        }
+      ],
+      "source_urls": [
+        "https://www.qhnews.com/newscenter/system/2026/08/30/030603663.shtml",
+        "https://jtyst.qinghai.gov.cn/jtyst/2023-04/07/article_2023040716250491156.html"
+      ]
+    },
+    {
+      "place_id": "heimahe",
+      "short_name": "黑马河镇",
+      "group": "青海湖",
+      "intro": "黑马河镇位于青海湖西南岸，是本线两晚住宿与去茶卡的出发基地。镇上酒店、湖岸观景点和日出接送地点不是一个地址。",
+      "why": "D5、D6同一家酒店连住，茶卡当日往返不搬箱。相比住江西沟，去茶卡往返更短，日出也能按体力自愿参加。",
+      "onsite": "主候选旺湖酒店需核独卫、热水、取暖与退改；不能只凭“湖景”名称订房。日出由司机确认正规开放观景点，不自行走到野湖岸。",
+      "visit_duration": "连续2晚；镇上补给20–30分钟",
+      "entry": "黑马河镇已确认酒店；本线候选旺湖酒店黑马河镇店，实际门牌以订单为准。",
+      "image_plan": [
+        {
+          "subject": "黑马河镇及其湖岸关系",
+          "view": "黑马河实景日出仅作周边景观参考",
+          "asset_id": "heimahe",
+          "caption": "黑马河实景日出仅作周边景观参考；据实拍生成",
+          "status": "existing_generated",
+          "source_url": "https://www.qhnews.com/qhly/system/2025/06/06/030405372.shtml"
+        },
+        {
+          "subject": "黑马河镇及其湖岸关系",
+          "view": "黑马河镇道路与实际候选酒店外观，不能拿日出图当房间视野",
+          "asset_id": null,
+          "caption": "黑马河镇道路与实际候选酒店外观，不能拿日出图当房间视野；需独立实拍后重绘",
+          "status": "reference_required"
+        }
+      ],
+      "source_urls": [
+        "https://hotels.ctrip.com/hotels/2280478.html"
+      ]
+    },
+    {
+      "place_id": "chaka",
+      "short_name": "茶卡盐湖",
+      "group": "茶卡",
+      "intro": "茶卡盐湖是茶卡镇附近的盐湖景区，盐面、小火车与天空反射是不同观察角度。倒影需要合适天气，不保证每次都有镜面效果。",
+      "why": "D6只去这一座盐湖，10:00左右到、午后回黑马河。单一景区配镇上午餐，比连赶其他盐湖更适合8天的节奏。",
+      "onsite": "导航选茶卡盐湖，不选相邻天空壹号；门票、观光车和小火车分别问清。能否进入盐面依当天划定区域，11:45左右开始回撤。",
+      "visit_duration": "约2.5–3小时",
+      "entry": "乌兰县茶卡镇茶卡盐湖景区游客中心。",
+      "image_plan": [
+        {
+          "subject": "茶卡盐湖景区",
+          "view": "盐面与镜面全景",
+          "asset_id": "chaka",
+          "caption": "盐面与镜面全景；据实拍生成",
+          "status": "existing_generated",
+          "source_url": "https://j.people.com.cn/n3/2021/0714/c94475-9871910.html"
+        },
+        {
+          "subject": "茶卡盐湖景区",
+          "view": "茶卡盐湖真实小火车/步道另一独立视角；不能用天空壹号",
+          "asset_id": "chaka-second",
+          "caption": "茶卡盐湖真实小火车/步道另一独立视角；不能用天空壹号；需独立实拍后重绘",
+          "status": "generation_pending"
+        }
+      ],
+      "source_urls": [
+        "https://www.chakasl.com/dynamics/detail/2553.html",
+        "https://www.chakasl.com/pc/guarantee/397.html",
+        "https://www.chakasl.com/dynamics/detail/2531.html"
+      ]
+    },
+    {
+      "place_id": "riyue",
+      "short_name": "日月山",
+      "group": "西宁周边",
+      "intro": "日月山在青海湖与西宁的道路衔接区域，开阔山口与高原分界地貌是看点。这里约3500米，风与体感温度常比城内明显。",
+      "why": "D7仅作天气好、全员状态正常时的短停。若选择藏文化博物院或赶上风雨，就跳过它，保证下午回城。",
+      "onsite": "司机确认实际开放入口与停车条件，门票按当日公示。有人头痛、恶心或停车等候超过20分钟就不停，不加登坡拍照。",
+      "visit_duration": "30–45分钟",
+      "entry": "湟源县日月藏族乡日月山景区游客中心正规入口。",
+      "image_plan": [
+        {
+          "subject": "日月山景区",
+          "view": "日月山实际山口与亭阁全景",
+          "asset_id": "riyue",
+          "caption": "日月山实际山口与亭阁全景；需对应实拍后重绘",
+          "status": "generation_pending"
+        },
+        {
+          "subject": "日月山景区",
+          "view": "游客中心至近处开放步道的另一实拍角度",
+          "asset_id": "riyue-second",
+          "caption": "游客中心至近处开放步道的另一实拍角度；需独立实拍后重绘",
+          "status": "generation_pending"
+        }
+      ],
+      "source_urls": [
+        "https://www.huangyuan.gov.cn/index.php?c=show&id=857&s=special",
+        "https://huangyuan.gov.cn/index.php?c=show&id=2229&s=special"
+      ],
+      "source_note": "湟源县文旅局介绍支持山口约3520米与景观；2026年县融媒体报道支持常年大风与高原现场条件。未来入口、票务和开放仍按当期核验。"
+    },
+    {
+      "place_id": "xnn",
+      "short_name": "曹家堡机场",
+      "group": "西宁",
+      "intro": "西宁曹家堡国际机场代码XNN，位于海东，承担D8离开青海的航程。西宁市区酒店到机场仍需专门送机。",
+      "why": "D7先回西宁过夜，D8只负责退房、送机与回自贡。按起飞前3.5小时离酒店，可保留路况和托运缓冲。",
+      "onsite": "航站楼与值机截止以真实票面和航司通知为准；不要照抄示例13:00起飞。全员到酒店大堂一次集合，行李取齐后再结算车辆。",
+      "visit_duration": "酒店至航站楼规划90分钟；起飞前至少2小时到",
+      "entry": "XNN票面指定航站楼出发层。",
+      "image_plan": [
+        {
+          "subject": "西宁曹家堡国际机场",
+          "view": "实际航站楼陆侧外观与名称",
+          "asset_id": null,
+          "caption": "实际航站楼陆侧外观与名称；需对应实拍后重绘",
+          "status": "reference_required"
+        },
+        {
+          "subject": "西宁曹家堡国际机场",
+          "view": "同一机场出发/值机指示，避开未经核实的航站楼号码",
+          "asset_id": null,
+          "caption": "同一机场出发/值机指示，避开未经核实的航站楼号码；需独立实拍后重绘",
+          "status": "reference_required"
+        }
+      ],
+      "source_urls": [
+        "https://m.thepaper.cn/baijiahao_31262843"
+      ],
+      "source_note": "夏都西宁政务号转载青海机场公司的T3投运公告；不采用仍写T2国内出发的旧航司页面。"
+    },
+    {
+      "place_id": "lanzhou-stay",
+      "short_name": "张掖路落脚",
+      "group": "兰州",
+      "intro": "本线兰州候选是全季中山桥张掖路步行街店，资料地址张掖路29号。它位于老城餐饮与黄河游览可衔接的片区，不能当作桥边第一排。",
+      "why": "D1只住一晚，便于放行李后吃饭与短散步。次日08:00整车南下夏河，优先选停车落客和早餐方便的房型。",
+      "onsite": "每晚3间双床，5人仍保留1间单住成本。订前核门店、9座落客位置和可取消条款，房价不代表指定日期现价。",
+      "visit_duration": "D1一晚；入住约30分钟",
+      "entry": "全季酒店兰州中山桥张掖路步行街店，城关区张掖路29号。",
+      "image_plan": [
+        {
+          "subject": "兰州张掖路酒店片区",
+          "view": "兰州中山桥周边城市景观参考，非房型",
+          "asset_id": "lanzhou",
+          "caption": "兰州中山桥周边城市景观参考，非房型；据实拍生成",
+          "status": "existing_generated",
+          "source_url": "https://xgs.newgscloud.com/pages/2024/09/14/c6e038dc05fc4ef6a2ba16b98d5cae2d.html"
+        },
+        {
+          "subject": "兰州张掖路酒店片区",
+          "view": "该全季门店真实外观或接待大堂，不能由通用酒店图生成",
+          "asset_id": null,
+          "caption": "该全季门店真实外观或接待大堂，不能由通用酒店图生成；需独立实拍后重绘",
+          "status": "reference_required"
+        }
+      ],
+      "source_urls": [
+        "https://hotels.ctrip.com/hotels/1889203.html"
+      ]
+    },
+    {
+      "place_id": "xiahe-stay",
+      "short_name": "拉卜楞镇落脚",
+      "group": "夏河",
+      "intro": "夏河候选玖盛国际饭店位于拉卜楞镇人民西街29号资料地址。它是寺院外围的镇上住宿，不是草原帐篷营地。",
+      "why": "D2寺院游览后尽早入住，不再为日落搬到偏远高处。低楼层、稳定热水与安静比照片里的藏式装饰更影响首晚休息。",
+      "onsite": "这是近2900–3000米的首个高处夜宿，不保证已适应。预先担忧风险可选择临夏过夜变体，出现症状先就医而非只换房。",
+      "visit_duration": "D2一晚；下午预留1小时休息",
+      "entry": "夏河玖盛国际饭店，拉卜楞镇人民西街29号；以订单确认为准。",
+      "image_plan": [
+        {
+          "subject": "夏河玖盛国际饭店与拉卜楞镇",
+          "view": "拉卜楞镇/寺院周边景观参考，非客房",
+          "asset_id": "labrang",
+          "caption": "拉卜楞镇/寺院周边景观参考，非客房；据实拍生成",
+          "status": "existing_generated",
+          "source_url": "https://www.xiahe.gov.cn/info/1160/5088.htm"
+        },
+        {
+          "subject": "夏河玖盛国际饭店与拉卜楞镇",
+          "view": "玖盛国际饭店对应门店外立面与入口实拍",
+          "asset_id": null,
+          "caption": "玖盛国际饭店对应门店外立面与入口实拍；需独立实拍后重绘",
+          "status": "reference_required"
+        }
+      ],
+      "source_urls": [
+        "https://hotels.ctrip.com/hotels/1070469.html"
+      ]
+    },
+    {
+      "place_id": "tongren-stay",
+      "short_name": "迎宾大道落脚",
+      "group": "同仁",
+      "intro": "同仁候选汉庭迎宾大道店位于城区迎宾大道北出口附近。它与德合隆路隆务寺片区有距离，资料约4.8公里，不能默认步行往返。",
+      "why": "D3山路之后在城区落脚，停车、热水与早餐优先。D4车辆接人去寺院，再接回西宁，省去换酒店。",
+      "onsite": "确认地址是青海黄南州同仁，不能订成贵州铜仁。3间双床与司机房分别询价，记录实际落客侧。",
+      "visit_duration": "D3一晚；入住与休息1小时",
+      "entry": "汉庭酒店同仁迎宾大道店，北出口加油站东北侧约150米资料位置。",
+      "image_plan": [
+        {
+          "subject": "同仁迎宾大道汉庭门店",
+          "view": "同仁城市景观仅作城市参考，需标实际主体",
+          "asset_id": null,
+          "caption": "同仁城市景观仅作城市参考，需标实际主体；需对应实拍后重绘",
+          "status": "reference_required"
+        },
+        {
+          "subject": "同仁迎宾大道汉庭门店",
+          "view": "该汉庭门店外观与酒店入口独立实拍",
+          "asset_id": null,
+          "caption": "该汉庭门店外观与酒店入口独立实拍；需独立实拍后重绘",
+          "status": "reference_required"
+        }
+      ],
+      "source_urls": [
+        "https://hotels.ctrip.com/hotels/134443993.html"
+      ]
+    },
+    {
+      "place_id": "xining-stay",
+      "short_name": "大十字落脚",
+      "group": "西宁",
+      "intro": "西宁候选全季大十字店在城中区东大街53号资料地址。大十字与莫家街附近便于吃饭、补给，城北博物院仍需专门乘车。",
+      "why": "D4和D7回到同一家酒店，分别用于进湖区前休整和返程前缓冲。两次入住都按3间双床核验，可先询问大件寄存。",
+      "onsite": "不要把唐道或海湖新区当作这家门店的步行餐饮圈。D7晚确认早餐与送机，按真实机票倒推离店。",
+      "visit_duration": "D4、D7共2晚，非连续住宿",
+      "entry": "全季酒店西宁大十字店，城中区东大街53号。",
+      "image_plan": [
+        {
+          "subject": "西宁大十字全季与周边",
+          "view": "西宁市区街巷作周边参考，非门店",
+          "asset_id": "xining",
+          "caption": "西宁市区街巷作周边参考，非门店；据实拍生成",
+          "status": "existing_generated",
+          "source_url": "https://www.qhnews.com/newscenter/system/2024/03/25/030183959.shtml"
+        },
+        {
+          "subject": "西宁大十字全季与周边",
+          "view": "该全季门店真实入口及东大街道路标识",
+          "asset_id": null,
+          "caption": "该全季门店真实入口及东大街道路标识；需独立实拍后重绘",
+          "status": "reference_required"
+        }
+      ],
+      "source_urls": [
+        "https://hotels.ctrip.com/hotels/2703246.html"
+      ]
+    },
+    {
+      "place_id": "nanguan",
+      "short_name": "南关吃饭",
+      "group": "兰州",
+      "intro": "南关民族风味一条街是兰州市区的餐饮片区，面食、熟肉与家常菜选择集中。它不是只供应一款小吃的单一店铺。",
+      "why": "D1晚餐可在这里坐下合餐，吃完再短看黄河。店排队太久时换同区门店，比横穿市区追一家网红店更稳妥。",
+      "onsite": "牛肉面晚间是否供应须到店确认；想专门吃面也可放D2酒店附近早餐。明码看菜单、辣椒另放，20分钟无桌就换店。",
+      "visit_duration": "正餐45–60分钟",
+      "entry": "兰州市城关区南关民族风味一条街实际营业餐馆。",
+      "image_plan": [
+        {
+          "subject": "兰州南关餐饮片区",
+          "view": "牛肉面菜式参考，非店家出品",
+          "asset_id": "noodles",
+          "caption": "牛肉面菜式参考，非店家出品；据实拍生成",
+          "status": "existing_generated",
+          "source_url": "https://www.sohu.com/a/548007639_121106869"
+        },
+        {
+          "subject": "兰州南关餐饮片区",
+          "view": "南关餐饮街区店招与步行环境真实照片",
+          "asset_id": null,
+          "caption": "南关餐饮街区店招与步行环境真实照片；需独立实拍后重绘",
+          "status": "reference_required"
+        }
+      ],
+      "source_urls": [
+        "https://www.gswbj.gov.cn/a/2024/06/19/20831.html"
+      ]
+    },
+    {
+      "place_id": "tibetan-food",
+      "short_name": "夏河藏餐",
+      "group": "夏河",
+      "intro": "珠穆朗玛音乐藏餐吧是夏河县公开推荐的藏餐候选，可尝汤锅、青稞主食等。名称中的音乐也意味着用餐环境需先问清，不能默认安静。",
+      "why": "D2晚餐选5–6人一桌、中锅共享，吃完尽早回房。午间若不想吃重口合餐，可在镇上面馆替换。",
+      "onsite": "地图核最新门店位置与当天营业，先问菜单、是否可少油少辣及无烟安静桌。太吵或等位超过20分钟，换酒店餐厅/附近正规面馆。",
+      "visit_duration": "45–60分钟",
+      "entry": "夏河县拉卜楞镇珠穆朗玛音乐藏餐吧当前营业门店。",
+      "image_plan": [
+        {
+          "subject": "夏河珠穆朗玛音乐藏餐吧",
+          "view": "藏式牦牛汤锅菜式参考，不证明该店当天出品",
+          "asset_id": "tibetan",
+          "caption": "藏式牦牛汤锅菜式参考，不证明该店当天出品；据实拍生成",
+          "status": "existing_generated",
+          "source_url": "https://www.xiahe.gov.cn/info/1163/41308.htm"
+        },
+        {
+          "subject": "夏河珠穆朗玛音乐藏餐吧",
+          "view": "该门店真实招牌/堂食环境，未核实前不画虚构室内",
+          "asset_id": null,
+          "caption": "该门店真实招牌/堂食环境，未核实前不画虚构室内；需独立实拍后重绘",
+          "status": "reference_required"
+        }
+      ],
+      "source_urls": [
+        "https://www.xiahe.gov.cn/info/1163/41308.htm"
+      ]
+    },
+    {
+      "place_id": "tongren-food",
+      "short_name": "隆务老城餐饮",
+      "group": "同仁",
+      "intro": "德合隆路餐饮片区位于隆务老城周边，可找热汤面、土火锅与熟蔬菜。这里按片区给选择，未把未核店家的招牌当成已订餐厅。",
+      "why": "D3傍晚外围散步后接晚饭，D4出城前也便于解决早餐或简餐。5–6人一锅共享，再补蔬菜与主食，比人手一大盘肉更合适。",
+      "onsite": "菜单确认肉类按盘还是按斤，若没有土火锅就改热汤面片。迎宾大道酒店需车接返店，饭后不要独自走远。",
+      "visit_duration": "晚餐45–60分钟；简餐30分钟",
+      "entry": "同仁市德合隆南路隆务寺周边明码标价餐馆。",
+      "image_plan": [
+        {
+          "subject": "同仁德合隆路餐饮片区",
+          "view": "同仁真实街巷/餐馆外观，不能用西宁街景",
+          "asset_id": null,
+          "caption": "同仁真实街巷/餐馆外观，不能用西宁街景；需对应实拍后重绘",
+          "status": "reference_required"
+        },
+        {
+          "subject": "同仁德合隆路餐饮片区",
+          "view": "对应热汤面片菜式参考；须独立于店家环境标注",
+          "asset_id": null,
+          "caption": "对应热汤面片菜式参考；须独立于店家环境标注；需独立实拍后重绘",
+          "status": "reference_required"
+        }
+      ],
+      "source_urls": [
+        "https://www.qhhnnews.com/gddt/2020-05-25/6118.html",
+        "https://www.qhnews.com/newscenter/system/2020/12/17/013303769.shtml"
+      ],
+      "source_note": "来源支持隆务老街餐饮片区与地方食文化，不证明德合隆路任一门店实时菜单和营业；出发当天另核。"
+    },
+    {
+      "place_id": "xining-food",
+      "short_name": "大十字与莫家街",
+      "group": "西宁",
+      "intro": "莫家街与大十字周边是西宁老城的吃饭与分尝小吃片区，手抓、酿皮、酸奶可分别选择。街边小吃与有座位正餐馆的使用方式不同。",
+      "why": "D4与D7都住大十字附近，晚饭不必再横穿城去海湖新区。先坐下吃一顿正餐，再按食量分两三样小吃，给休息留时间。",
+      "onsite": "益鑫手抓、马忠食府仅作当天核营业的候选；无同店同菜证据时到店问供应。小吃分份尝，手抓先问重量、单价与熟重口径。",
+      "visit_duration": "正餐60–75分钟；分尝小吃另留20分钟",
+      "entry": "西宁市城中区莫家街与大十字周边实际营业店，按当天地图定位。",
+      "image_plan": [
+        {
+          "subject": "西宁莫家街餐饮片区",
+          "view": "青海手抓羊肉菜式参考",
+          "asset_id": "handgrab",
+          "caption": "青海手抓羊肉菜式参考；据实拍生成",
+          "status": "existing_generated",
+          "source_url": "https://www.guide.gov.cn/gdly/tsms/content_412479"
+        },
+        {
+          "subject": "西宁莫家街餐饮片区",
+          "view": "莫家街实际店招与街巷独立照片；不以泛西宁街景作精确入口",
+          "asset_id": null,
+          "caption": "莫家街实际店招与街巷独立照片；不以泛西宁街景作精确入口；需独立实拍后重绘",
+          "status": "reference_required"
+        }
+      ],
+      "source_urls": [
+        "https://www.qhnews.com/newscenter/system/2025/07/18/030425597.shtml",
+        "https://www.qhnews.com/newscenter/system/2026/04/02/030537300.shtml"
+      ]
+    },
+    {
+      "place_id": "chaka-food",
+      "short_name": "茶卡镇午餐",
+      "group": "茶卡",
+      "intro": "茶卡镇盐湖路附近的餐馆用于游园后的热午餐，常见面食、手抓与家常热菜。镇上用餐与景区内部餐饮的价格和停留方式需分别看菜单。",
+      "why": "D6出景区后坐下吃饭，14:00左右再回黑马河。把午餐放镇上，便于控制份量与下午出发时刻。",
+      "onsite": "手抓先按斤问价，5–6人从1.5–2斤共享起，再配蔬菜与主食。若排队超过15分钟，换同路面馆，不为了店名拖迟返程。",
+      "visit_duration": "45–60分钟",
+      "entry": "乌兰县茶卡镇盐湖路附近正规餐馆，司机确认可停车处。",
+      "image_plan": [
+        {
+          "subject": "茶卡镇盐湖路餐饮",
+          "view": "手抓羊肉仅作菜式参考，不称该店出品",
+          "asset_id": "handgrab",
+          "caption": "手抓羊肉仅作菜式参考，不称该店出品；据实拍生成",
+          "status": "existing_generated",
+          "source_url": "https://www.guide.gov.cn/gdly/tsms/content_412479"
+        },
+        {
+          "subject": "茶卡镇盐湖路餐饮",
+          "view": "茶卡镇实际街道/餐馆招牌；不使用黑马河照片替代",
+          "asset_id": null,
+          "caption": "茶卡镇实际街道/餐馆招牌；不使用黑马河照片替代；需独立实拍后重绘",
+          "status": "reference_required"
+        }
+      ],
+      "source_urls": [
+        "https://www.qhnews.com/newscenter/system/2024/01/08/030145484.shtml"
+      ],
+      "source_note": "区域报道支持茶卡镇餐饮与茶卡羊等特色，不代表盐湖路具体门店已选定或已订桌。"
+    },
+    {
+      "place_id": "linxia",
+      "short_name": "临夏保守过夜",
+      "group": "临夏",
+      "intro": "临夏市中心红园路—团结路片区是本线的低处过夜变体，海拔约1900米。它是可选住宿城市，不是高原急症的医疗替代方案。",
+      "why": "出票前若决定减少夏河首夜海拔，D2改住这里。D3上午去拉卜楞寺后直接到同仁，必须取消甘加而不是把两段都加回。",
+      "onsite": "须先落实正规酒店3间双床、停车与退改，主线夏河房不能重复保留收费。D3约08:00出发，若出现严重症状按急救建议就医。",
+      "visit_duration": "仅保守变体D2一晚",
+      "entry": "临夏市红园路—团结路市中心实际已确认酒店门店。",
+      "image_plan": [
+        {
+          "subject": "临夏市中心住宿片区",
+          "view": "临夏红园路/团结路城市环境，非兰州",
+          "asset_id": null,
+          "caption": "临夏红园路/团结路城市环境，非兰州；需对应实拍后重绘",
+          "status": "reference_required"
+        },
+        {
+          "subject": "临夏市中心住宿片区",
+          "view": "最终选定酒店的真实门牌与外立面，未落实前不展示虚构客房",
+          "asset_id": null,
+          "caption": "最终选定酒店的真实门牌与外立面，未落实前不展示虚构客房；需独立实拍后重绘",
+          "status": "reference_required"
+        }
+      ],
+      "source_urls": [
+        "https://uri.amap.com/search?keyword=%E4%B8%B4%E5%A4%8F%E5%B8%82%20%E7%BA%A2%E5%9B%AD%E8%B7%AF%20%E5%9B%A2%E7%BB%93%E8%B7%AF&callnative=0"
+      ],
+      "source_note": "地图仅供临夏市中心道路片区位置查询。酒店尚待规划者另选，无已确认门店或可订房态的断言。"
+    }
+  ],
+  "extra_places": [
+    {
+      "id": "huanghe-mother",
+      "name": "黄河母亲雕塑",
+      "short_name": "黄河母亲",
+      "category": "sight",
+      "group": "兰州",
+      "area": "兰州",
+      "days": [
+        1
+      ],
+      "address": "兰州市七里河区滨河中路，小西湖公园北侧黄河南岸",
+      "intro": "何鄂创作的母亲与婴儿雕塑位于黄河南岸，红色花岗岩和侧卧构图是辨认重点。它是一处沿河艺术地标，观看范围比整段风情线更集中。",
+      "why": "D1若更想短看一处城市地标，可用它替换中山桥长散步。停留30分钟即可回城吃饭休息，不需要继续向其他黄河景点延伸。",
+      "onsite": "从许可停车处步行到雕塑广场，不越河道护栏或走下水边。雨大、河道警戒或落地晚于17:00就取消。",
+      "visit_duration": "30–40分钟",
+      "entry": "黄河母亲雕塑临河广场的开放步行入口。",
+      "role": "同时间窗替换",
+      "route_use": {
+        "anchor_item_id": "d1-to-city",
+        "replace_item_ids": [
+          "d1-river"
+        ],
+        "resume_item_id": "d1-rest",
+        "decision_deadline": "D1到酒店后，最晚18:00确认；实际兰州落地晚于17:00不启用。",
+        "transfer": "自西关/中山桥片区乘车约10–20分钟估算，返程同量；由司机核实停车。",
+        "steps": [
+          "保留17:30–18:30晚餐，18:30整车去雕塑。",
+          "约18:50–19:20只看雕塑与附近开放步道，19:45前回酒店。",
+          "当晚不再登白塔山或追加中山桥长散步，接d1-rest。"
+        ],
+        "cost_note": "公共广场停留不另列景区门票；停车与绕行依包车合同，未改原预算。"
+      },
+      "links": [
+        {
+          "label": "高德查址",
+          "url": "https://uri.amap.com/search?keyword=%E9%BB%84%E6%B2%B3%E6%AF%8D%E4%BA%B2%E9%9B%95%E5%A1%91%20%E5%85%B0%E5%B7%9E%E5%B8%82%E4%B8%83%E9%87%8C%E6%B2%B3%E5%8C%BA%E6%BB%A8%E6%B2%B3%E4%B8%AD%E8%B7%AF%EF%BC%8C%E5%B0%8F%E8%A5%BF%E6%B9%96%E5%85%AC%E5%9B%AD%E5%8C%97%E4%BE%A7%E9%BB%84%E6%B2%B3%E5%8D%97%E5%B2%B8&callnative=0"
+        }
+      ],
+      "source_urls": [
+        "https://www.gswbj.gov.cn/a/2024/08/20/21693.html",
+        "https://www.gswbj.gov.cn/a/2021/09/02/10699.html"
+      ],
+      "image_plan": [
+        {
+          "subject": "兰州黄河母亲雕塑",
+          "view": "母亲与婴儿雕塑正侧面全貌，黄河在背景",
+          "asset_id": "mother-1",
+          "caption": "母亲与婴儿雕塑正侧面全貌，黄河在背景；需对应实拍后重绘",
+          "status": "generation_pending",
+          "actual_subject": "兰州黄河母亲雕塑"
+        },
+        {
+          "subject": "兰州黄河母亲雕塑",
+          "view": "从步行广场看雕塑基座水纹与人物细部",
+          "asset_id": "mother-2",
+          "caption": "从步行广场看雕塑基座水纹与人物细部；需独立实拍后重绘",
+          "status": "generation_pending",
+          "actual_subject": "兰州黄河母亲雕塑"
+        }
+      ],
+      "exclusive_group": "lanzhou-d1-evening-choice"
+    },
+    {
+      "id": "baita-park",
+      "name": "白塔山公园近处台地",
+      "short_name": "白塔山",
+      "category": "sight",
+      "group": "兰州",
+      "area": "兰州",
+      "days": [
+        1
+      ],
+      "address": "兰州市城关区北滨河中路白塔山公园，中山桥北侧",
+      "intro": "公园在中山桥北岸山坡，白塔与层层亭廊构成兰州黄河北岸轮廓。近处台地已能看桥河关系，登至白塔则需更多上坡与台阶。",
+      "why": "只给早到兰州、愿意走台阶且体力正常的同行者作D1短选项。它替换晚间长散步，不要求第一天登顶。",
+      "onsite": "这是有坡与台阶的公园，不能作为少步行或有不适时的替代。雨湿、开放不明或任何人疲惫便取消，留在南岸平路。",
+      "visit_duration": "近处台地45–60分钟，不含登顶",
+      "entry": "白塔山公园南侧正门，中山桥北端；先询问当天开放与可走台地。",
+      "role": "早到时替换",
+      "route_use": {
+        "anchor_item_id": "d1-to-city",
+        "replace_item_ids": [
+          "d1-river"
+        ],
+        "resume_item_id": "d1-dinner",
+        "decision_deadline": "D1实际16:00前办妥入住、全团同意且确认开放才启用；否则不去。",
+        "transfer": "酒店至中山桥北端整车或步行接驳约15–25分钟估算；进园后需走坡。",
+        "steps": [
+          "16:00前已入住才出发，行李留酒店。",
+          "16:15–17:00只走许可近处台地，至预先约定位置即原路下山。",
+          "17:30接回原晚餐，取消18:45的中山桥长散步，20:00回酒店。"
+        ],
+        "cost_note": "不预设索道或收费项目；若实地需额外票、车先核价，不以晚霞为由延长。"
+      },
+      "links": [
+        {
+          "label": "高德查址",
+          "url": "https://uri.amap.com/search?keyword=%E7%99%BD%E5%A1%94%E5%B1%B1%E5%85%AC%E5%9B%AD%E8%BF%91%E5%A4%84%E5%8F%B0%E5%9C%B0%20%E5%85%B0%E5%B7%9E%E5%B8%82%E5%9F%8E%E5%85%B3%E5%8C%BA%E5%8C%97%E6%BB%A8%E6%B2%B3%E4%B8%AD%E8%B7%AF%E7%99%BD%E5%A1%94%E5%B1%B1%E5%85%AC%E5%9B%AD%EF%BC%8C%E4%B8%AD%E5%B1%B1%E6%A1%A5%E5%8C%97%E4%BE%A7&callnative=0"
+        }
+      ],
+      "source_urls": [
+        "https://www.gswbj.gov.cn/a/2024/09/05/21940.html",
+        "https://www.gswbj.gov.cn/a/2026/06/10/28550.html"
+      ],
+      "image_plan": [
+        {
+          "subject": "兰州白塔山公园",
+          "view": "从中山桥北岸看山门、坡路与白塔的实际关系",
+          "asset_id": "baita-1",
+          "caption": "从中山桥北岸看山门、坡路与白塔的实际关系；需对应实拍后重绘",
+          "status": "generation_pending",
+          "actual_subject": "兰州白塔山公园"
+        },
+        {
+          "subject": "兰州白塔山公园",
+          "view": "白塔山近处台地朝黄河中山桥方向的独立视角",
+          "asset_id": "baita-2",
+          "caption": "白塔山近处台地朝黄河中山桥方向的独立视角；需独立实拍后重绘",
+          "status": "generation_pending",
+          "actual_subject": "兰州白塔山公园"
+        }
+      ],
+      "exclusive_group": "lanzhou-d1-evening-choice"
+    },
+    {
+      "id": "gansu-museum",
+      "name": "甘肃省博物馆",
+      "short_name": "甘肃省博",
+      "category": "sight",
+      "group": "兰州",
+      "area": "兰州",
+      "days": [
+        1
+      ],
+      "address": "兰州市七里河区西津西路3号",
+      "intro": "甘肃省博物馆通过彩陶、丝路文物等展陈认识甘肃，铜奔马是代表藏品之一。它是需要预约与完整参观时间的室内文化站，不是机场落地后的必加项。",
+      "why": "仅当真实航班比演示更早、全团13:00前能离开机场时，作为D1雨天文化替换。普通落地节奏仍以入住、吃饭和黄河短走为主。",
+      "onsite": "官网常规为周二至周日9:00–17:00、16:30停入，节假日与临时公告另核。参观当天须已成功预约；特展票种不默认包含。",
+      "visit_duration": "2–2.5小时",
+      "entry": "甘肃省博物馆西津西路3号公众参观入口，现场核对安检/预约口。",
+      "role": "早班到达且有预约才替换",
+      "route_use": {
+        "anchor_item_id": "d1-to-city",
+        "replace_item_ids": [
+          "d1-river"
+        ],
+        "resume_item_id": "d1-dinner",
+        "decision_deadline": "出票时先评估早班可行性；最晚出发前7天核预约，当天13:00未离机场即取消。",
+        "transfer": "LHW直接到馆约1–1.5小时估算，入馆后司机看管车内行李，结束再送酒店。",
+        "steps": [
+          "已预约且13:00前离开LHW才由司机直送博物馆，不能先跨城绕景点。",
+          "14:30前入馆，选彩陶/丝路主展两部分，16:30前离馆。",
+          "17:00左右酒店入住，17:30接回晚餐；晚间不再加中山桥或白塔山。"
+        ],
+        "cost_note": "常设展按官方预约规则，付费特展自选；不得占用D2出发或增加一晚，交通变化先问司机。"
+      },
+      "links": [
+        {
+          "label": "高德查址",
+          "url": "https://uri.amap.com/search?keyword=%E7%94%98%E8%82%83%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86%20%E5%85%B0%E5%B7%9E%E5%B8%82%E4%B8%83%E9%87%8C%E6%B2%B3%E5%8C%BA%E8%A5%BF%E6%B4%A5%E8%A5%BF%E8%B7%AF3%E5%8F%B7&callnative=0"
+        }
+      ],
+      "source_urls": [
+        "https://www.gansumuseum.com/dc/show-127.html",
+        "https://www.thepaper.cn/newsDetail_forward_34355831"
+      ],
+      "image_plan": [
+        {
+          "subject": "甘肃省博物馆",
+          "view": "甘肃省博物馆公众入口与馆名外观",
+          "asset_id": "gansu-museum-1",
+          "caption": "甘肃省博物馆公众入口与馆名外观；需对应实拍后重绘",
+          "status": "generation_pending",
+          "actual_subject": "甘肃省博物馆"
+        },
+        {
+          "subject": "甘肃省博物馆",
+          "view": "获准拍摄的彩陶/丝路展厅独立角度，不虚构铜奔马当日展出位置",
+          "asset_id": "gansu-museum-2",
+          "caption": "获准拍摄的彩陶/丝路展厅独立角度，不虚构铜奔马当日展出位置；需独立实拍后重绘",
+          "status": "generation_pending",
+          "actual_subject": "甘肃省博物馆"
+        }
+      ],
+      "exclusive_group": "lanzhou-d1-evening-choice",
+      "verification_note": "2026-10-28公告的检修为11月2日至11日，11月12日起正常开馆；不把历史闭馆当作核查日仍关闭。未来日期再核官网。"
+    },
+    {
+      "id": "sangke-wetland",
+      "name": "桑科湿地与草原开放步道",
+      "short_name": "桑科草原",
+      "category": "sight",
+      "group": "夏河",
+      "area": "夏河",
+      "days": [
+        3
+      ],
+      "address": "夏河县桑科镇方向，桑科湿地/草原实际开放步道入口",
+      "intro": "桑科在夏河县城西南十余公里，河谷草甸与湿地水面较容易近看。它与甘加远山崖壁的景观不同，仍在约3000米高原。",
+      "why": "D3若不进甘加观景区，可把上午改成桑科短停，再回县城吃饭后直去同仁。它是草原主题的二选一，不把两处都加进同一天。",
+      "onsite": "司机确认当天允许走的步道，草场围栏外不自行驶入；不预设骑马。甘加若连主干道都不通，先核去同仁的整条道路，不能用桑科掩盖封路。",
+      "visit_duration": "45–60分钟",
+      "entry": "桑科湿地/草原当日公开开放入口及停车处，由司机前晚落实。",
+      "role": "替换甘加半日",
+      "route_use": {
+        "anchor_item_id": "d3-breakfast",
+        "replace_item_ids": [
+          "d3-grass",
+          "d3-lunch",
+          "d3-tongren"
+        ],
+        "resume_item_id": "d3-walk",
+        "decision_deadline": "D2晚20:00前确认，D3早餐再核天气、身体与同仁道路。",
+        "transfer": "夏河县城到桑科约20–30分钟估算，回县城约同量；县城去同仁按3小时以上留量。",
+        "steps": [
+          "08:30退房出发，09:00–10:00桑科开放步道短停。",
+          "10:30回夏河县城，11:00–12:00午餐。",
+          "12:00左右按司机确认的在营道路赴同仁，不在甘加停车，争取16:30前入住再接老城/晚餐。"
+        ],
+        "cost_note": "不预设免费入场或商业草场费用；停车/绕行/票务有变化先核验，不加骑马预算。"
+      },
+      "links": [
+        {
+          "label": "高德查址",
+          "url": "https://uri.amap.com/search?keyword=%E6%A1%91%E7%A7%91%E6%B9%BF%E5%9C%B0%E4%B8%8E%E8%8D%89%E5%8E%9F%E5%BC%80%E6%94%BE%E6%AD%A5%E9%81%93%20%E5%A4%8F%E6%B2%B3%E5%8E%BF%E6%A1%91%E7%A7%91%E9%95%87%E6%96%B9%E5%90%91%EF%BC%8C%E6%A1%91%E7%A7%91%E6%B9%BF%E5%9C%B0/%E8%8D%89%E5%8E%9F%E5%AE%9E%E9%99%85%E5%BC%80%E6%94%BE%E6%AD%A5%E9%81%93%E5%85%A5%E5%8F%A3&callnative=0"
+        }
+      ],
+      "source_urls": [
+        "https://www.xiahe.gov.cn/info/1160/41406.htm"
+      ],
+      "image_plan": [
+        {
+          "subject": "夏河桑科草原与湿地",
+          "view": "桑科草甸、河谷与云影宽幅",
+          "asset_id": "sangke",
+          "caption": "桑科草甸、河谷与云影宽幅；据实拍生成",
+          "status": "existing_generated",
+          "actual_subject": "夏河桑科草原与湿地"
+        },
+        {
+          "subject": "夏河桑科草原与湿地",
+          "view": "桑科湿地开放栈道与水面近景，不用甘加崖壁替代",
+          "asset_id": null,
+          "caption": "桑科湿地开放栈道与水面近景，不用甘加崖壁替代；需独立实拍后重绘",
+          "status": "reference_required",
+          "actual_subject": "夏河桑科草原与湿地"
+        }
+      ],
+      "exclusive_group": "xiahe-d3-grass-choice",
+      "gallery_notice": "当前仅首幅有同主体实拍重绘参考；第二幅独立视角待补，不得把裁切或镜像当成另一视角。"
+    },
+    {
+      "id": "wutun-lower",
+      "name": "吾屯下寺与吾屯村",
+      "short_name": "吾屯下寺",
+      "category": "sight",
+      "group": "同仁",
+      "area": "同仁",
+      "days": [
+        4
+      ],
+      "address": "青海省黄南州同仁市隆务河东岸吾屯下庄",
+      "intro": "吾屯分上下两寺，热贡绘画、堆绣与雕塑传统是这里的文化线索。本项只选吾屯下寺及许可村道，不把上下寺都安排一遍。",
+      "why": "对艺术细部更感兴趣，或隆务寺不接待时，可替换D4的隆务寺时段。仍然只选一座寺院，保留10:30左右出发回西宁。",
+      "onsite": "前一天让司机问清吾屯下寺游客接待与当天可进殿堂，票价/讲解另核。唐卡作坊必须获准参观，不能保证随到随画或拍摄。",
+      "visit_duration": "约1小时，接送另留30–45分钟",
+      "entry": "吾屯下寺游客接待处；导航必须带“下寺”，不误去上寺。",
+      "role": "同时间窗替换隆务寺",
+      "route_use": {
+        "anchor_item_id": "d4-breakfast",
+        "replace_item_ids": [
+          "d4-longwu"
+        ],
+        "resume_item_id": "d4-drive",
+        "decision_deadline": "D3晚20:00前核开放；D4 08:00未获确认则保留原隆务外围方案。",
+        "transfer": "迎宾大道酒店到吾屯下寺预留20–30分钟估算，寺院位于县城东北/河谷方向，出城路线司机重算。",
+        "steps": [
+          "08:15酒店出发，08:45前到接待入口。",
+          "08:45–09:45参观许可开放处及村道，10:00前集合回车。",
+          "10:30左右沿在营G0611方向去西宁；取消隆务寺内部参观，不加第二座寺院。"
+        ],
+        "cost_note": "门票、讲解以当天官方公示，替换原隆务寺预算额度，超额自选；不新增必付项目。"
+      },
+      "links": [
+        {
+          "label": "高德查址",
+          "url": "https://uri.amap.com/search?keyword=%E5%90%BE%E5%B1%AF%E4%B8%8B%E5%AF%BA%E4%B8%8E%E5%90%BE%E5%B1%AF%E6%9D%91%20%E9%9D%92%E6%B5%B7%E7%9C%81%E9%BB%84%E5%8D%97%E5%B7%9E%E5%90%8C%E4%BB%81%E5%B8%82%E9%9A%86%E5%8A%A1%E6%B2%B3%E4%B8%9C%E5%B2%B8%E5%90%BE%E5%B1%AF%E4%B8%8B%E5%BA%84&callnative=0"
+        }
+      ],
+      "source_urls": [
+        "https://qhms.qhnu.edu.cn/html/web/xcly/jqjd/1595240737786175490.html",
+        "https://jtyst.qinghai.gov.cn/jtyst/2020-04/24/article_2022121414501131029.html"
+      ],
+      "image_plan": [
+        {
+          "subject": "同仁吾屯下寺",
+          "view": "吾屯下寺真实外院、塔与入口完整关系",
+          "asset_id": "wutun-1",
+          "caption": "吾屯下寺真实外院、塔与入口完整关系；需对应实拍后重绘",
+          "status": "generation_pending",
+          "actual_subject": "同仁吾屯下寺"
+        },
+        {
+          "subject": "同仁吾屯下寺",
+          "view": "经许可的吾屯下寺彩绘/唐卡工艺独立细节，严禁隆务寺照片混用",
+          "asset_id": "wutun-2",
+          "caption": "经许可的吾屯下寺彩绘/唐卡工艺独立细节，严禁隆务寺照片混用；需独立实拍后重绘",
+          "status": "generation_pending",
+          "actual_subject": "同仁吾屯下寺"
+        }
+      ],
+      "exclusive_group": "tongren-d4-culture-choice"
+    },
+    {
+      "id": "qinghai-prov-museum",
+      "name": "青海省博物馆",
+      "short_name": "青海省博",
+      "category": "sight",
+      "group": "西宁",
+      "area": "西宁",
+      "days": [
+        4,
+        7
+      ],
+      "address": "西宁市城西区西关大街58号，新宁广场东侧",
+      "intro": "青海省博物馆是以青海历史文物、考古与非遗等展陈为主的综合馆。它在城西新宁广场东侧，与城北的青海藏文化博物院不是同一场馆。",
+      "why": "仅限早到且已核开放的替换：D4须14:00前到酒店、14:30前办妥入住，15:00前到馆；任一不满足就午休。未来夏季预约规则另核。",
+      "onsite": "核查日公告免预约仅限2026-10-10至2027-04-30，夏季须另核预约与开放。常规周二至周日9:00–17:00、16:30停入，节假日特殊安排看公告。",
+      "visit_duration": "约2小时",
+      "entry": "青海省博物馆公众入口；西关大街58号，按当天安检入口指示。",
+      "role": "市区雨天/低强度文化替换",
+      "route_use": {
+        "anchor_item_id": "d4-rest",
+        "replace_item_ids": [
+          "d4-rest"
+        ],
+        "resume_item_id": "d4-dinner",
+        "decision_deadline": "前一天核开放和预约，D4 14:30全团状态良好且15:00前可到馆才启用。",
+        "transfer": "大十字酒店至新宁广场预留20–30分钟车行估算，停车紧张时由司机合法落客。",
+        "steps": [
+          "14:30入住办妥后，15:00前车送省博，行李留酒店。",
+          "15:00–17:00选历史或考古主展，不叠加付费VR与远处博物馆。",
+          "17:00乘车回大十字，17:30接晚餐；若D7使用，则提前取消日月山与藏文化博物院，18:00接晚餐。"
+        ],
+        "cost_note": "基本陈列免费，特展/讲解/VR另核自选，不自动增加原公共预算；只看一个馆。"
+      },
+      "links": [
+        {
+          "label": "高德查址",
+          "url": "https://uri.amap.com/search?keyword=%E9%9D%92%E6%B5%B7%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86%20%E8%A5%BF%E5%AE%81%E5%B8%82%E5%9F%8E%E8%A5%BF%E5%8C%BA%E8%A5%BF%E5%85%B3%E5%A4%A7%E8%A1%9758%E5%8F%B7%EF%BC%8C%E6%96%B0%E5%AE%81%E5%B9%BF%E5%9C%BA%E4%B8%9C%E4%BE%A7&callnative=0"
+        }
+      ],
+      "source_urls": [
+        "https://www.qhnews.com/newscenter/system/2026/10/09/030619183.shtml",
+        "https://www.qhnews.com/newscenter/system/2026/06/29/030575707.shtml",
+        "https://ditu.amap.com/place/B0GUBRPRRN"
+      ],
+      "image_plan": [
+        {
+          "subject": "青海省博物馆",
+          "view": "西关大街58号馆舍与新宁广场关系",
+          "asset_id": "qinghai-museum-1",
+          "caption": "西关大街58号馆舍与新宁广场关系；需对应实拍后重绘",
+          "status": "generation_pending",
+          "actual_subject": "青海省博物馆"
+        },
+        {
+          "subject": "青海省博物馆",
+          "view": "获准拍摄的青海历史/考古展厅独立视角，不能用藏文化博物院替代",
+          "asset_id": "qinghai-museum-2",
+          "caption": "获准拍摄的青海历史/考古展厅独立视角，不能用藏文化博物院替代；需独立实拍后重绘",
+          "status": "generation_pending",
+          "actual_subject": "青海省博物馆"
+        }
+      ],
+      "exclusive_group": "xining-cultural-museum-choice",
+      "alternative_route_use": {
+        "anchor_item_id": "d7-breakfast",
+        "replace_item_ids": [
+          "d7-mountain",
+          "d7-museum"
+        ],
+        "resume_item_id": "d7-dinner",
+        "decision_deadline": "D6晚确认开放/预约；D7早餐前选定，取消日月山。",
+        "steps": [
+          "08:30离黑马河，途中简餐，13:30–14:00前直接到省博。",
+          "14:00–16:00看主展，16:30前酒店入住休息。",
+          "18:00接d7-dinner并完成返程对表，不再去藏文化博物院。"
+        ]
+      }
+    },
+    {
+      "id": "shuijingxiang",
+      "name": "水井巷·巷中井",
+      "short_name": "水井巷",
+      "category": "sight",
+      "group": "西宁",
+      "area": "西宁",
+      "days": [
+        4,
+        7
+      ],
+      "address": "西宁市城中区水井巷北口西侧巷中井集市",
+      "intro": "水井巷是西宁老城的商业与小吃街区，北口西侧巷中井以复古店招和餐饮集市形成不同空间。它能兼顾短逛、坐下分尝与包装小食采购。",
+      "why": "在大十字酒店附近给D4/D7晚餐一个可步行或短接驳的替代片区。天气不适合长街走时，只选当日开放的室内堂食，不额外开车去远处夜市。",
+      "onsite": "开放店铺与座位到场核实，不能把街区一概当全天室内避雨。先吃正餐再逛20分钟；19:30前结束，不让购物挤占返程对表。",
+      "visit_duration": "用餐45–60分钟，短逛20分钟",
+      "entry": "水井巷北口西侧巷中井集市实际营业入口，非城东同名商业项目。",
+      "role": "晚餐同片区替换",
+      "route_use": {
+        "anchor_item_id": "d4-dinner",
+        "replace_item_ids": [
+          "d4-dinner"
+        ],
+        "resume_item_id": "d5-breakfast",
+        "decision_deadline": "D4 16:30或D7 17:00决定；排队超过20分钟改回大十字原餐馆。",
+        "transfer": "大十字酒店至水井巷北口约10–20分钟步行估算；雨天由司机确认短接驳落客。",
+        "steps": [
+          "D4可17:30或D7可18:00到有座位的餐馆，先问菜单与总价。",
+          "6人共享手抓/热菜，酿皮、酸奶分尝，不以零食代替全团晚餐。",
+          "饭后只短逛约20分钟，19:30前回酒店，接休息或D7返程对表。"
+        ],
+        "cost_note": "替换原晚餐，不新增一顿餐费；购物个人自付，不计原公共预算。"
+      },
+      "links": [
+        {
+          "label": "高德查址",
+          "url": "https://uri.amap.com/search?keyword=%E6%B0%B4%E4%BA%95%E5%B7%B7%C2%B7%E5%B7%B7%E4%B8%AD%E4%BA%95%20%E8%A5%BF%E5%AE%81%E5%B8%82%E5%9F%8E%E4%B8%AD%E5%8C%BA%E6%B0%B4%E4%BA%95%E5%B7%B7%E5%8C%97%E5%8F%A3%E8%A5%BF%E4%BE%A7%E5%B7%B7%E4%B8%AD%E4%BA%95%E9%9B%86%E5%B8%82&callnative=0"
+        }
+      ],
+      "source_urls": [
+        "https://www.qhnews.com/index/system/2024/12/29/030327105.shtml",
+        "https://www.qhnews.com/newscenter/system/2025/02/17/030353386.shtml"
+      ],
+      "image_plan": [
+        {
+          "subject": "西宁水井巷北口与巷中井",
+          "view": "水井巷北口西侧真实街口与巷中井招牌",
+          "asset_id": "shuijing-1",
+          "caption": "水井巷北口西侧真实街口与巷中井招牌；需对应实拍后重绘",
+          "status": "generation_pending",
+          "actual_subject": "西宁水井巷北口与巷中井"
+        },
+        {
+          "subject": "西宁水井巷北口与巷中井",
+          "view": "巷中井室内实际店招与用餐空间另一角度，不借用莫家街",
+          "asset_id": "shuijing-2",
+          "caption": "巷中井室内实际店招与用餐空间另一角度，不借用莫家街；需独立实拍后重绘",
+          "status": "generation_pending",
+          "actual_subject": "西宁水井巷北口与巷中井"
+        }
+      ],
+      "alternative_route_use": {
+        "anchor_item_id": "d7-dinner",
+        "replace_item_ids": [
+          "d7-dinner"
+        ],
+        "resume_item_id": "d8-breakfast",
+        "decision_deadline": "D7 17:00前确定，19:30结束。"
+      }
+    },
+    {
+      "id": "heimahe-view",
+      "name": "黑马河景区正规观景点",
+      "short_name": "黑马河观景",
+      "category": "sight",
+      "group": "青海湖",
+      "area": "青海湖",
+      "days": [
+        5,
+        6
+      ],
+      "address": "共和县黑马河集镇以西约2公里的青海湖沿岸，景区游客服务驿站",
+      "intro": "黑马河景区已建设观景步道、摆渡接驳与游客服务设施，日出视野来自湖岸而非镇上酒店门口。它是正规观湖点，和未设入口的野湖岸不同。",
+      "why": "D6可选日出落实到这个正规观景点；若茶卡因天气不适游而湖区安全，也可午前短看湖后回原酒店。只在本地安全天气下替换，不拿它替代急症下撤。",
+      "onsite": "前一晚确认开门、日出时刻、摆渡及末班接驳，费用按当日公示。风大雷雨、身体不适或湖岸封闭就取消，不能从别处翻围栏绕入。",
+      "visit_duration": "日出20–30分钟；白天短看湖45–60分钟",
+      "entry": "黑马河景区正规游客服务驿站/摆渡上车点，司机前晚确认入口定位。",
+      "role": "正式化日出站；茶卡取消时本地替换",
+      "route_use": {
+        "anchor_item_id": "d6-breakfast",
+        "replace_item_ids": [
+          "d6-drive",
+          "d6-chaka",
+          "d6-lunch",
+          "d6-return"
+        ],
+        "resume_item_id": "d6-dinner",
+        "decision_deadline": "D5晚确定日出接送；D6 08:00确认茶卡取消且湖区安全后才选白天替换。",
+        "transfer": "黑马河镇至正规接驳点约10–20分钟估算，摆渡和排队另核，不预设能直接开到岸边。",
+        "steps": [
+          "日出版：按真实日出提前30分钟到正规接驳口，观景20–30分钟，回酒店接07:00早餐。",
+          "白天替换版：09:30–10:30观湖，午饭回黑马河镇，下午原酒店休息。",
+          "若湖区同样大风/雷雨，取消观湖；司机确认安全道路后提前回西宁，接D7市区休整与D8送机。"
+        ],
+        "cost_note": "接驳票价当日核，取消茶卡可能节省门票；不强制挪用未退的原门票，新增费用按实际订单。"
+      },
+      "links": [
+        {
+          "label": "高德查址",
+          "url": "https://uri.amap.com/search?keyword=%E9%BB%91%E9%A9%AC%E6%B2%B3%E6%99%AF%E5%8C%BA%E6%AD%A3%E8%A7%84%E8%A7%82%E6%99%AF%E7%82%B9%20%E5%85%B1%E5%92%8C%E5%8E%BF%E9%BB%91%E9%A9%AC%E6%B2%B3%E9%9B%86%E9%95%87%E4%BB%A5%E8%A5%BF%E7%BA%A62%E5%85%AC%E9%87%8C%E7%9A%84%E9%9D%92%E6%B5%B7%E6%B9%96%E6%B2%BF%E5%B2%B8%EF%BC%8C%E6%99%AF%E5%8C%BA%E6%B8%B8%E5%AE%A2%E6%9C%8D%E5%8A%A1%E9%A9%BF%E7%AB%99&callnative=0"
+        }
+      ],
+      "source_urls": [
+        "https://www.qhnews.com/newscenter/system/2026/07/23/030587834.shtml",
+        "https://www.qhnews.com/index/system/2026/09/02/030604949.shtml"
+      ],
+      "image_plan": [
+        {
+          "subject": "青海湖黑马河正规观景点",
+          "view": "黑马河湖岸日出真实全景，仅为天气与场景参考",
+          "asset_id": "heimahe",
+          "caption": "黑马河湖岸日出真实全景，仅为天气与场景参考；据实拍生成",
+          "status": "existing_generated",
+          "actual_subject": "青海湖黑马河正规观景点"
+        },
+        {
+          "subject": "青海湖黑马河正规观景点",
+          "view": "黑马河正规游客驿站/观景步道与摆渡口另一角度",
+          "asset_id": null,
+          "caption": "黑马河正规游客驿站/观景步道与摆渡口另一角度；需独立实拍后重绘",
+          "status": "reference_required",
+          "actual_subject": "青海湖黑马河正规观景点"
+        }
+      ],
+      "gallery_notice": "当前仅首幅有同主体实拍重绘参考；第二幅独立视角待补，不得把裁切或镜像当成另一视角。"
+    }
+  ],
+  "foods": [
+    {
+      "id": "beef-noodles",
+      "group": "兰州",
+      "title": "兰州牛肉面",
+      "intro": "清汤拉面配萝卜、香菜与牛肉，面型可以按个人喜好点。吃面与另外加肉是两回事，下单前说清。",
+      "flavor": "汤香、麦香，辣椒另放；不吃香菜先说。",
+      "portion": "5–6人各1碗，加肉先合点2–3小盘；再配1–2份蔬菜，不另外叠大盘肉。",
+      "meal_id": "d1-dinner",
+      "place_id": "nanguan",
+      "when": "D1晚餐；也可放D2早餐",
+      "where": "南关/酒店附近正规面馆，晚间是否供应现场核验。",
+      "alternative": "想去的面馆已收市就改同片区有座位家常餐馆；D2酒店附近再吃面，不跨城追店。",
+      "image_asset": "noodles",
+      "image_caption": "兰州牛肉面菜式参考；据同菜实拍重绘，不代表所列门店当天出品",
+      "image_plan": {
+        "subject": "兰州清汤牛肉面，碗内有拉面、萝卜、薄牛肉与香菜；辣油与加肉盘可分开",
+        "asset_id": "noodles",
+        "status": "use_manifest_when_generated",
+        "rule": "同一菜可在不同餐段复用，不以其他菜图替代；原图与重绘出处由image-manifest保留。"
+      },
+      "source_url": "https://www.gswbj.gov.cn/a/2026/06/10/28550.html",
+      "additional_uses": [
+        {
+          "group": "兰州",
+          "meal_id": "d2-start",
+          "place_id": "lanzhou-stay",
+          "note": "酒店早餐有面可选；若外出吃面须在07:45前回酒店，08:00照常出发。"
+        }
+      ]
+    },
+    {
+      "id": "yak-pot",
+      "group": "夏河",
+      "title": "藏式牦牛汤锅",
+      "intro": "以牦牛肉和熟蔬菜为主的一桌热锅，适合多人围坐。具体是清汤锅还是本店土火锅，先看菜单，不把所有汤锅当成同一做法。",
+      "flavor": "咸鲜热汤，肉味较浓；可请求少油少辣。",
+      "portion": "5–6人中锅1份、熟蔬菜2份；主食在糌粑、藏包或蕨麻米饭中选1–2样，不全部加。",
+      "meal_id": "d2-dinner",
+      "place_id": "tibetan-food",
+      "when": "D2晚餐",
+      "where": "珠穆朗玛音乐藏餐吧为候选，锅底与当天菜单需到店确认。",
+      "alternative": "音乐太响或等位超过20分钟，换酒店餐厅；没有牦牛锅就吃面片加熟蔬菜，早点回房。",
+      "image_asset": "tibetan",
+      "image_caption": "藏式牦牛汤锅菜式参考；据同菜实拍重绘，不代表所列门店当天出品",
+      "image_plan": {
+        "subject": "藏式牦牛汤锅，实际同菜参考中的铜/土锅、牦牛肉与熟蔬菜，不冒充火辣四川锅",
+        "asset_id": "tibetan",
+        "status": "use_manifest_when_generated",
+        "rule": "同一菜可在不同餐段复用，不以其他菜图替代；原图与重绘出处由image-manifest保留。"
+      },
+      "source_url": "https://www.xiahe.gov.cn/info/1163/41308.htm",
+      "additional_uses": []
+    },
+    {
+      "id": "juema-rice",
+      "group": "夏河",
+      "title": "蕨麻米饭",
+      "intro": "蕨麻根茎与米饭、酥油等搭配，是夏河可分尝的甜口主食。它本身已含淀粉，适合代替一部分米饭或甜点。",
+      "flavor": "米香与根茎香，通常偏甜润；糖量与酥油量先询问。",
+      "portion": "5–6人点1小盘用公勺分，先尝后加；同时点藏包或糌粑时减少另一种主食。",
+      "meal_id": "d2-dinner",
+      "place_id": "tibetan-food",
+      "when": "D2晚餐的共享主食",
+      "where": "夏河拉卜楞镇藏餐馆到店问当天供应，不保证同名餐吧每日有售。",
+      "alternative": "未供应就选少量米饭或藏包；不为这道甜饭另开车换餐厅。",
+      "image_asset": "juema",
+      "image_caption": "蕨麻米饭菜式参考；据同菜实拍重绘，不代表所列门店当天出品",
+      "image_plan": {
+        "subject": "蕨麻米饭真实熟制成品，米饭与可辨识蕨麻根茎；不能用普通八宝饭替代",
+        "asset_id": "juema",
+        "status": "use_manifest_when_generated",
+        "rule": "同一菜可在不同餐段复用，不以其他菜图替代；原图与重绘出处由image-manifest保留。"
+      },
+      "source_url": "https://www.xiahe.gov.cn/info/1040/40376.htm",
+      "additional_uses": []
+    },
+    {
+      "id": "zanba",
+      "group": "夏河",
+      "title": "糌粑",
+      "intro": "炒熟青稞磨粉后拌茶与酥油，可做成小团分尝。它与蒸包子、普通饼干口感不同，第一次吃从少量开始。",
+      "flavor": "烘炒谷物香，略干实，酥油带来奶香。",
+      "portion": "5–6人先点一小份分成小团，配温茶；与蕨麻米饭二选一作体验主食。",
+      "meal_id": "d2-dinner",
+      "place_id": "tibetan-food",
+      "when": "D2晚餐；酒店早餐有供应也可少量尝",
+      "where": "拉卜楞镇藏餐馆询问熟制糌粑，不把售卖青稞粉等同于现成点心。",
+      "alternative": "不习惯干实口感就换热汤面或米饭；无供应不专程找作坊。",
+      "image_asset": "zanba",
+      "image_caption": "糌粑菜式参考；据同菜实拍重绘，不代表所列门店当天出品",
+      "image_plan": {
+        "subject": "已拌成团的青稞糌粑小团与盛青稞炒面的碗，严格参照真实成品",
+        "asset_id": "zanba",
+        "status": "use_manifest_when_generated",
+        "rule": "同一菜可在不同餐段复用，不以其他菜图替代；原图与重绘出处由image-manifest保留。"
+      },
+      "source_url": "https://www.xiahe.gov.cn/info/1163/5122.htm",
+      "additional_uses": []
+    },
+    {
+      "id": "butter-tea",
+      "group": "夏河",
+      "title": "酥油茶",
+      "intro": "茶汤与酥油等调制的藏式饮品，常和青稞主食一起上桌。它是风味选择，不能代替高原适应或医疗。",
+      "flavor": "通常偏咸香、乳脂感明显，与甜奶茶不同；以店家实际做法为准。",
+      "portion": "先点一小壶供5–6人各尝半杯，不习惯就温水；请店家说明是否含乳和是否加盐。",
+      "meal_id": "d2-dinner",
+      "place_id": "tibetan-food",
+      "when": "D2晚餐饮品；小量分尝",
+      "where": "夏河藏餐馆问当天是否供应，未取得同店固定菜单保证。",
+      "alternative": "不喝咸奶香可选温水或店家明确无酒精的热饮，不用多喝来“防高反”。",
+      "image_asset": "buttertea",
+      "image_caption": "酥油茶菜式参考；据同菜实拍重绘，不代表所列门店当天出品",
+      "image_plan": {
+        "subject": "藏式酥油茶真实小壶与茶杯，茶汤奶脂色泽来自同菜实拍，不画成黑咖啡",
+        "asset_id": "buttertea",
+        "status": "use_manifest_when_generated",
+        "rule": "同一菜可在不同餐段复用，不以其他菜图替代；原图与重绘出处由image-manifest保留。"
+      },
+      "source_url": "https://www.xiahe.gov.cn/info/1040/40376.htm",
+      "additional_uses": []
+    },
+    {
+      "id": "tibetan-buns",
+      "group": "夏河",
+      "title": "夏河藏包",
+      "intro": "以肉馅与薄面皮为特点的藏式包子，作为简餐或共享主食。馅料与大小随店家变化，不默认全是牦牛肉。",
+      "flavor": "蒸面香与肉汁，先问羊肉或牛肉，通常可蘸料分放。",
+      "portion": "5–6人先合点一盘6–10只，配2份熟蔬菜或每人小碗汤；当午餐按食量再加，不一次点多盘。",
+      "meal_id": "d2-lunch",
+      "place_id": "tibetan-food",
+      "when": "D2午餐，或D2晚餐替换主食",
+      "where": "拉卜楞镇正规藏餐/包子店到店问供应；不承诺音乐餐吧午间必营业。",
+      "alternative": "午间未开或包子售罄，换邻近热汤面馆，13:30前结束休息，接14:00寺院。",
+      "image_asset": "tibetan-bun",
+      "image_caption": "夏河藏包菜式参考；据同菜实拍重绘，不代表所列门店当天出品",
+      "image_plan": {
+        "subject": "夏河藏式蒸包实物，一盘薄皮肉馅包；必须用藏包参考，不借小笼包或糌粑图",
+        "asset_id": "tibetan-bun",
+        "status": "use_manifest_when_generated",
+        "rule": "同一菜可在不同餐段复用，不以其他菜图替代；原图与重绘出处由image-manifest保留。"
+      },
+      "source_url": "https://www.xiahe.gov.cn/info/1040/40376.htm",
+      "additional_uses": []
+    },
+    {
+      "id": "mianpian",
+      "group": "同仁",
+      "title": "热汤尕面片",
+      "intro": "手揪小面片放进热汤，是青海常见的家常面食。同仁晚餐不想再吃大锅肉时，选它更容易按人分份。",
+      "flavor": "麦香、热汤咸鲜，肉类与蔬菜配料看菜单；可请店家少辣。",
+      "portion": "5–6人各1小碗或按店家份量合点3大碗分，补2份熟蔬菜；先看碗大小。",
+      "meal_id": "d3-dinner",
+      "place_id": "tongren-food",
+      "when": "D3晚餐；D6午餐也可替换手抓",
+      "where": "同仁德合隆路正规面馆；地方性来源支持青海菜式，不保证某一家店当天供应。",
+      "alternative": "没有尕面片就选热汤拉面或盖饭，饭后由司机送迎宾大道酒店，不再加远处小吃街。",
+      "image_asset": "mianpian",
+      "image_caption": "热汤尕面片菜式参考；据同菜实拍重绘，不代表所列门店当天出品",
+      "image_plan": {
+        "subject": "青海热汤尕面片，手揪小面片与熟蔬菜，非刀削面或四川烩面",
+        "asset_id": "mianpian",
+        "status": "use_manifest_when_generated",
+        "rule": "同一菜可在不同餐段复用，不以其他菜图替代；原图与重绘出处由image-manifest保留。"
+      },
+      "source_url": "https://www.qhnews.com/newscenter/system/2026/01/15/030504372.shtml",
+      "additional_uses": [
+        {
+          "group": "青海湖/茶卡",
+          "meal_id": "d6-lunch",
+          "place_id": "chaka-food",
+          "note": "若盐湖出园后餐馆等位，镇上热汤面片可替换手抓午餐，13:45前吃完，14:00回黑马河。"
+        }
+      ]
+    },
+    {
+      "id": "handgrab",
+      "group": "兰州",
+      "title": "手抓羊肉",
+      "intro": "清煮羊肉切块后蘸椒盐等食用，重点在肉本身的香味。不同店的带骨比例与计价方式不同，先按斤问清。",
+      "flavor": "清煮肉香，蘸料咸香；不要只凭“不膻”宣传替所有人决定口味。",
+      "portion": "5–6人从1.5–2斤合点起，配2份熟蔬菜和主食；确认生重/熟重、是否含骨，吃完再加。",
+      "meal_id": "d1-dinner",
+      "place_id": "nanguan",
+      "when": "D1晚餐可替牛肉面；同仁/茶卡也可同菜替换",
+      "where": "南关正规有座餐馆，或同仁/茶卡当天营业店；没有同店菜单证据则问供应。",
+      "alternative": "不想吃羊肉就点牛肉/鸡肉熟菜或面片；不要同时保留每人整碗面再叠大盘手抓。",
+      "image_asset": "handgrab",
+      "image_caption": "手抓羊肉菜式参考；据同菜实拍重绘，不代表所列门店当天出品",
+      "image_plan": {
+        "subject": "清煮手抓羊肉切块带骨配椒盐，图片只代表同菜做法，不指某城某店出品",
+        "asset_id": "handgrab",
+        "status": "use_manifest_when_generated",
+        "rule": "同一菜可在不同餐段复用，不以其他菜图替代；原图与重绘出处由image-manifest保留。"
+      },
+      "source_url": "https://www.gswbj.gov.cn/a/2026/06/10/28550.html",
+      "additional_uses": [
+        {
+          "group": "同仁",
+          "meal_id": "d3-dinner",
+          "place_id": "tongren-food",
+          "note": "与尕面片或原土火锅选一种主餐，按1.5–2斤小份起点；到店问当天供应。",
+          "source_url": "https://www.qhnews.com/newscenter/system/2026/01/15/030504372.shtml"
+        },
+        {
+          "group": "青海湖/茶卡",
+          "meal_id": "d6-lunch",
+          "place_id": "chaka-food",
+          "note": "茶卡镇午餐选项，配米饭与熟蔬菜，13:45前结束。",
+          "source_url": "https://www.guide.gov.cn/gdly/tsms/content_412479"
+        }
+      ]
+    },
+    {
+      "id": "niangpi",
+      "group": "西宁/湖区",
+      "title": "青海酿皮",
+      "intro": "蒸制面皮切条，再配面筋与调味汁，是适合多人分尝的小吃。它是正餐旁的一道选择，不替代5–6人的整顿晚饭。",
+      "flavor": "酸香、蒜香与辣香较明显；辣椒、芥末、蒜汁分别要。",
+      "portion": "先合点2小份，5–6人分尝；搭一份热主菜和2份熟蔬菜，不全员各点大碗。",
+      "meal_id": "d4-dinner",
+      "place_id": "xining-food",
+      "when": "D4西宁晚餐前后；D7可补尝",
+      "where": "大十字/莫家街片区当天营业小吃店，先找有座位的正餐馆。",
+      "alternative": "售罄或排队过久改酸奶小份，怕冷食/蒜辣就跳过，原晚餐与回酒店时间不变。",
+      "image_asset": "niangpi",
+      "image_caption": "青海酿皮菜式参考；据同菜实拍重绘，不代表所列门店当天出品",
+      "image_plan": {
+        "subject": "青海酿皮厚面皮条、面筋及红油酸醋调汁，不使用普通凉皮或酸奶图",
+        "asset_id": "niangpi",
+        "status": "use_manifest_when_generated",
+        "rule": "同一菜可在不同餐段复用，不以其他菜图替代；原图与重绘出处由image-manifest保留。"
+      },
+      "source_url": "https://www.qhnews.com/newscenter/system/2026/01/15/030504372.shtml",
+      "additional_uses": []
+    },
+    {
+      "id": "tianpei",
+      "group": "西宁/湖区",
+      "title": "青稞甜醅",
+      "intro": "青稞或燕麦发酵形成带谷粒的小碗甜食，与糯米醪糟的原料不同。点单时可先问原料与冷温，第一次少量尝。",
+      "flavor": "谷物香、发酵香与清甜味；不是纯果汁或普通奶茶。",
+      "portion": "5–6人先点2–3小碗，用公勺分尝；也可各自小杯，不再同时加多款甜饮。",
+      "meal_id": "d7-dinner",
+      "place_id": "xining-food",
+      "when": "D7西宁晚餐后分尝",
+      "where": "莫家街/水井巷当天营业小吃店；本线以附近片区查找，不承诺指定摊主。",
+      "alternative": "不吃发酵谷物或怕冷就改温水；无供应不为它跨城，19:30前回酒店对返程。",
+      "image_asset": "tianpei",
+      "image_caption": "青稞甜醅菜式参考；据同菜实拍重绘，不代表所列门店当天出品",
+      "image_plan": {
+        "subject": "清晰可见青稞或燕麦谷粒的甜醅小碗，不画成糯米酒酿或珍珠奶茶",
+        "asset_id": "tianpei",
+        "status": "use_manifest_when_generated",
+        "rule": "同一菜可在不同餐段复用，不以其他菜图替代；原图与重绘出处由image-manifest保留。"
+      },
+      "source_url": "https://www.qhnews.com/newscenter/system/2024/05/08/030205808.shtml",
+      "additional_uses": []
+    },
+    {
+      "id": "yogurt",
+      "group": "西宁/湖区",
+      "title": "青海老酸奶",
+      "intro": "发酵乳的酸香与稠度是这道小吃的特点，可能使用牛奶或牦牛奶。奶源、糖量和储存方式以店家标签为准。",
+      "flavor": "酸香、奶味较足，表面乳脂色泽随奶源不同；糖分开加。",
+      "portion": "5–6人先合点2–3小碗分尝，吃得惯再加；正餐已饱不必人手一碗。",
+      "meal_id": "d7-dinner",
+      "place_id": "xining-food",
+      "when": "D4或D7西宁晚餐；夏河有供应也可分尝",
+      "where": "大十字/莫家街正规餐馆或有冷藏条件的小吃店。",
+      "alternative": "不食乳制品改温茶/温水；未能妥善冷藏的不买回房久放，更不带着跨省。",
+      "image_asset": "yogurt",
+      "image_caption": "青海老酸奶菜式参考；据同菜实拍重绘，不代表所列门店当天出品",
+      "image_plan": {
+        "subject": "青海老酸奶小碗与真实乳脂表层，不借奶油蛋糕或甜醅图片",
+        "asset_id": "yogurt",
+        "status": "use_manifest_when_generated",
+        "rule": "同一菜可在不同餐段复用，不以其他菜图替代；原图与重绘出处由image-manifest保留。"
+      },
+      "source_url": "https://www.qhnews.com/newscenter/system/2026/01/15/030504372.shtml",
+      "additional_uses": [
+        {
+          "group": "夏河",
+          "meal_id": "d2-dinner",
+          "place_id": "tibetan-food",
+          "note": "作为当地乳食的少量尝味选项，先问奶源与供应；配图标同菜参考，不能称该店出品。",
+          "source_url": "https://www.xiahe.gov.cn/info/1161/36079.htm"
+        }
+      ]
+    },
+    {
+      "id": "kangguo",
+      "group": "西宁/湖区",
+      "title": "炕锅羊肉",
+      "intro": "羊肉与土豆等配菜在热锅中煎烩，和清煮手抓是两种做法。锅底、肉量及是否带骨由菜单确认。",
+      "flavor": "锅香、咸鲜，通常比清汤更浓；请店家少油少辣。",
+      "portion": "5–6人中盘1份，配2份熟蔬菜和米饭；当餐选炕锅便不再叠土火锅或手抓。",
+      "meal_id": "d5-dinner",
+      "place_id": "heimahe",
+      "when": "D5黑马河晚餐；镇上不供应就放D7西宁",
+      "where": "黑马河镇正规餐馆先问当天供应；菜单不明确时按原计划选热菜/汤面。",
+      "alternative": "原店不做炕锅则改清炖肉或汤面，不在湖区为一道菜换店折腾；想尝可留D7西宁。",
+      "image_asset": "kangguo",
+      "image_caption": "炕锅羊肉菜式参考；据同菜实拍重绘，不代表所列门店当天出品",
+      "image_plan": {
+        "subject": "青海炕锅羊肉与土豆配菜的实际煎烩成品，不能拿清煮手抓羊肉或汤锅冒充",
+        "asset_id": "kangguo",
+        "status": "use_manifest_when_generated",
+        "rule": "同一菜可在不同餐段复用，不以其他菜图替代；原图与重绘出处由image-manifest保留。"
+      },
+      "source_url": "https://www.qhnews.com/newscenter/system/2026/04/02/030537300.shtml",
+      "additional_uses": [
+        {
+          "group": "西宁/湖区",
+          "meal_id": "d7-dinner",
+          "place_id": "xining-food",
+          "note": "若D5未吃，可在西宁晚餐用炕锅替换手抓/土火锅，不增加第四种肉主菜。"
+        }
+      ]
+    }
+  ],
+  "food_groups": [
+    {
+      "group": "兰州",
+      "food_ids": [
+        "beef-noodles",
+        "handgrab"
+      ],
+      "note": "两种主餐按当晚胃口二选一，不在第一晚全点。"
+    },
+    {
+      "group": "夏河",
+      "food_ids": [
+        "yak-pot",
+        "juema-rice",
+        "zanba",
+        "butter-tea",
+        "tibetan-buns",
+        "yogurt"
+      ],
+      "note": "六种为午晚餐选择池；晚餐一锅配1–2样主食即可，酸奶仅供应合适时分尝。"
+    },
+    {
+      "group": "同仁",
+      "food_ids": [
+        "mianpian",
+        "handgrab"
+      ],
+      "note": "晚餐想清淡选面片，想合餐选小份手抓；原土火锅仍可按原行程。"
+    },
+    {
+      "group": "西宁/湖区",
+      "food_ids": [
+        "niangpi",
+        "tianpei",
+        "yogurt",
+        "kangguo"
+      ],
+      "note": "西宁两晚小吃分次尝；湖区优先有座位热饭，不为小吃延长驾驶。"
+    }
+  ],
+  "food_budget_note": "12道唯一菜是按餐段替换与分尝的选择池，food_groups引用同菜不增加种类计数。每餐只选一种主菜，配主食与2份熟蔬菜，沿用itinerary原8天餐费口径；未代订桌位，不将所有菜加总成必吃清单。"
+}

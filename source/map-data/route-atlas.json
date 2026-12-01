@@ -1,0 +1,251 @@
+{
+  "notice": "方位与路线顺序示意，未按比例；曲线不代表实际道路。",
+  "lake_source": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_10m_lakes.geojson",
+  "stops": [
+    {
+      "id": "lanzhou",
+      "label": "兰州",
+      "sub": "黄河边落脚",
+      "days": [
+        1
+      ],
+      "pid": "zhongshan",
+      "image": "lanzhou",
+      "wide": [
+        766,
+        262
+      ],
+      "mobile": [
+        407,
+        240
+      ]
+    },
+    {
+      "id": "xiahe",
+      "label": "夏河",
+      "sub": "拉卜楞寺",
+      "days": [
+        2
+      ],
+      "pid": "labrang",
+      "image": "labrang",
+      "wide": [
+        617,
+        462
+      ],
+      "mobile": [
+        397,
+        478
+      ]
+    },
+    {
+      "id": "ganjia",
+      "label": "甘加",
+      "sub": "草原短停",
+      "days": [
+        3
+      ],
+      "pid": "ganjia",
+      "image": "ganjia",
+      "wide": [
+        600,
+        369
+      ],
+      "mobile": [
+        391,
+        391
+      ]
+    },
+    {
+      "id": "tongren",
+      "label": "同仁",
+      "sub": "热贡与隆务寺",
+      "days": [
+        3,
+        4
+      ],
+      "pid": "longwu",
+      "image": "longwu",
+      "wide": [
+        486,
+        359
+      ],
+      "mobile": [
+        266,
+        371
+      ]
+    },
+    {
+      "id": "xining",
+      "label": "西宁",
+      "sub": "中转与返程",
+      "days": [
+        4,
+        7,
+        8
+      ],
+      "pid": "xining-stay",
+      "image": "xining",
+      "wide": [
+        477,
+        163
+      ],
+      "mobile": [
+        331,
+        113
+      ]
+    },
+    {
+      "id": "erlangjian",
+      "label": "二郎剑",
+      "sub": "青海湖看湖",
+      "days": [
+        5
+      ],
+      "pid": "erlangjian",
+      "image": "hero",
+      "wide": [
+        302,
+        219
+      ],
+      "mobile": [
+        231,
+        190
+      ]
+    },
+    {
+      "id": "heimahe",
+      "label": "黑马河",
+      "sub": "连住两晚",
+      "days": [
+        5,
+        6
+      ],
+      "pid": "heimahe",
+      "image": "heimahe",
+      "wide": [
+        181,
+        183
+      ],
+      "mobile": [
+        121,
+        171
+      ]
+    },
+    {
+      "id": "chaka",
+      "label": "茶卡",
+      "sub": "盐湖往返",
+      "days": [
+        6
+      ],
+      "pid": "chaka",
+      "image": "chaka",
+      "wide": [
+        77,
+        202
+      ],
+      "mobile": [
+        58,
+        277
+      ]
+    }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "title": "兰州落脚",
+      "summary": "自贡到天府，飞抵兰州。先入住，再看黄河边的晚风。",
+      "stop": "lanzhou",
+      "legs": [],
+      "pid": "zhongshan",
+      "image": "lanzhou",
+      "pace": "接机入城 · 轻活动"
+    },
+    {
+      "day": 2,
+      "title": "去拉卜楞的慢时光",
+      "summary": "兰州前往夏河，下午留给一座寺院。首个高原夜慢走早休息。",
+      "stop": "xiahe",
+      "legs": [
+        "lanzhou-xiahe"
+      ],
+      "pid": "labrang",
+      "image": "labrang",
+      "pace": "车程约3.5–4.5小时"
+    },
+    {
+      "day": 3,
+      "title": "甘加草原，转往同仁",
+      "summary": "草原只在已核许可点短停，13:00离开，傍晚到同仁。",
+      "stop": "ganjia",
+      "legs": [
+        "xiahe-ganjia",
+        "ganjia-tongren"
+      ],
+      "pid": "ganjia",
+      "image": "ganjia",
+      "pace": "车程约3–4小时 · 前晚核路线"
+    },
+    {
+      "day": 4,
+      "title": "隆务寺之后，回西宁",
+      "summary": "上午看热贡文化，随后按已核在营道路去西宁休整。",
+      "stop": "tongren",
+      "legs": [
+        "tongren-xining"
+      ],
+      "pid": "longwu",
+      "image": "longwu",
+      "pace": "同仁出发 · 进城休息"
+    },
+    {
+      "day": 5,
+      "title": "二郎剑看湖，黑马河住下",
+      "summary": "先看青海湖，再去黑马河连住两晚。行李留在原酒店。",
+      "stop": "erlangjian",
+      "legs": [
+        "xining-erlangjian",
+        "erlangjian-heimahe"
+      ],
+      "pid": "erlangjian",
+      "image": "hero",
+      "pace": "全员状态允许才去湖区"
+    },
+    {
+      "day": 6,
+      "title": "茶卡当天往返",
+      "summary": "黑马河到茶卡，再回同一家酒店。日出自愿，不追加远处盐湖。",
+      "stop": "chaka",
+      "legs": [
+        "heimahe-chaka",
+        "chaka-heimahe"
+      ],
+      "pid": "chaka",
+      "image": "chaka",
+      "pace": "往返约3–4小时 · 不退房"
+    },
+    {
+      "day": 7,
+      "title": "带着湖色返回西宁",
+      "summary": "当晚必须回西宁。休息、藏博或日月山按已选走法取舍。",
+      "stop": "xining",
+      "legs": [
+        "heimahe-xining"
+      ],
+      "pid": "xining-stay",
+      "image": "xining",
+      "pace": "车程约4–5小时 · 晚上对表"
+    },
+    {
+      "day": 8,
+      "title": "从西宁，一起回自贡",
+      "summary": "按真实票面倒推送机，飞回天府后整车回自贡。",
+      "stop": "xining",
+      "legs": [],
+      "pid": "xnn",
+      "image": "xnn-1",
+      "pace": "航司提前到场要求另核"
+    }
+  ]
+}

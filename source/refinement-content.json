@@ -1,0 +1,658 @@
+{
+  "version": 1,
+  "checked_at": "2026-12-01",
+  "scope": "自贡往返5–6人、8天7晚；日期未定，按夏季规划；保留原主线",
+  "status": "editorial_proposal_not_integrated",
+  "timing_note": "时刻均为规划目标；交通、排队及开放延误时按当天取舍缩减，不是班次或预约凭证。",
+  "days": [
+    {
+      "day": 1,
+      "action": "按真实航班倒推自贡出发，抵兰州后先入住吃饭。",
+      "intensity": "交通日 · 步行少",
+      "choice": "中山桥只留40–60分钟；17:00后落地直接取消。"
+    },
+    {
+      "day": 2,
+      "action": "08:00离兰州，午餐后只看拉卜楞寺，再到酒店休息。",
+      "intensity": "轻步行 · 首个高原夜",
+      "choice": "不登高；有不适停止游览，后续听从医疗建议。"
+    },
+    {
+      "day": 3,
+      "action": "甘加只在确认开放的停车点短停，13:00前后出发去同仁。",
+      "intensity": "短停为主 · 山路较多",
+      "choice": "甘加与桑科选一处；路线未确认就取消草原停留。"
+    },
+    {
+      "day": 4,
+      "action": "上午看隆务寺，10:30左右上路，回西宁入住休整。",
+      "intensity": "轻步行 · 午后休息",
+      "choice": "不叠加第二座寺院；省博仅在早到且开放已核实时替换午休。"
+    },
+    {
+      "day": 5,
+      "action": "全员无不适才进湖区，二郎剑15:15左右离园去黑马河。",
+      "intensity": "轻步行 · 再次升高夜宿",
+      "choice": "只买需要的票种；身体不适留西宁并取消湖区两晚。"
+    },
+    {
+      "day": 6,
+      "action": "08:00核开放与天气，茶卡短逛后回黑马河原酒店。",
+      "intensity": "轻步行 · 视天气缩短",
+      "choice": "短步行版不追湖心；要去深处先加选交通并调整出园时间。"
+    },
+    {
+      "day": 7,
+      "action": "当天回西宁；休息、藏博早返城、日月山三种走法选一。",
+      "intensity": "返城日 · 主线休息",
+      "choice": "D6晚选定；藏博与日月山互斥，所有走法都住西宁。"
+    },
+    {
+      "day": 8,
+      "action": "按真实票面送机，TFU取齐行李后整车回自贡。",
+      "intensity": "交通日 · 不加景点",
+      "choice": "酒店至少提前3.5小时出发；航司要求更早到场时再前移。"
+    }
+  ],
+  "day7": {
+    "default_id": "rest",
+    "decision": "D6晚20:00前全团选一条，司机核道路和场馆；D7早餐前再核天气与身体状态。",
+    "shared": "三种走法均取消重复景点，18:00接西宁晚餐，20:00前核实D8航班与两地接送。",
+    "variants": [
+      {
+        "id": "rest",
+        "label": "直接返城休息",
+        "is_default": true,
+        "breakfast": {
+          "start": "07:30",
+          "end": "08:30",
+          "detail": "早餐、退房一起完成，08:30全员上车。"
+        },
+        "depart": "08:30",
+        "arrival": "约13:00–13:30西宁，午餐后入住",
+        "drive_estimate": "全日驾驶约4–5小时；短休息另视道路调整。",
+        "decision": "D6晚未选文化或山景路线即用本线；D7有疲惫也回到本线。身体不适按医疗建议处理。",
+        "milestones": [
+          {
+            "time": "08:30",
+            "action": "黑马河退房出发，跳过日月山"
+          },
+          {
+            "time": "13:00–13:30",
+            "action": "西宁有座餐馆午餐"
+          },
+          {
+            "time": "14:30",
+            "action": "酒店入住、午休与整理"
+          },
+          {
+            "time": "18:00",
+            "action": "西宁晚餐，接返程对表"
+          }
+        ],
+        "budget_options": [
+          {
+            "id": "museum",
+            "checked": false,
+            "amount": 60
+          },
+          {
+            "id": "riyue",
+            "checked": false,
+            "amount": 50
+          }
+        ],
+        "extra_per_person": 0,
+        "budget_status": "estimated",
+        "skip_place_ids": [
+          "riyue",
+          "museum"
+        ],
+        "note": "不再写“早到临时赶藏博”；想入馆须提前改选完整文化路线。"
+      },
+      {
+        "id": "museum",
+        "label": "早返西宁看藏博",
+        "is_default": false,
+        "breakfast": {
+          "start": "07:00",
+          "end": "08:00",
+          "detail": "前晚结清可结项目，早餐后退房，08:00出发。"
+        },
+        "depart": "08:00",
+        "arrival": "约12:30西宁午餐，13:30入馆目标",
+        "drive_estimate": "直返城再去城北场馆；驾驶约4–5小时，须另给午餐、安检与停车时间。",
+        "decision": "D6晚20:00前核定展区、开放、票种与接送；D7若预计14:00前不能入馆，则整条改休息版。",
+        "milestones": [
+          {
+            "time": "08:00",
+            "action": "黑马河退房出发，取消日月山"
+          },
+          {
+            "time": "12:30",
+            "action": "西宁午餐，司机落实城北接驳"
+          },
+          {
+            "time": "13:30–16:30",
+            "action": "青海藏文化博物院，择重点展区"
+          },
+          {
+            "time": "17:00",
+            "action": "酒店入住，18:00接晚餐"
+          }
+        ],
+        "budget_options": [
+          {
+            "id": "museum",
+            "checked": true,
+            "amount": 60
+          },
+          {
+            "id": "riyue",
+            "checked": false,
+            "amount": 50
+          }
+        ],
+        "extra_per_person": 60,
+        "budget_status": "estimated",
+        "skip_place_ids": [
+          "riyue",
+          "qinghai-prov-museum"
+        ],
+        "note": "60元为历史票价资料的规划额，不代表未来门票或所有特展均包含。14:00为本行程自定取消线，不是馆方末次入场时间。行李由司机按合同妥善保管，参观后入住。"
+      },
+      {
+        "id": "riyue",
+        "label": "日月山短停后返城",
+        "is_default": false,
+        "breakfast": {
+          "start": "07:30",
+          "end": "08:30",
+          "detail": "吃早饭、退房，08:30出发；不再安排日出。"
+        },
+        "depart": "08:30",
+        "arrival": "约15:00西宁酒店目标",
+        "drive_estimate": "全日驾驶约4–5小时，另加山景短停与途中午餐。",
+        "decision": "D6晚先选，D7早餐核风雨；若头痛恶心、能见度差或停车等候超过20分钟，取消短停直返城。",
+        "milestones": [
+          {
+            "time": "08:30",
+            "action": "黑马河退房出发"
+          },
+          {
+            "time": "约11:00–11:45",
+            "action": "日月山近处开放范围短停"
+          },
+          {
+            "time": "12:30–13:30",
+            "action": "湟源或同路正规餐馆午餐"
+          },
+          {
+            "time": "约15:00",
+            "action": "西宁酒店入住，18:00接晚餐"
+          }
+        ],
+        "budget_options": [
+          {
+            "id": "museum",
+            "checked": false,
+            "amount": 60
+          },
+          {
+            "id": "riyue",
+            "checked": true,
+            "amount": 50
+          }
+        ],
+        "extra_per_person": 50,
+        "budget_status": "estimated",
+        "skip_place_ids": [
+          "museum",
+          "qinghai-prov-museum"
+        ],
+        "note": "50元为40–60元区间的规划中值，仅付费入园时计入；跳过就扣除。不以路边能看见山体当作已入园。"
+      }
+    ]
+  },
+  "city_intros": {
+    "兰州": "首晚沿黄河短走、在老城吃饭；白塔山、雕塑与省博都是替换项，按落地时间只选一种。",
+    "夏河": "先看拉卜楞寺，再在甘加与桑科中选一处草原；不把高原初访排成徒步日。",
+    "同仁": "隆务寺与吾屯下寺各有热贡艺术线索；上午择一，保留回西宁的整段车程。",
+    "西宁": "返城先补给休息；城北藏博与城西省博各有主题，选一座馆便留足参观时间。",
+    "青海湖": "二郎剑安排白天正规入园，黑马河承担两晚住宿与可选观日出，两处入口不同。",
+    "茶卡": "只去茶卡盐湖天空之镜，按体力选择近处步行或付费交通，不追加另一座盐湖。",
+    "湖与盐": "二郎剑看湖、黑马河连住、茶卡当日往返；日出、盐湖倒影和日月山都服从天气。",
+    "湖区与西宁": "湖区看天气，返城留余量；藏博与日月山采用两条不同走法。"
+  },
+  "place_summaries": {
+    "zhongshan": "南岸平路看铁桥与黄河，首晚短走即可。",
+    "labrang": "寺院群与转经廊慢看，殿堂跟当日接待。",
+    "ganjia": "许可停车点看草甸远山，不深入收费秘境。",
+    "longwu": "热贡老城里的寺院建筑，上午择开放处看。",
+    "museum": "藏文化展陈与彩绘长卷，留足三小时。",
+    "erlangjian": "青海湖南岸正规入口，轻走湖边开放步道。",
+    "chaka": "盐雕、盐面与远山，倒影取决于天气。",
+    "riyue": "返城路上可选山景短停，风大或不适取消。",
+    "huanghe-mother": "黄河南岸的母婴雕塑，替换首晚散步。",
+    "baita-park": "北岸低处台地看桥河，需走坡与台阶。",
+    "gansu-museum": "彩陶与丝路文物，早到且有预约才去。",
+    "sangke-wetland": "草甸湿地近看，与甘加半日二选一。",
+    "wutun-lower": "热贡艺术与村寺空间，替换隆务寺参观。",
+    "qinghai-prov-museum": "青海历史与考古主展，和藏博择一。",
+    "shuijingxiang": "老城用餐与短逛片区，先吃正餐再分尝。",
+    "heimahe-view": "正规湖岸观景点，日出需另核接驳与天气。"
+  },
+  "food_labels": {
+    "beef-noodles": "D1晚或D2早",
+    "yak-pot": "D2晚餐",
+    "juema-rice": "D2晚餐分尝",
+    "zanba": "D2晚餐分尝",
+    "butter-tea": "D2晚餐分尝",
+    "tibetan-buns": "D2午餐候选",
+    "mianpian": "D3晚餐候选",
+    "handgrab": "D1晚餐替换",
+    "niangpi": "D4晚餐分尝",
+    "tianpei": "D7晚餐后",
+    "yogurt": "D4或D7晚",
+    "kangguo": "D5晚餐候选"
+  },
+  "food_label_overrides": [
+    {
+      "food_id": "handgrab",
+      "group": "同仁",
+      "label": "D3晚餐候选"
+    },
+    {
+      "food_id": "handgrab",
+      "group": "青海湖/茶卡",
+      "label": "D6午餐候选"
+    },
+    {
+      "food_id": "mianpian",
+      "group": "青海湖/茶卡",
+      "label": "D6午餐替换"
+    },
+    {
+      "food_id": "yogurt",
+      "group": "夏河",
+      "label": "D2晚餐分尝"
+    },
+    {
+      "food_id": "kangguo",
+      "group": "西宁/湖区",
+      "meal_id": "d7-dinner",
+      "label": "D7晚餐替换"
+    }
+  ],
+  "operational_replacements": {
+    "d3_driver_gate": "D2晚20:00前，司机发完整行车路线截图、两处许可停车定位和预计同仁到店时间；未确认则取消草原停留并重算道路，不用甘加镇中心作停车坐标。",
+    "d6_short_visit": "10:00入园先看导览，只走天空之镜广场、盐雕群附近当天开放步道；11:45开始回撤，12:30出园为目标。走不到预期景点也不延长。",
+    "d6_optional_transit": "观光车官网参考5元/人/次，小火车50元/人/单程，服务范围不同。去更深处先核当日线路与返程队列，再勾选相应交通，不把30–50元笼统写成必要景交。",
+    "d7_car_wording": "下午优先留给洗漱、次日送机对表与补给；西北车继续负责D8送机。",
+    "d8_departure_rule": "酒店出发=起飞时刻减去道路90分钟与航司建议到场时长；通常至少提前3.5小时，若航司要求提前150分钟到场则提前4小时。",
+    "d1_meal_gap": "D1按真实航班在TFU或LHW安排简餐，不能只从早上06:00上车一直等17:30晚饭。",
+    "d8_meal_gap": "D8午餐在西宁机场安检后解决；若回自贡晚于正常饭点，与四川司机提前约正规服务区晚餐。"
+  },
+  "budget_refinement": {
+    "museum_default_checked": false,
+    "meals": {
+      "amount": 1000,
+      "amount_max": 1400,
+      "basis": "per_person",
+      "status": "estimated",
+      "note": "8天餐饮饮水估算；含7次早餐和交通日简餐，若实际酒店含早再按已付清单扣回，不视为店家报价。"
+    },
+    "driver_note": "若报价已含司机食宿与跨省异地费，取消单列driver；D7不提前还车。",
+    "rooms_note": "5或6人均为每晚3间双床，共21间夜；5人2+2+1，单住房差分配出发前内部约定。"
+  },
+  "dynamic_boundaries": [
+    {
+      "id": "chaka",
+      "state": "summer_pending",
+      "text": "门票60元只作历史基准估算；2026-11-01至2027-02-28免大门票及淡季时刻不能套用未来夏季。小火车、观光车与租赁分别核价。",
+      "source_urls": [
+        "https://www.chakasl.com/dynamics/detail/2553.html",
+        "https://www.chakasl.com/pc/guarantee/397.html",
+        "https://www.chakasl.com/talk/detail/2681.html"
+      ]
+    },
+    {
+      "id": "erlangjian",
+      "state": "summer_pending",
+      "text": "本轮未核得已生效的新调价通知；90元保留预算额，不用听证综合均价48元替代二郎剑票价，不写已取消线下售票。",
+      "source_urls": [
+        "https://www.qhnews.com/newscenter/system/2026/08/30/030603663.shtml"
+      ]
+    },
+    {
+      "id": "museum",
+      "state": "ticket_and_hours_pending",
+      "text": "南馆60元为历史资料预算；南北馆基础展、彩绘长卷和特展需核当日票面，不把周一闭馆或夜间开放写死。14:00是本行程取消线。",
+      "source_urls": [
+        "https://www.museumschina.cn/museums/details?id=202208231356330308",
+        "https://www.qhnews.com/newscenter/system/2025/04/30/030387564.shtml"
+      ]
+    },
+    {
+      "id": "qinghai-prov-museum",
+      "state": "summer_pending",
+      "text": "免预约试行仅2026-10-10至2027-04-30；常规周二至周日9–17、16:30停入，未来暑期加开/预约另核。",
+      "source_urls": [
+        "https://www.qhnews.com/newscenter/system/2026/10/09/030619183.shtml"
+      ]
+    },
+    {
+      "id": "roads",
+      "state": "date_specific",
+      "text": "2026旧G213封闭与G0611施工材料仅说明曾有管制；未来夏季由司机核当天在营路线，不把2026年工期当永久封闭。",
+      "source_urls": [
+        "https://jtyst.qinghai.gov.cn/jtyst/2026-07/14/article_2026071408434512684.html",
+        "https://jtyst.qinghai.gov.cn/jtyst/2026-09/20/article_2026092008021210082.html"
+      ]
+    }
+  ],
+  "sight_summaries": {
+    "zhongshan": "南岸平路看铁桥与黄河，首晚短走即可。",
+    "labrang": "寺院群与转经廊慢看，殿堂跟当日接待。",
+    "ganjia": "许可停车点看草甸远山，不深入收费秘境。",
+    "longwu": "热贡老城里的寺院建筑，上午择开放处看。",
+    "museum": "藏文化展陈与彩绘长卷，留足三小时。",
+    "erlangjian": "青海湖南岸正规入口，轻走湖边开放步道。",
+    "chaka": "盐雕、盐面与远山，倒影取决于天气。",
+    "riyue": "返城路上可选山景短停，风大或不适取消。",
+    "huanghe-mother": "黄河南岸的母婴雕塑，替换首晚散步。",
+    "baita-park": "北岸低处台地看桥河，需走坡与台阶。",
+    "gansu-museum": "彩陶与丝路文物，早到且有预约才去。",
+    "sangke-wetland": "草甸湿地近看，与甘加半日二选一。",
+    "wutun-lower": "热贡艺术与村寺空间，替换隆务寺参观。",
+    "qinghai-prov-museum": "青海历史与考古主展，和藏博择一。",
+    "shuijingxiang": "老城用餐与短逛片区，先吃正餐再分尝。",
+    "heimahe-view": "正规湖岸观景点，日出需另核接驳与天气。"
+  },
+  "day_briefs": [
+    {
+      "day": 1,
+      "summary": "按真实航班倒推自贡出发，抵兰州后先入住吃饭。",
+      "pace": "交通日 · 步行少",
+      "tradeoff": "中山桥只留40–60分钟；17:00后落地直接取消。"
+    },
+    {
+      "day": 2,
+      "summary": "08:00离兰州，午餐后只看拉卜楞寺，再到酒店休息。",
+      "pace": "轻步行 · 首个高原夜",
+      "tradeoff": "不登高；有不适停止游览，后续听从医疗建议。"
+    },
+    {
+      "day": 3,
+      "summary": "甘加只在确认开放的停车点短停，13:00前后出发去同仁。",
+      "pace": "短停为主 · 山路较多",
+      "tradeoff": "甘加与桑科选一处；路线未确认就取消草原停留。"
+    },
+    {
+      "day": 4,
+      "summary": "上午看隆务寺，10:30左右上路，回西宁入住休整。",
+      "pace": "轻步行 · 午后休息",
+      "tradeoff": "不叠加第二座寺院；省博仅在早到且开放已核实时替换午休。"
+    },
+    {
+      "day": 5,
+      "summary": "全员无不适才进湖区，二郎剑15:15左右离园去黑马河。",
+      "pace": "轻步行 · 再次升高夜宿",
+      "tradeoff": "只买需要的票种；身体不适留西宁并取消湖区两晚。"
+    },
+    {
+      "day": 6,
+      "summary": "08:00核开放与天气，茶卡短逛后回黑马河原酒店。",
+      "pace": "轻步行 · 视天气缩短",
+      "tradeoff": "短步行版不追湖心；要去深处先加选交通并调整出园时间。"
+    },
+    {
+      "day": 7,
+      "summary": "当天回西宁；休息、藏博早返城、日月山三种走法选一。",
+      "pace": "返城日 · 主线休息",
+      "tradeoff": "D6晚选定；藏博与日月山互斥，所有走法都住西宁。"
+    },
+    {
+      "day": 8,
+      "summary": "按真实票面送机，TFU取齐行李后整车回自贡。",
+      "pace": "交通日 · 不加景点",
+      "tradeoff": "酒店至少提前3.5小时出发；航司要求更早到场时再前移。"
+    }
+  ],
+  "meal_labels": {
+    "d1-dinner": "D1 · 兰州晚餐",
+    "d2-start": "D2 · 出发早餐",
+    "d2-lunch": "D2 · 夏河午餐",
+    "d2-dinner": "D2 · 夏河晚餐",
+    "d3-breakfast": "D3 · 夏河早餐",
+    "d3-lunch": "D3 · 甘加午餐",
+    "d3-dinner": "D3 · 同仁晚餐",
+    "d4-breakfast": "D4 · 同仁早餐",
+    "d4-dinner": "D4 · 西宁晚餐",
+    "d5-breakfast": "D5 · 西宁早餐",
+    "d5-lunch": "D5 · 湖区午餐",
+    "d5-dinner": "D5 · 黑马河晚餐",
+    "d6-breakfast": "D6 · 黑马河早餐",
+    "d6-lunch": "D6 · 茶卡午餐",
+    "d6-dinner": "D6 · 黑马河晚餐",
+    "d7-breakfast": "D7 · 退房早餐",
+    "d7-lunch": "D7 · 返城午餐",
+    "d7-dinner": "D7 · 西宁晚餐",
+    "d8-breakfast": "D8 · 返程早餐"
+  },
+  "d7_variants": {
+    "rest": {
+      "label": "直接返城休息",
+      "summary": "08:30直返西宁，午餐后入住休息；不加山景或赶馆。",
+      "decision": "D6晚未选文化或山景路线即用本线；D7有疲惫也回到本线。身体不适按医疗建议处理。",
+      "breakfast": {
+        "start": "07:30",
+        "end": "08:30",
+        "detail": "早餐、退房一起完成，08:30全员上车。"
+      },
+      "depart": "08:30",
+      "arrival": "约13:00–13:30西宁，午餐后入住",
+      "timeline": [
+        {
+          "time": "08:30",
+          "label": "黑马河退房出发，跳过日月山"
+        },
+        {
+          "time": "13:00–13:30",
+          "label": "西宁有座餐馆午餐"
+        },
+        {
+          "time": "14:30",
+          "label": "酒店入住、午休与整理"
+        },
+        {
+          "time": "18:00",
+          "label": "西宁晚餐，接返程对表"
+        }
+      ],
+      "budget_options": [
+        {
+          "id": "museum",
+          "checked": false,
+          "amount": 60
+        },
+        {
+          "id": "riyue",
+          "checked": false,
+          "amount": 50
+        }
+      ],
+      "extra_per_person": 0,
+      "note": "不再写“早到临时赶藏博”；想入馆须提前改选完整文化路线。",
+      "overrides": {}
+    },
+    "museum": {
+      "label": "早返西宁看藏博",
+      "summary": "08:00出发，13:30到藏博为目标；取消日月山，参观后入住。",
+      "decision": "D6晚20:00前核定展区、开放、票种与接送；D7若预计14:00前不能入馆，则整条改休息版。",
+      "breakfast": {
+        "start": "07:00",
+        "end": "08:00",
+        "detail": "前晚结清可结项目，早餐后退房，08:00出发。"
+      },
+      "depart": "08:00",
+      "arrival": "约12:30西宁午餐，13:30入馆目标",
+      "timeline": [
+        {
+          "time": "08:00",
+          "label": "黑马河退房出发，取消日月山"
+        },
+        {
+          "time": "12:30",
+          "label": "西宁午餐，司机落实城北接驳"
+        },
+        {
+          "time": "13:30–16:30",
+          "label": "青海藏文化博物院，择重点展区"
+        },
+        {
+          "time": "17:00",
+          "label": "酒店入住，18:00接晚餐"
+        }
+      ],
+      "budget_options": [
+        {
+          "id": "museum",
+          "checked": true,
+          "amount": 60
+        },
+        {
+          "id": "riyue",
+          "checked": false,
+          "amount": 50
+        }
+      ],
+      "extra_per_person": 60,
+      "note": "60元为历史票价资料的规划额，不代表未来门票或所有特展均包含。14:00为本行程自定取消线，不是馆方末次入场时间。行李由司机按合同妥善保管，参观后入住。",
+      "overrides": {
+        "d7-breakfast": {
+          "start": "07:00",
+          "end": "08:00",
+          "detail": "前晚结清可结项目，早餐、退房和清点后08:00出发。"
+        },
+        "d7-mountain": {
+          "start": "08:00",
+          "end": "12:30",
+          "title": "早出发直返西宁，取消日月山",
+          "detail": "按已核道路早返城，途中只作必要休息；预计14:00前不能入馆时取消文化版，回酒店休息。"
+        },
+        "d7-lunch": {
+          "start": "12:30",
+          "end": "13:15",
+          "title": "西宁午餐，落实城北接驳",
+          "detail": "找有座餐馆吃午饭；司机确认博物院展区入口、停车与行李保管，目标13:30抵达。"
+        },
+        "d7-city": {
+          "start": "17:00",
+          "end": "17:45",
+          "title": "参观后回西宁酒店入住",
+          "detail": "先参观再办理入住，行李由司机按合同保管；入住后整理行李，18:00接晚餐。"
+        },
+        "d7-museum": {
+          "start": "13:30",
+          "end": "16:30",
+          "title": "青海藏文化博物院，择重点展区",
+          "place_id": "museum",
+          "detail": "前晚已核开放、票种与展区后才启用。南馆60元/人为历史规划额，特展另核；14:00未能入馆就取消，回酒店休息。",
+          "steps": [
+            {
+              "label": "入馆前",
+              "detail": "核实际展区、票种、开放与行李规定；南北馆和临时特展不要混为同一票。"
+            },
+            {
+              "label": "留足停留",
+              "detail": "择重点展区慢看，不为赶完全部展品延误晚餐及返程对表。"
+            }
+          ]
+        }
+      },
+      "item_order": [
+        "d7-breakfast",
+        "d7-mountain",
+        "d7-lunch",
+        "d7-museum",
+        "d7-city",
+        "d7-dinner"
+      ]
+    },
+    "riyue": {
+      "label": "日月山短停后返城",
+      "summary": "08:30出发，日月山只短停；风大或不适就直返城，下午不赶馆。",
+      "decision": "D6晚先选，D7早餐核风雨；若头痛恶心、能见度差或停车等候超过20分钟，取消短停直返城。",
+      "breakfast": {
+        "start": "07:30",
+        "end": "08:30",
+        "detail": "吃早饭、退房，08:30出发；不再安排日出。"
+      },
+      "depart": "08:30",
+      "arrival": "约15:00西宁酒店目标",
+      "timeline": [
+        {
+          "time": "08:30",
+          "label": "黑马河退房出发"
+        },
+        {
+          "time": "约11:00–11:45",
+          "label": "日月山近处开放范围短停"
+        },
+        {
+          "time": "12:30–13:30",
+          "label": "湟源或同路正规餐馆午餐"
+        },
+        {
+          "time": "约15:00",
+          "label": "西宁酒店入住，18:00接晚餐"
+        }
+      ],
+      "budget_options": [
+        {
+          "id": "museum",
+          "checked": false,
+          "amount": 60
+        },
+        {
+          "id": "riyue",
+          "checked": true,
+          "amount": 50
+        }
+      ],
+      "extra_per_person": 50,
+      "note": "50元为40–60元区间的规划中值，仅付费入园时计入；跳过就扣除。不以路边能看见山体当作已入园。",
+      "overrides": {
+        "d7-mountain": {
+          "start": "11:00",
+          "end": "11:45",
+          "title": "日月山近处短停，风大就取消",
+          "to_id": "riyue",
+          "detail": "只有前晚选择且当晨天气、状态允许才启用；排队超过20分钟或有人不适，直接回西宁。",
+          "steps": [
+            {
+              "label": "范围",
+              "detail": "只走当日开放的近处平路，不爬高坡追景。"
+            },
+            {
+              "label": "取消后",
+              "detail": "取消即扣掉日月山门票预算，改直接返城休息，不追加博物院。"
+            }
+          ]
+        },
+        "d7-lunch": {
+          "start": "12:30",
+          "end": "13:30",
+          "title": "湟源或同路正规餐馆午餐",
+          "detail": "找有座位、明码标价的餐馆吃热饭，保留约15:00到西宁酒店的余量。"
+        },
+        "d7-city": {
+          "start": "15:00",
+          "end": "15:30",
+          "detail": "下午回酒店入住与休息；本线不再赶博物院，完成次日送机对表。"
+        }
+      }
+    }
+  }
+}

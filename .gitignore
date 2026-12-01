@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+*.pyc
+source/qa-runtime/node_modules/
+dist/
+验收/
+*.zip
+*.tar.gz
+/山湖之间-自贡往返青甘八日.html

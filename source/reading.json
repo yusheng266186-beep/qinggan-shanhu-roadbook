@@ -1,0 +1,220 @@
+{
+  "days": [
+    {
+      "image": "lanzhou",
+      "label": "黄河边的第一晚",
+      "action": "起飞前5小时，从自贡出发。",
+      "tone": "city",
+      "short": "先入住，再按落地时间决定黄河散步。"
+    },
+    {
+      "image": "labrang",
+      "label": "寺院与转经廊",
+      "action": "首个高原夜，慢走、早休息；有不适就停止上升。",
+      "tone": "temple",
+      "short": "下午只留一座寺院，不爬高处追日落。"
+    },
+    {
+      "image": "ganjia",
+      "label": "把半天留给草原",
+      "action": "13:00离开甘加，16:30到同仁为目标。",
+      "tone": "grass",
+      "short": "甘加和桑科只选一个，主线不深入秘境收费区。"
+    },
+    {
+      "image": "longwu",
+      "label": "热贡的颜色",
+      "action": "参观后经G0611回西宁，下午留给休息。",
+      "tone": "culture",
+      "short": "隆务峡旧路不作近路，司机先核实当日通行。"
+    },
+    {
+      "image": "hero",
+      "label": "走到青海湖边",
+      "action": "全员无不适才去湖区夜宿；二郎剑15:15左右离开。",
+      "tone": "lake",
+      "short": "看湖、慢走，黑马河连住两晚。"
+    },
+    {
+      "image": "chaka",
+      "label": "等一面好天气",
+      "action": "08:00确认盐湖开放、风雨和身体状态，再决定出发。",
+      "tone": "salt",
+      "short": "只看一座盐湖，下午回原酒店休息。"
+    },
+    {
+      "image": "xining",
+      "label": "回城，收好湖色",
+      "action": "今天必须回西宁。博物院与日月山采用各自走法。",
+      "tone": "city",
+      "short": "主线休息；想看博物院就早返城，取消日月山。"
+    },
+    {
+      "image": "travel-detail",
+      "label": "把这条路走回家",
+      "action": "起飞前3.5小时，从西宁酒店出发。",
+      "tone": "return",
+      "short": "机票未定，所有接驳按真实票面倒推。"
+    }
+  ],
+  "hotel_images": [
+    "lanzhou",
+    "labrang",
+    "longwu",
+    "xining",
+    "heimahe"
+  ],
+  "hotel_keys": [
+    "张掖路片区 · 方便吃饭",
+    "寺院外围 · 首高原夜",
+    "需车接驳 · 距寺院约4.8km",
+    "大十字片区 · 两次入住",
+    "连住两晚 · 先核供暖热水"
+  ],
+  "food_chips": [
+    [
+      "一人一碗",
+      "牛肉2–3小盘",
+      "辣椒另放"
+    ],
+    [
+      "5–6人一中锅",
+      "蔬菜2份",
+      "甜茶1壶"
+    ],
+    [
+      "小吃先共享",
+      "酸奶少量尝",
+      "正餐坐下吃"
+    ],
+    [
+      "主菜1份",
+      "热蔬菜2份",
+      "先问斤价"
+    ]
+  ],
+  "task_groups": [
+    {
+      "id": "booking",
+      "label": "出票前",
+      "icon": "ticket",
+      "ids": [
+        "ticket",
+        "car",
+        "hotel",
+        "health"
+      ]
+    },
+    {
+      "id": "verify",
+      "label": "临行核验",
+      "icon": "weather",
+      "ids": [
+        "policy",
+        "weather",
+        "money"
+      ]
+    },
+    {
+      "id": "packing",
+      "label": "装好行李",
+      "icon": "bag",
+      "ids": [
+        "papers",
+        "clothes",
+        "medicine",
+        "luggage"
+      ]
+    },
+    {
+      "id": "return",
+      "label": "D7返程",
+      "icon": "plane",
+      "ids": [
+        "return"
+      ]
+    }
+  ],
+  "place_images": {
+    "zhongshan": "lanzhou",
+    "labrang": "labrang",
+    "ganjia": "ganjia",
+    "longwu": "longwu",
+    "erlangjian": "hero",
+    "heimahe": "heimahe",
+    "chaka": "chaka",
+    "lanzhou-stay": "lanzhou",
+    "xiahe-stay": "labrang",
+    "tongren-stay": "longwu",
+    "xining-stay": "xining",
+    "nanguan": "noodles",
+    "tibetan-food": "tibetan",
+    "xining-food": "yogurt",
+    "chaka-food": "handgrab"
+  },
+  "item_chips": {
+    "d1-pickup": "提前约5h离开自贡",
+    "d1-flight": "选真实直飞 · 含行李",
+    "d1-river": "可选散步 · 晚到取消",
+    "d2-labrang": "慢走约2h · 不登高",
+    "d2-stay": "首高原夜 · 先看身体状态",
+    "d3-grass": "公共道路许可停车点",
+    "d3-tongren": "16:30前到城为目标",
+    "d4-longwu": "先核殿堂开放",
+    "d4-drive": "走G0611 · 不走旧峡谷路",
+    "d5-lake": "正规入口 · 不强制船票",
+    "d5-heimahe": "两晚同店 · 先看房况",
+    "d6-sunrise": "可选 · 风大或不适就取消",
+    "d6-drive": "核对“茶卡盐湖”主景区",
+    "d6-chaka": "11:45左右开始折返",
+    "d6-return": "下午回同一家酒店",
+    "d7-mountain": "可选 · 风大不停",
+    "d7-museum": "主线午休 · 入馆走替代方案",
+    "d8-airport": "航班前2h到航站楼",
+    "d8-flight": "13:00–15:00为演示时刻",
+    "d8-home": "演示约19:00到家"
+  },
+  "backgrounds": {
+    "day_images": [
+      "lanzhou",
+      "labrang",
+      "ganjia",
+      "longwu",
+      "hero",
+      "chaka",
+      "xining",
+      "xnn-1"
+    ],
+    "city_images": {
+      "兰州": "lanzhou",
+      "夏河": "labrang",
+      "同仁": "longwu",
+      "西宁": "xining",
+      "湖与盐": "hero",
+      "湖区与西宁": "hero",
+      "西宁 / 湖区": "hero"
+    },
+    "section_images": {
+      "overview": "hero",
+      "stay": "lanzhou",
+      "transport": "travel-detail",
+      "food": "lanzhou",
+      "explore": "lanzhou",
+      "places": "lanzhou",
+      "budget": "heimahe",
+      "prepare": "ganjia",
+      "return": "xnn-1",
+      "sources": "xining"
+    },
+    "positions": {
+      "lanzhou": "50% 52%",
+      "labrang": "50% 52%",
+      "ganjia": "55% 50%",
+      "longwu": "50% 50%",
+      "hero": "50% 62%",
+      "chaka": "50% 54%",
+      "xining": "50% 55%",
+      "xnn-1": "50% 55%"
+    }
+  }
+}
