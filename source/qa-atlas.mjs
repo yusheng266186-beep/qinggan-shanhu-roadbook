@@ -40,7 +40,7 @@ async function open(page, hash = '#overview', js = true) {
   if (js) { await page.waitForFunction(() => document.documentElement.classList.contains('js-enabled')); await page.evaluate(() => document.fonts.ready); await settle(page); }
 }
 function map(page) { return page.locator('.atlas-wide:visible, .atlas-mobile:visible').first(); }
-async function chooseStop(page, id) { await map(page).locator(`[data-map-stop="${id}"]`).click(); await settle(page); }
+async function chooseStop(page, id) { await map(page).locator(`[data-map-stop="${id}"] .map-hit`).click(); await settle(page); }
 async function chooseDay(page, day) {
   if (await page.locator('#map-day').isVisible()) await page.locator('#map-day').selectOption(String(day));
   else await page.locator(`button[data-map-day="${day}"]`).click();
@@ -78,7 +78,7 @@ await run('01', '桌面与手机各显示一幅地图，均有8个独立真实�
       const ids = await page.locator(selector + ' [data-map-stop]').evaluateAll(nodes => nodes.map(n => n.dataset.mapStop));
       assert.deepEqual([...ids].sort(), [...stops].sort()); assert.equal(new Set(ids).size, 8);
     }
-    const positions = await map(page).locator('[data-map-stop]').evaluateAll(nodes => nodes.map(n => { const dot = n.querySelector('circle.map-hit'); const b = (dot || n).getBoundingClientRect(); return { id: n.dataset.mapStop, x: b.x + b.width / 2, y: b.y + b.height / 2 }; }));
+    const positions = await map(page).locator('[data-map-stop]').evaluateAll(nodes => nodes.map(n => { const dot = n.querySelector('.map-halo'); const b = (dot || n).getBoundingClientRect(); return { id: n.dataset.mapStop, x: b.x + b.width / 2, y: b.y + b.height / 2 }; }));
     for (let i = 0; i < positions.length; i++) for (let j = i + 1; j < positions.length; j++) assert.ok(Math.hypot(positions[i].x - positions[j].x, positions[i].y - positions[j].y) > 8, '不同站点不能叠成一个点');
     return { viewport, positions };
   }, { viewport }));
@@ -140,7 +140,7 @@ await run('06', '手机节点和预览操作具有至少44px触点', async () =>
   for (const width of [320, 390]) evidence.push(await use(async page => {
     await open(page); await map(page).evaluate(el => el.scrollIntoView({ block: 'center', behavior: 'instant' })); await settle(page);
     const targets = await map(page).locator('[data-map-stop]').evaluateAll(nodes => nodes.map(n => {
-      const dot = n.querySelector('circle.map-hit')?.getBoundingClientRect(), b = dot || n.getBoundingClientRect();
+      const dot = n.querySelector('.map-hit')?.getBoundingClientRect(), b = dot || n.getBoundingClientRect();
       const hitTests = dot ? [[21, 0], [-21, 0], [0, 21], [0, -21]].map(([dx, dy]) => document.elementFromPoint(dot.x + dot.width / 2 + dx, dot.y + dot.height / 2 + dy)?.closest('[data-map-stop]') === n) : [];
       return { id: n.dataset.mapStop, width: b.width, height: b.height, hitTests };
     }));

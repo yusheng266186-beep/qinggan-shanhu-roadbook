@@ -238,7 +238,7 @@ def render(data, manifest, root, offline=True):
       'HERO_IMAGE':picture('hero','hero-photo'),
       'HERO_SMALL_ONE':picture('temple-detail' if 'temple-detail' in images else 'labrang'),
       'HERO_SMALL_TWO':picture('chaka'),
-      'ROUTE_MAP':atlas_html(root,picture),
+      'ROUTE_MAP':atlas_html(root,picture,offline=offline),
       'WHEEL':chapter_mark('wheel'),'LAKE':chapter_mark('lake'),'SALT':chapter_mark('salt'),'CONTOUR':chapter_mark('contour'),
       'ROUTE_DAYS':''.join(f'<a href="#day-{i}" data-day="{i}"><span>D{i:02d}</span><div><strong>{e(c)}</strong><small>{e(day_briefs.get(i,{}).get("summary",reading["days"][i-1]["short"]))}</small></div></a>' for i,c in enumerate(city,1)),
       'LANDSCAPE_ONE':photo('ganjia'),'LANDSCAPE_TWO':photo('labrang'),'LANDSCAPE_THREE':photo('chaka'),
@@ -280,7 +280,7 @@ def render(data, manifest, root, offline=True):
     }
     if 'pattern-wheel' in images:
         substitutions['WHEEL']=picture('pattern-wheel','motif-picture')
-    css=(root/'style.css').read_text()+'\n'+((root/'refinement.css').read_text() if (root/'refinement.css').exists() else '')+'\n'+(root/'atlas.css').read_text()
+    css=(root/'style.css').read_text()+'\n'+((root/'refinement.css').read_text() if (root/'refinement.css').exists() else '')+'\n'+(root/'atlas.css').read_text()+'\n'+(root/'spacing.css').read_text()
     for token, name in [('@@font_serif@@','title-serif.woff2'),('@@font_num@@','numbers.woff2')]:
         body=(root/'fonts'/name).read_bytes()
         if offline:

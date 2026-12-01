@@ -4,7 +4,7 @@
 
 [打开旅游攻略](https://yusheng266186-beep.github.io/qinggan-shanhu-roadbook/)
 
-包含八日逐站安排、可点选路线地图、16处游览地点、分城食单、酒店候选、预算、行前清单、返程倒推及完整离线保存。地图为方位与顺序示意，手机使用独立构图；甘加停车点与实际道路仍须司机核实。
+包含八日逐站安排、真实地理水彩地图、16处游览地点、分城食单、酒店候选、预算、行前清单、返程倒推及完整离线保存。地图使用真实经纬度、统一Mercator投影、真实高程参考和公开公路轨迹；可点天次、地点或放大滑动。手机用引线分开近邻标注，保持真实点位。路网参考不含实时路况；甘加具体许可停车点仍须司机核实。
 
 ## 本地构建
 
@@ -19,10 +19,11 @@ python3 -m http.server 8000 --directory dist
 
 - `source/itinerary.json`：日程、酒店、预算和资料。
 - `source/placebook.json`、`refinement-content.json`：地点、食单、摘要和D7三种互斥走法。
-- `source/map-data/route-atlas.json`：地图节点与逐日路线；`atlas.py`、`atlas.css`：宽屏与手机构图。
+- `source/map-data/route-atlas.json`：地图节点与逐日路线；`geographic-routes.json`：8站WGS84、9段OSRM公路轨迹及出处；`atlas.py`、`atlas.css`：统一投影与宽窄屏标注。
+- `source/map-data/geographic-reference.png`：真实DEM参考；`terrain-provenance.json`、`atlas-generation-prompt.txt`：高程来源与水彩底画生成记录。底图为艺术重绘，地名、真实湖岸和路网由代码独立叠加。
 - `source/app.js`：筛选、地图、图集、预算与保存。
 
-GitHub Actions从源码构建并发布`dist/`，无需第三方地图密钥或运行时CDN。地图湖岸轮廓来自[公有领域Natural Earth数据](https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_10m_lakes.geojson)。
+GitHub Actions从源码构建并发布`dist/`，无需第三方地图密钥或运行时CDN。地图[路网与地点 © OpenStreetMap contributors（ODbL）](https://www.openstreetmap.org/copyright)，高程来自[Mapzen / AWS Terrain Tiles](https://registry.opendata.aws/terrain-tiles/)，湖岸来自[公有领域Natural Earth数据](https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_10m_lakes.geojson)。
 
 ## 图片与资料说明
 

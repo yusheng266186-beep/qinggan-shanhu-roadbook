@@ -1,5 +1,5 @@
 {
-  "notice": "方位与路线顺序示意，未按比例；曲线不代表实际道路。",
+  "notice": "真实经纬度、湖岸与统一Mercator投影；路线依据公开公路路网，不含实时路况。",
   "lake_source": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_10m_lakes.geojson",
   "stops": [
     {
@@ -11,13 +11,9 @@
       ],
       "pid": "zhongshan",
       "image": "lanzhou",
-      "wide": [
-        766,
-        262
-      ],
-      "mobile": [
-        407,
-        240
+      "coordinates": [
+        103.814518,
+        36.064846
       ]
     },
     {
@@ -29,13 +25,9 @@
       ],
       "pid": "labrang",
       "image": "labrang",
-      "wide": [
-        617,
-        462
-      ],
-      "mobile": [
-        397,
-        478
+      "coordinates": [
+        102.50704,
+        35.19391
       ]
     },
     {
@@ -47,13 +39,9 @@
       ],
       "pid": "ganjia",
       "image": "ganjia",
-      "wide": [
-        600,
-        369
-      ],
-      "mobile": [
-        391,
-        391
+      "coordinates": [
+        102.5164,
+        35.40124
       ]
     },
     {
@@ -66,13 +54,9 @@
       ],
       "pid": "longwu",
       "image": "longwu",
-      "wide": [
-        486,
-        359
-      ],
-      "mobile": [
-        266,
-        371
+      "coordinates": [
+        102.00882,
+        35.50901
       ]
     },
     {
@@ -86,31 +70,23 @@
       ],
       "pid": "xining-stay",
       "image": "xining",
-      "wide": [
-        477,
-        163
-      ],
-      "mobile": [
-        331,
-        113
+      "coordinates": [
+        101.78161,
+        36.62056
       ]
     },
     {
       "id": "erlangjian",
       "label": "二郎剑",
-      "sub": "青海湖看湖",
+      "sub": "151接待片区",
       "days": [
         5
       ],
       "pid": "erlangjian",
       "image": "hero",
-      "wide": [
-        302,
-        219
-      ],
-      "mobile": [
-        231,
-        190
+      "coordinates": [
+        100.49493,
+        36.57999
       ]
     },
     {
@@ -123,13 +99,9 @@
       ],
       "pid": "heimahe",
       "image": "heimahe",
-      "wide": [
-        181,
-        183
-      ],
-      "mobile": [
-        121,
-        171
+      "coordinates": [
+        99.7774,
+        36.72969
       ]
     },
     {
@@ -141,13 +113,9 @@
       ],
       "pid": "chaka",
       "image": "chaka",
-      "wide": [
-        77,
-        202
-      ],
-      "mobile": [
-        58,
-        277
+      "coordinates": [
+        99.11044,
+        36.78202
       ]
     }
   ],
@@ -247,5 +215,13 @@
       "image": "xnn-1",
       "pace": "航司提前到场要求另核"
     }
+  ],
+  "projection": "EPSG:3857",
+  "coordinate_system": "WGS84",
+  "bounds": [
+    98.4,
+    34.55,
+    104.35,
+    37.85
   ]
 }

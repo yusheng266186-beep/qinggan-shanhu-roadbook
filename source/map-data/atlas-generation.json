@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-01",
+  "method": "Built-in image_gen; style transfer from a real DEM reference plus existing site paintings. Geographic pins, lake shoreline and roads rendered separately from source coordinates.",
+  "asset": "atlas-watercolor.webp",
+  "original": "atlas-watercolor-original.png",
+  "dimensions": [
+    1513,
+    1040
+  ],
+  "reference_files": [
+    "geographic-reference.png",
+    "../assets/styled/hero.webp",
+    "../assets/styled/labrang.webp"
+  ],
+  "reference_extent_wgs84": [
+    98.4,
+    34.55,
+    104.35,
+    37.85
+  ],
+  "reference_projection": "EPSG:3857",
+  "sha256": "4b247c0be516d06c0033be7b9033915c8bbb4af6aa9d9de6f3c8e07919fe7a46",
+  "note": "AI watercolour is an artistic rendering of the DEM reference, not a surveyed elevation or navigation layer."
+}

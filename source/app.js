@@ -19,7 +19,7 @@
   let toastTimer, opener, photoIndex = 0;
   let followDayPlaces = true, selectedHotel = 0, selectedTaskGroup = 'booking';
   let selectedPlace=null, galleryIDs=[], modalOrigin=null, navigating=false, navigationTarget=null, navigationTimer, currentScene='hero', requestedScene=null, sceneToken=0, sceneTimer;
-  let selectedMapDay=1,selectedMapStop='lanzhou',mapActive=false,mapScene='lanzhou';
+  let selectedMapDay=1,selectedMapStop='lanzhou',mapActive=false,mapScene='lanzhou',mapZoom=1;
   const dialog = $('#detail-dialog');
   const photoURL = id => document.body.dataset.pageMode==='online'?media.images.find(m=>m.id===id)?.url:getComputedStyle(document.documentElement).getPropertyValue('--photo-'+id).trim().replace(/^url\(["']?/, '').replace(/["']?\)$/, '');
   const dayScene=n=>reading.backgrounds?.day_images?.[n-1]||reading.days[n-1].image;
@@ -107,6 +107,23 @@
     requestAnimationFrame(()=>focusTarget(target));syncCrossReturn();
   }
   function syncCrossReturn(){const origin=history.state?.crossReturn;$('#cross-return').hidden=!origin;if(origin)$('#cross-return').textContent=origin.returnLabel||'回到刚才的食单';}
+  function zoomMap(action){
+    const viewport=$('#atlas-viewport'),canvas=$('.atlas-canvas'),host=$('#route-atlas');
+    if(!viewport||!canvas)return;
+    const levels=[1,1.5,2,3],index=levels.indexOf(mapZoom);
+    const visible=$$('.atlas-svg').find(svg=>svg.getBoundingClientRect().width>0);
+    const target=visible?.querySelector('[data-map-stop="'+selectedMapStop+'"] .map-hit');
+    const area=canvas.getBoundingClientRect(),point=target?.getBoundingClientRect();
+    const rx=point?(point.left+point.width/2-area.left)/area.width:.5;
+    const ry=point?(point.top+point.height/2-area.top)/area.height:.5;
+    mapZoom=action==='reset'?1:levels[Math.max(0,Math.min(levels.length-1,index+(action==='in'?1:-1)))];
+    host.classList.toggle('is-map-zoomed',mapZoom>1);host.dataset.mapZoom=mapZoom;
+    canvas.style.width=(mapZoom*100)+'%';
+    $('[data-map-zoom="out"]').disabled=mapZoom===1;
+    $('[data-map-zoom="in"]').disabled=mapZoom===3;
+    $('#map-zoom-status').textContent=Math.round(mapZoom*100)+'%';
+    requestAnimationFrame(()=>viewport.scrollTo({left:mapZoom===1?0:rx*canvas.getBoundingClientRect().width-viewport.clientWidth/2,top:mapZoom===1?0:ry*canvas.getBoundingClientRect().height-viewport.clientHeight/2,behavior:'instant'}));
+  }
   function selectMap(dayNumber,stopId,{background=true,focus=false}={}){
     if(!atlas)return;
     const plan=atlas.days.find(d=>d.day===+dayNumber)||atlas.days[0];
@@ -130,6 +147,8 @@
     if(focus)$('[data-map-day="'+plan.day+'"]').focus({preventScroll:true});
   }
   document.addEventListener('click', e => {
+    const zoom=e.target.closest('[data-map-zoom]');
+    if(zoom){zoomMap(zoom.dataset.mapZoom);return;}
     const mapStop=e.target.closest('[data-map-stop]');
     if(mapStop){e.preventDefault();const stop=atlas.stops.find(s=>s.id===mapStop.dataset.mapStop);if(stop)selectMap(stop.days.includes(selectedMapDay)?selectedMapDay:stop.days[0],stop.id);return;}
     const mapDay=e.target.closest('[data-map-day]');

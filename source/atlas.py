@@ -1,79 +1,150 @@
 # -*- coding: utf-8 -*-
-"""Draw a self-contained route atlas with separate wide and mobile compositions."""
+"""Georeferenced watercolor atlas. Geometry is WGS84, displayed in Mercator."""
+import base64
+import hashlib
 import html
 import json
+import math
 from pathlib import Path
 
-def atlas_html(root, picture):
-    root=Path(root)
-    atlas=json.loads((root/'map-data/route-atlas.json').read_text())
-    lake=json.loads((root/'map-data/qinghai-lake-natural-earth.geojson').read_text())['features'][0]['geometry']['coordinates'][0]
-    e=lambda value:html.escape(str(value),quote=True)
+BOUNDS = (98.4, 34.55, 104.35, 37.85)
+MERC = lambda lat: math.degrees(math.log(math.tan(math.pi / 4 + math.radians(lat) / 2)))
+ASPECT = (BOUNDS[2] - BOUNDS[0]) / (MERC(BOUNDS[3]) - MERC(BOUNDS[1]))
 
-    def lake_path(mode):
-        # Natural Earth shoreline; fit into each intentionally schematic composition.
-        minx,maxx=min(p[0] for p in lake),max(p[0] for p in lake)
-        miny,maxy=min(p[1] for p in lake),max(p[1] for p in lake)
-        left,top,width,height=(169,48,211,127) if mode=='wide' else (100,23,184,126)
-        points=[(left+(x-minx)/(maxx-minx)*width,top+(maxy-y)/(maxy-miny)*height) for x,y,*_ in lake]
-        # Preserve the outline while avoiding thousands of subpixel vertices.
-        clean=[]
-        for p in points:
-            if not clean or (p[0]-clean[-1][0])**2+(p[1]-clean[-1][1])**2>.8:clean.append(p)
-        return 'M'+'L'.join(f'{x:.1f},{y:.1f}' for x,y in clean)+'Z'
+
+def project(coordinates, mode='wide'):
+    """One uniform Mercator scale; labels alone may move between compositions."""
+    lon, lat = coordinates[:2]
+    left, top, width = (0, 34, 1200) if mode == 'wide' else (0, 32, 720)
+    scale = width / (BOUNDS[2] - BOUNDS[0])
+    return left + (lon - BOUNDS[0]) * scale, top + (MERC(BOUNDS[3]) - MERC(lat)) * scale
+
+
+def simplify(points, tolerance=.65):
+    if len(points) <= 2:
+        return points
+    a, b = points[0], points[-1]
+    dx, dy = b[0]-a[0], b[1]-a[1]
+    denom = dx*dx + dy*dy
+    maximum, index = 0, 0
+    for i, p in enumerate(points[1:-1], 1):
+        t = max(0, min(1, ((p[0]-a[0])*dx + (p[1]-a[1])*dy)/denom)) if denom else 0
+        distance = (p[0]-a[0]-t*dx)**2 + (p[1]-a[1]-t*dy)**2
+        if distance > maximum:
+            maximum, index = distance, i
+    if maximum > tolerance*tolerance:
+        return simplify(points[:index+1], tolerance)[:-1] + simplify(points[index:], tolerance)
+    return [a, b]
+
+
+def path_for(coordinates, mode, close=False):
+    points = simplify([project(p, mode) for p in coordinates], .4 if close else .6)
+    return 'M' + 'L'.join(f'{x:.2f},{y:.2f}' for x, y in points) + ('Z' if close else '')
+
+
+def atlas_html(root, picture, offline=True):
+    root = Path(root)
+    atlas = json.loads((root/'map-data/route-atlas.json').read_text())
+    geo = json.loads((root/'map-data/geographic-routes.json').read_text())
+    features = geo['features']
+    coordinates = {key: value['coordinates'] for key, value in geo['stops'].items()}
+    lake = json.loads((root/'map-data/qinghai-lake-natural-earth.geojson').read_text())['features'][0]['geometry']['coordinates'][0]
+    e = lambda value: html.escape(str(value), quote=True)
+
+    def asset(name):
+        source = root/'map-data'/name
+        content = source.read_bytes()
+        if offline:
+            return 'data:image/webp;base64,'+base64.b64encode(content).decode()
+        path = 'assets/'+source.stem+'.'+hashlib.sha256(content).hexdigest()[:12]+'.webp'
+        (root.parent/'dist'/path).write_bytes(content)
+        return path
+
+    art = asset('atlas-watercolor.webp')
+    # A shared image definition avoids duplicating the embedded bitmap on mobile.
+    definitions = f'<svg class="atlas-definitions" width="0" height="0" aria-hidden="true"><defs><image id="atlas-map-paint" width="1200" height="{1200/ASPECT:.3f}" href="{e(art)}" preserveAspectRatio="none"/></defs></svg>'
+    labels = {
+        'wide': {'lanzhou': (1065, 427), 'xiahe': (925, 765), 'ganjia': (1000, 620), 'tongren': (640, 680), 'xining': (760, 291), 'erlangjian': (488, 453), 'heimahe': (270, 420), 'chaka': (105, 382)},
+        'mobile': {'lanzhou': (610, 225), 'xiahe': (508, 665), 'ganjia': (610, 485), 'tongren': (252, 548), 'xining': (418, 95), 'erlangjian': (304, 350), 'heimahe': (129, 90), 'chaka': (100, 390)}
+    }
+    phone_notes = {'lanzhou':'D1 · 黄河岸','xiahe':'D2 · 拉卜楞','ganjia':'D3 · 草原','tongren':'D3–4 · 热贡','xining':'D4 / 7–8','erlangjian':'D5 · 湖畔','heimahe':'D5–6 · 连住','chaka':'D6 · 当天往返'}
 
     def diagram(mode):
-        wide=mode=='wide';width,height=(860,540) if wide else (480,560)
-        prefix='atlas-'+mode
-        legs={
-          'wide':{
-            'lanzhou-xiahe':'M766 262C791 334 697 438 617 462',
-            'xiahe-ganjia':'M617 462C637 426 627 393 600 369',
-            'ganjia-tongren':'M600 369C558 348 528 349 486 359',
-            'tongren-xining':'M486 359C446 298 443 219 477 163',
-            'xining-erlangjian':'M477 163C422 182 359 192 302 219',
-            'erlangjian-heimahe':'M302 219C259 227 216 211 181 183',
-            'heimahe-chaka':'M181 183C150 163 104 169 77 202',
-            'chaka-heimahe':'M77 202C109 231 153 220 181 183',
-            'heimahe-xining':'M181 183C246 296 391 290 477 163'},
-          'mobile':{
-            'lanzhou-xiahe':'M407 240C454 301 456 429 397 478',
-            'xiahe-ganjia':'M397 478C421 450 418 411 391 391',
-            'ganjia-tongren':'M391 391C353 371 307 359 266 371',
-            'tongren-xining':'M266 371C227 282 278 180 331 113',
-            'xining-erlangjian':'M331 113C315 154 278 178 231 190',
-            'erlangjian-heimahe':'M231 190C195 208 157 198 121 171',
-            'heimahe-chaka':'M121 171C66 180 46 230 58 277',
-            'chaka-heimahe':'M58 277C116 267 143 225 121 171',
-            'heimahe-xining':'M121 171C167 291 292 254 331 113'}
-        }[mode]
-        labels={
-          'wide':{'lanzhou':(754,224,'end'),'xiahe':(642,485,'start'),'ganjia':(624,353,'start'),'tongren':(458,389,'end'),'xining':(493,126,'start'),'erlangjian':(310,253,'start'),'heimahe':(171,149,'end'),'chaka':(45,243,'start')},
-          'mobile':{'lanzhou':(442,195,'end'),'xiahe':(433,520,'end'),'ganjia':(424,343,'end'),'tongren':(238,402,'end'),'xining':(375,67,'end'),'erlangjian':(236,229,'start'),'heimahe':(94,139,'end'),'chaka':(31,323,'start')}
-        }[mode]
-        terrain=('M20 94Q85 29 137 72T243 36T366 56T499 46T634 87T829 66 M35 109Q88 64 143 101T274 68T402 88T520 74T653 120T838 104 M39 441Q94 385 148 429T274 409T399 444 M37 458Q111 417 170 453T297 438T411 465 M533 277Q582 227 645 259T741 209 M548 293Q608 256 658 285T756 238') if wide else ('M23 60Q61 17 111 55T213 24T318 46T449 27 M21 79Q71 38 119 77T231 52T341 74T455 49 M44 433Q96 386 151 423T253 438 M49 450Q118 417 176 451T279 464 M308 290Q349 267 383 289T453 276')
-        lake_label=(275,112) if wide else (191,91)
-        nodes=[]
+        mobile = mode == 'mobile'
+        width, height = (720, 670) if mobile else (1200, 875)
+        prefix = 'atlas-'+mode
+        nodes, routes, casings = [], [], []
+        for feature in features:
+            key = feature['properties']['id']
+            geometry = feature['geometry']
+            if geometry['type'] != 'LineString':
+                raise ValueError('Road geometry must be a georeferenced LineString')
+            d = path_for(geometry['coordinates'], mode)
+            returning = key in {'chaka-heimahe', 'heimahe-xining'}
+            routes.append(f'<path class="atlas-leg {"is-return" if returning else ""}" data-map-leg="{e(key)}" d="{d}"/>')
+            casings.append(f'<path d="{d}"/>')
         for stop in atlas['stops']:
-            x,y=stop[mode];tx,ty,anchor=labels[stop['id']]
-            nodes.append(f'''<a href="#day-{stop['days'][0]}" class="route-stop atlas-stop" role="button" data-map-stop="{stop['id']}" data-map-days="{' '.join(map(str,stop['days']))}" aria-pressed="{'true' if stop['id']=='lanzhou' else 'false'}" aria-label="{e(stop['label'])}，查看路线与停留"><circle class="map-hit" cx="{x}" cy="{y}" r="33"/><circle class="map-halo" cx="{x}" cy="{y}" r="17"/><circle class="map-pin" cx="{x}" cy="{y}" r="6"/><text class="map-place-label" x="{tx}" y="{ty}" text-anchor="{anchor}">{e(stop['label'])}</text><text class="map-stop-note" x="{tx}" y="{ty+22}" text-anchor="{anchor}">{e(stop['sub'])}</text></a>''')
-        paths=''.join(f'<path class="atlas-leg {"is-return" if key in {"chaka-heimahe","heimahe-xining"} else ""}" data-map-leg="{key}" d="{path}"/>' for key,path in legs.items())
-        north=f'<g class="atlas-north" transform="translate({width-44},31)"><text text-anchor="middle" y="-4">N</text><path d="M0 5-4 19 0 16 4 19Z"/></g>'
-        return f'''<svg class="atlas-svg atlas-{mode}" viewBox="0 0 {width} {height}" role="group" aria-label="甘南青海路线图，点击八处地点查看对应日程；示意图未按比例。">
-          <defs><pattern id="{prefix}-grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#7fa29a" stroke-width=".55" opacity=".2"/></pattern><linearGradient id="{prefix}-water" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b9d9d5"/><stop offset="1" stop-color="#7eafb3"/></linearGradient></defs>
-          <rect width="{width}" height="{height}" fill="#edf3e7"/><rect width="{width}" height="{height}" fill="url(#{prefix}-grid)"/>
-          <path class="atlas-relief" d="{terrain}"/>
-          <path class="atlas-lake-shore" d="{lake_path(mode)}" fill="url(#{prefix}-water)"/>
-          <text class="atlas-lake-label" x="{lake_label[0]}" y="{lake_label[1]}" text-anchor="middle">青海湖</text><text class="atlas-water-note" x="{lake_label[0]}" y="{lake_label[1]+22}" text-anchor="middle">QINGHAI LAKE</text>
-          <text class="atlas-region" x="{380 if wide else 205}" y="{329 if wide else 344}" text-anchor="middle">青 海</text><text class="atlas-region" x="{723 if wide else 414}" y="{410 if wide else 318}" text-anchor="middle">甘 肃</text>
-          <g class="atlas-road-casing">{''.join(f'<path d="{path}"/>' for path in legs.values())}</g><g class="atlas-routes">{paths}</g>
-          {''.join(nodes)}{north}
-          <g class="atlas-air-label" transform="translate({657 if wide else 318},{152 if wide else 269})"><path d="m0 8 22-6-10 13-3-6Z"/><text x="29" y="12">兰州进</text></g>
-          <g class="atlas-air-label" transform="translate({381 if wide else 238},{104 if wide else 37})"><path d="m0 8 22-6-10 13-3-6Z"/><text x="29" y="12">西宁出</text></g>
-          <g class="atlas-loop-note" transform="translate({45 if wide else 28},{304 if wide else 363})"><path d="M0 0h51"/><text y="25">茶卡当天往返</text><text y="46">黑马河连住两晚</text></g>
-          <text class="atlas-scale-note" x="{width-25}" y="{height-20}" text-anchor="end">方位与顺序示意 · 未按比例</text>
+            key = stop['id']
+            lon, lat = coordinates[key]
+            x, y = project([lon, lat], mode)
+            tx, ty = labels[mode][key]
+            if mobile:
+                ty -= {'lanzhou':25,'xiahe':75,'ganjia':35,'tongren':48,'xining':15,'erlangjian':20,'heimahe':20,'chaka':30}[key]
+            # The pin stays at its projected coordinate. A leader separates close labels.
+            delta_x, delta_y = x-tx, y-ty
+            norm = max(abs(delta_x)/(100 if mobile else 83), abs(delta_y)/(56 if mobile else 39), 1)
+            end_x, end_y = tx+delta_x/norm, ty+delta_y/norm
+            sw, sh = (200, 112) if mobile else (166, 78)
+            subtitle = 'D'+(' / '.join(map(str,stop['days'])))+' · '+stop['sub']
+            if mobile:
+                subtitle = phone_notes[key]
+            nodes.append(f'''<a href="#day-{stop['days'][0]}" class="atlas-stop" role="button" data-map-stop="{key}" data-map-days="{' '.join(map(str,stop['days']))}" data-lon="{lon}" data-lat="{lat}" aria-pressed="{'true' if key=='lanzhou' else 'false'}" aria-label="{e(stop['label'])}，查看路线与停留">
+              <path class="map-leader" d="M{x:.2f},{y:.2f}L{end_x:.2f},{end_y:.2f}"/>
+              <circle class="map-halo" cx="{x:.2f}" cy="{y:.2f}" r="{11 if mobile else 10}"/><circle class="map-pin" cx="{x:.2f}" cy="{y:.2f}" r="{4 if mobile else 3.6}"/>
+              <g class="map-callout"><rect class="map-hit" x="{tx-sw/2}" y="{ty-sh/2}" width="{sw}" height="{sh}" rx="3"/>
+              <text class="map-place-label" x="{tx}" y="{ty+5}" text-anchor="middle">{e(stop['label'])}</text>
+              <text class="map-stop-note" x="{tx}" y="{ty+(38 if mobile else 29)}" text-anchor="middle">{e(subtitle)}</text></g>
+            </a>''')
+        lake_d = path_for(lake, mode, close=True)
+        qx, qy = project([100.14, 36.98], mode)
+        # Grid and scale use the same projection as roads and stops.
+        grid = []
+        for lon in [99, 100, 101, 102, 103, 104]:
+            x, top = project([lon, BOUNDS[3]], mode)
+            _, bottom = project([lon, BOUNDS[1]], mode)
+            grid.append(f'<path d="M{x:.2f},{top:.2f}V{bottom:.2f}"/>')
+        for lat in [35, 36, 37]:
+            left, y = project([BOUNDS[0],lat], mode)
+            right, _ = project([BOUNDS[2],lat], mode)
+            grid.append(f'<path d="M{left:.2f},{y:.2f}H{right:.2f}"/>')
+        north_x, north_y = (664, 44) if mobile else (1120, 98)
+        scale_km = 100 if mobile else 50
+        scale_width = scale_km/111.32/math.cos(math.radians(36.2))*width/(BOUNDS[2]-BOUNDS[0])
+        sx, sy = (35, 626) if mobile else (50, 810)
+        tx, ty = project([100.80,37.50],mode)
+        return f'''<svg class="atlas-svg atlas-{mode}" viewBox="0 0 {width} {height}" role="group" data-projection="EPSG:3857" aria-label="真实地理绘制的甘南青海路线地图，北朝上，点击地点或天次查看行程。">
+          <defs><linearGradient id="{prefix}-water" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#a9d5d4" stop-opacity=".18"/><stop offset="1" stop-color="#3d929c" stop-opacity=".38"/></linearGradient><clipPath id="{prefix}-lake"><path d="{lake_d}"/></clipPath></defs>
+          <rect class="atlas-paper" width="{width}" height="{height}"/>
+          <use class="atlas-map-art" href="#atlas-map-paint" transform="translate(0 {32 if mobile else 34}) scale({.6 if mobile else 1})"/>
+          <g class="atlas-graticule">{''.join(grid)}</g>
+          <path class="atlas-lake-shore" data-geographic-feature="qinghai-lake" d="{lake_d}" fill="url(#{prefix}-water)"/>
+          <text class="atlas-lake-label" x="{qx:.2f}" y="{qy:.2f}" text-anchor="middle">青海湖</text><text class="atlas-water-note" x="{qx:.2f}" y="{qy+(22 if mobile else 24):.2f}" text-anchor="middle">QINGHAI LAKE</text>
+          <text class="atlas-mountain-label" x="{tx:.2f}" y="{ty:.2f}" transform="rotate(-12 {tx:.2f} {ty:.2f})">祁 连 山 脉</text>
+          <g class="atlas-road-casing">{''.join(casings)}</g><g class="atlas-routes">{''.join(routes)}</g>
+          {''.join(nodes)}
+          <g class="atlas-north" transform="translate({north_x} {north_y})"><text text-anchor="middle" y="-13">N</text><path class="north-light" d="M0-3 10 23 0 17Z"/><path d="M0-3-10 23 0 17Z"/><circle cy="11" r="24"/></g>
+          <g class="atlas-scale" transform="translate({sx} {sy})"><path d="M0-5V0H{scale_width:.2f}V-5M{scale_width/2:.2f} 0v-4"/><text y="24">0</text><text x="{scale_width:.2f}" y="24" text-anchor="end">{scale_km} km</text></g>
+          <text class="atlas-coordinate-note" x="{width-38}" y="{height-21}" text-anchor="end">{ '北朝上 · 真实地理' if mobile else '98°24′E — 104°21′E  /  34°33′N — 37°51′N'}</text>
         </svg>'''
 
-    tabs=''.join(f'<button type="button" role="tab" id="map-tab-{day["day"]}" data-map-day="{day["day"]}" aria-controls="route-preview" aria-selected="{str(day["day"]==1).lower()}" aria-pressed="{str(day["day"]==1).lower()}" tabindex="{0 if day["day"]==1 else -1}"><span>D{day["day"]}</span><small>{e(day["title"].split("，")[0].replace("去拉卜楞的慢时光","拉卜楞").replace("隆务寺之后","同仁").replace("二郎剑看湖","青海湖").replace("带着湖色返回西宁","返西宁").replace("从西宁","回自贡").replace("甘加草原","甘加").replace("茶卡当天往返","茶卡往返"))}</small></button>' for day in atlas['days'])
+    short_titles=['兰州','拉卜楞','甘加同仁','回西宁','青海湖','茶卡往返','返西宁','回自贡']
+    tabs=''.join(f'<button type="button" role="tab" id="map-tab-{d["day"]}" data-map-day="{d["day"]}" aria-controls="route-preview" aria-selected="{str(d["day"]==1).lower()}" aria-pressed="{str(d["day"]==1).lower()}" tabindex="{0 if d["day"]==1 else -1}"><span>D{d["day"]}</span><small>{short_titles[d["day"]-1]}</small></button>' for d in atlas['days'])
     options=''.join(f'<option value="{d["day"]}">D{d["day"]} · {e(d["title"])}</option>' for d in atlas['days'])
-    return f'''<section class="route-atlas" id="route-atlas" aria-labelledby="atlas-title"><div class="atlas-heading"><div><span class="kicker">ROUTE ATLAS · 一路向西</span><h3 id="atlas-title">把八天，落在地图上。</h3></div><span class="atlas-direction">兰州进 · 西宁出</span></div><div class="atlas-controls"><div class="map-day-tabs" role="tablist" aria-label="在地图预览旅行天次">{tabs}</div><label class="map-day-select" for="map-day"><span>看哪一天</span><select id="map-day">{options}</select></label></div><div class="atlas-canvas">{diagram('wide')}{diagram('mobile')}</div><div class="atlas-legend"><span><i></i>主线</span><span><i class="return"></i>返回 / 往返</span><small>点地点看停留，点日期看走法</small></div><article class="atlas-preview" id="route-preview" role="tabpanel" aria-labelledby="map-tab-1"><div class="map-preview-image">{picture('lanzhou')}</div><div class="map-preview-copy"><span id="map-preview-day" class="kicker">D1 · 接机入城</span><h4 id="map-preview-title" role="status">兰州落脚</h4><p id="map-preview-summary">自贡到天府，飞抵兰州。先入住，再看黄河边的晚风。</p><div class="map-preview-actions"><a class="text-link" id="map-preview-place" href="#place-zhongshan" data-place="zhongshan">看地点与入口</a><a class="text-link" id="map-preview-itinerary" href="#day-1" data-day="1">看D1完整行程</a></div></div></article><details class="atlas-notes"><summary>地图说明与实际导航</summary><p>这是路线顺序与大致方位的旅行示意，曲线不代表实际道路。甘加停车点和每日行车路线由司机前晚核实；查看地点详情中的外部地图进行实际导航。青海湖轮廓据 Natural Earth 公共领域数据绘制，画幅作了示意适配。</p><a href="{e(atlas['lake_source'])}" target="_blank" rel="noopener noreferrer">湖岸轮廓数据出处</a></details></section>'''
+    return f'''<section class="route-atlas" id="route-atlas" aria-labelledby="atlas-title">{definitions}
+      <div class="atlas-heading"><div><span class="kicker">A WATERCOLOR ATLAS · 山湖之间</span><h3 id="atlas-title">沿着山脉，走向湖蓝。</h3></div><span class="atlas-direction">兰州进 <i>→</i> 西宁出<span>甘南 · 青海 · 八日</span></span></div>
+      <div class="atlas-controls"><div class="map-day-tabs" role="tablist" aria-label="在地图预览旅行天次">{tabs}</div><label class="map-day-select" for="map-day"><span>旅行天次</span><select id="map-day">{options}</select></label></div>
+      <div class="atlas-map-frame"><div id="atlas-viewport" class="atlas-viewport" tabindex="0" role="region" aria-label="路线地图，可用放大按钮查看细节"><div class="atlas-canvas">{diagram('wide')}{diagram('mobile')}</div></div><div class="atlas-zoom" aria-label="地图缩放"><button type="button" data-map-zoom="in" aria-label="放大地图">＋</button><button type="button" data-map-zoom="out" aria-label="缩小地图" disabled>−</button><button type="button" data-map-zoom="reset" aria-label="还原全图">全图</button><output id="map-zoom-status" aria-live="polite">100%</output></div><span class="atlas-pan-hint">放大后可滑动地图查看</span></div>
+      <div class="atlas-legend"><span><i></i>当天行程</span><span><i class="return"></i>返回 / 往返</span><small>点地名看停留 · 线路依据公开公路路网</small></div>
+      <article class="atlas-preview" id="route-preview" role="tabpanel" aria-labelledby="map-tab-1"><div class="map-preview-image">{picture('lanzhou')}</div><div class="map-preview-copy"><span id="map-preview-day" class="kicker">D1 · 接机入城</span><h4 id="map-preview-title" role="status">兰州落脚</h4><p id="map-preview-summary">自贡到天府，飞抵兰州。先入住，再看黄河边的晚风。</p><div class="map-preview-actions"><a class="text-link" id="map-preview-place" href="#place-zhongshan" data-place="zhongshan">看地点与入口</a><a class="text-link" id="map-preview-itinerary" href="#day-1" data-day="1">看D1完整行程</a></div></div></article>
+      <details class="atlas-notes"><summary>地图依据与实际导航</summary><div class="atlas-source-body"><p>地点按真实经纬度绘制，南北朝向与比例一致；近邻地点用引线分开标注。地形以真实高程为底稿作水彩重绘，湖岸据 Natural Earth 数据叠加。线路采用 OpenStreetMap / OSRM 公路路网参考，不含实时路况、施工与临时管制；甘加标注代表公共道路区域，具体许可停车点仍由司机确认。</p><p class="atlas-attribution">路网 © OpenStreetMap contributors（ODbL） · 地形 Mapzen / AWS，底层 SRTM、GMTED2010 · 湖岸 Natural Earth（公共领域）</p><div class="atlas-source-links"><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">路网与地点</a><a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noopener noreferrer">高程数据</a><a href="{e(atlas['lake_source'])}" target="_blank" rel="noopener noreferrer">湖岸数据</a></div></div></details>
+    </section>'''

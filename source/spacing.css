@@ -1,0 +1,73 @@
+/* 2026-12-02: trim accumulated whitespace while retaining readable text and touch targets. */
+@media screen {
+ .section{padding-top:64px;padding-bottom:64px}
+ .section>.wrap{padding-top:22px;padding-bottom:26px}
+ .section-head{margin-bottom:28px;gap:28px}
+ .overview-index-title{margin-top:28px;padding-top:23px}
+ .stops-strip>a{min-height:100px;padding:16px 0}
+ .planning-shortcuts{margin-top:23px;gap:25px}
+ .landscapes{padding-bottom:52px}
+ .itinerary>.wrap{padding-top:27px}
+ .daytabs{margin-bottom:24px}
+ .day-panel{padding-bottom:32px;margin-bottom:40px!important}
+ .day-stats{padding-top:17px;padding-bottom:17px}
+ .day-stopline{margin-bottom:20px;padding-top:9px;padding-bottom:9px}
+ .day-layout{gap:32px;padding-top:10px}
+ .agenda-item{padding-top:18px;padding-bottom:18px}
+ .detail-body ol>li{margin-bottom:17px}
+ .day-utility{padding-top:17px;margin-top:21px}
+ .day-plan-choice{margin-bottom:24px}
+ .city-explore{margin-top:32px;margin-bottom:46px}
+ .city-index{margin-bottom:23px;padding-top:7px;padding-bottom:7px}
+ .city-heading{margin-bottom:18px;padding-bottom:13px}
+ .city-intro{margin-bottom:20px}
+ .explore-grid{gap:28px}
+ .hotel-ticket{padding:26px}
+ .night-strip{margin-bottom:23px}
+ .transport-section{padding-top:48px;padding-bottom:48px}
+ .transport-layout{gap:36px}
+ .food-city{margin-top:28px;margin-bottom:42px}
+ .food-city-note{margin-bottom:21px}
+ .dish-grid{gap:26px 28px}
+ .dish-card{padding-bottom:20px}
+ .place-grid{gap:16px 24px}
+ .place-card{padding-top:20px;padding-bottom:20px}
+ .prepare-layout{gap:40px}
+ .return-grid{gap:42px}
+ .sources-section{padding-top:48px;padding-bottom:48px}
+}
+@media screen and (max-width:760px) {
+ .section{padding-top:40px;padding-bottom:40px}
+ .section>.wrap{padding-top:20px;padding-bottom:22px}
+ .section-head{margin-bottom:22px}
+ .section-head .section-aside{margin-top:14px}
+ .overview-index-title{margin-top:22px;padding-top:18px}
+ .stops-strip>a{min-height:112px;padding:14px 0}
+ .planning-shortcuts{margin-top:20px;gap:14px 22px}
+ .landscapes{padding-bottom:38px}
+ .itinerary>.wrap{padding-top:22px}
+ .daytabs{margin-bottom:18px}
+ .day-panel{padding-bottom:24px;margin-bottom:32px!important}
+ .day-stats{padding-top:12px;padding-bottom:12px}
+ .day-stopline{padding-top:7px;padding-bottom:7px;margin-bottom:16px}
+ .day-layout{padding-top:0}
+ .agenda-item{padding-top:17px;padding-bottom:17px}
+ .day-companion{padding-top:17px}
+ .day-utility{padding-top:16px;margin-top:16px}
+ .day-plan-choice{margin-bottom:20px}
+ .city-explore{margin-top:24px;margin-bottom:32px}
+ .city-index{margin-bottom:20px;padding-top:6px;padding-bottom:6px}
+ .city-heading{margin-bottom:16px;padding-bottom:12px}
+ .city-intro{margin-bottom:19px}
+ .explore-grid{row-gap:24px;column-gap:18px}
+ .hotel-ticket{padding:22px 20px}
+ .transport-section{padding-top:36px;padding-bottom:36px}
+ .transport-layout{gap:22px}
+ .food-city{margin-top:24px;margin-bottom:34px}
+ .food-city-note{margin-bottom:18px}
+ .dish-grid{gap:24px 18px}
+ .place-grid{gap:14px 20px}
+ .place-card{padding-top:18px;padding-bottom:18px}
+ .prepare-layout,.return-grid{gap:25px}
+ .sources-section{padding-top:36px;padding-bottom:36px}
+}
