@@ -65,13 +65,28 @@ def render(data, manifest, root, offline=True):
         task_label = {'transport':'上车与接驳','meal':'看看怎么点','visit':'入园与走法','rest':'休息安排','stay':'入住与核验'}.get(kind,'操作细节')
         target = it.get('to_id') or it.get('place_id')
         chip = reading['item_chips'].get(it['id'], '')
-        duration = f'{it["start"]}–{it["end"]}'
+        duration = f'<span>{it["start"]}</span><small>–{it["end"]}</small>'
+        kind_label={'transport':'在路上','meal':'一餐一味','visit':'沿途看见','rest':'歇一歇','stay':'今晚落脚'}.get(kind,'旅行安排')
         steps = ''.join(f'<li><strong>{e(s["label"])}</strong><p>{e(s["detail"])}</p></li>' for s in it.get('steps', []))
         address = loc(target, '查址') if target else ''
-        related = ''.join(f'<a class="inline-alternative" href="#{fallback_ids[id(a)]}">{icon("weather")}变化时怎么走</a>' for a in decision_links.get(it['id'], []))
+        def alternative_label(a):
+            title=a['title']
+            if '日月山直接跳过' in title:return '日月山可跳过'
+            if '想去博物院' in title:return '想去博物院时'
+            if '落地晚' in title:return '航班晚到时'
+            if '延误' in title:return '航班有变时'
+            if '大风' in title and '不适' in title:return '风大或不适时'
+            if any(word in title for word in ['不适','身体','症状']):return '身体不适时'
+            if any(word in title for word in ['风雨','天气','雷雨','大风','下雨','雨雾','雨风']):return '天气有变时'
+            if any(word in title for word in ['道路','封闭','封路']):return '道路有变时'
+            if any(word in title for word in ['博物院','预约','闭馆','不开放']):return '参观有变时'
+            return '备用走法'
+        related = ''.join(f'<a class="inline-alternative" aria-label="{e(a["title"])}" href="#{fallback_ids[id(a)]}">{icon("weather")}{alternative_label(a)}</a>' for a in decision_links.get(it['id'], []))
         if it['id'] in {'d2-labrang','d3-grass','d4-longwu','d5-lake','d6-chaka'}:
             asset = reading['place_images'].get(it.get('place_id'))
             visual = photo(asset,'agenda-photo') if asset else ''
+            visit_note=refinement.get('sight_summaries',{}).get(it.get('place_id'),it['detail'].split('。')[0]+'。')
+            visual += f'<p class="stop-visit-note">{e(visit_note)}</p>'
             appearance = 'main-stop'
         else:
             visual = ''
@@ -89,7 +104,7 @@ def render(data, manifest, root, offline=True):
         arrangement_badge=f'<span class="arrangement-badge" data-arrangement-badge="{arrangement_id}">待落实</span>' if arrangement_id else ''
         return f'''<article class="agenda-item {appearance}" id="{it['id']}">
           <div class="stop-marker">{icon(symbol)}</div><div class="stop-body">
-          <div class="stop-top"><time>{duration}</time>{address}</div><h4 tabindex="-1">{e(it['title'])}</h4>{arrangement_badge}{endpoints}
+          <div class="stop-top"><time>{duration}</time><span class="step-kind">{icon(symbol)}{kind_label}</span>{address}</div><h4 tabindex="-1">{e(it['title'])}</h4>{arrangement_badge}{endpoints}
           {f'<p class="action-chip">{e(chip)}</p>' if chip else ''}{hard}
           <div class="stop-visual-row">{visual}<details class="action-detail"><summary>{task_label}</summary><div class="detail-body"><p class="full-summary">{e(it['detail'])}</p><ol>{steps}</ol><div class="detail-links">{from_link}{refs(it.get('source_ids',[]))}</div></div></details></div>{related}
           </div></article>'''
@@ -101,11 +116,12 @@ def render(data, manifest, root, offline=True):
 
     def day_panel(n, day):
         view = reading['days'][n-1]
-        stay = loc(day['stay_id'],'今晚住哪') if day.get('stay_id') else '<span>'+icon('bed')+'今晚回自贡</span>'
+        stay_city=next((h['city'] for h in data['hotels'] if h['pid']==day.get('stay_id')),'今晚住宿')
+        stay = loc(day['stay_id'],'住在'+stay_city) if day.get('stay_id') else '<strong>回到自贡</strong>'
         return_action = '<a href="#return">重算</a>' if n==8 else ''
-        high = f'<div class="day-essential {"health-essential" if n in [2,5] else ""}">{icon("health" if n in [2,5] else "plane" if n==8 else "weather" if n==6 else "check")}<p>{e(view["action"])}</p>{return_action}</div>'
+        high = f'<div class="day-essential {"health-essential" if n in [2,5] else ""}">{icon("health" if n in [2,5] else "plane" if n==8 else "weather" if n==6 else "check")}<span class="essential-label">这天记住</span><p>{e(view["action"])}</p>{return_action}</div>'
         conservative = f'<details class="day-alert"><summary>首次上高原，查看临夏过夜变体</summary><div class="detail-body"><p>{e(day["conservative"])}</p>{loc("linxia","临夏住宿片区")}</div></details>' if day.get('conservative') else ''
-        day_title = f'<div class="day-title"><span class="day-no">{n:02d}</span><div><span class="kicker">{e(view["label"])}</span><h3 id="day-title-{n}">{e(day["title"])}</h3></div></div>'
+        day_title = f'<div class="day-title"><span class="day-no"><small>DAY</small>{n:02d}</span><div><span class="kicker">{e(view["label"])}</span><h3 id="day-title-{n}">{e(day["title"])}</h3></div></div>'
         extras=[p for p in data['places'] if p.get('optional') and n in p.get('days',[])]
         choices='<div class="day-choices"><h4>有余裕时，或换一种走法</h4>'+''.join(f'<a href="#place-{p["id"]}" data-place="{p["id"]}"><span>{e(p["description"].get("visit_duration","短停"))}</span>{e(p["name"])}</a>' for p in extras)+'</div>' if extras else ''
         background=reading.get('backgrounds',{}).get('day_images',[v['image'] for v in reading['days']])[n-1]
@@ -130,11 +146,11 @@ def render(data, manifest, root, offline=True):
         next_day=f'<a class="text-link" href="#day-{n+1}" data-day="{n+1}">下一天 · {city[n]}</a>' if n<8 else '<a class="text-link" href="#return">返程倒推</a>'
         companion=['lanzhou-second','temple-detail','ganjia-second','longwu-second','hero-second','heimahe','xining-second','xnn-2'][n-1]
         return f'''<article class="day-panel tone-{view['tone']}" id="day-{n}" data-scene="{background}" aria-labelledby="day-title-{n}">
-          <div class="day-scene">{photo(view['image'],'day-photo')}<div class="scene-copy">{day_title}<p>{e(day['area'])}</p></div><span class="scene-credit">据实拍生成 · 景观参考</span></div>{high}
-          <div class="day-stats"><span>{icon('bus')}{e(day['drive'])}</span><span>{icon('mountain')}{e(day['altitude'])}</span>{stay}<a class="text-link" id="day-{n}-address" href="#places" data-address-day="{n}">查这一天的地址</a></div>{stopline}
+          <header class="day-scene"><div class="scene-copy">{day_title}<p class="day-route-line">{e(day['area'])}</p><p class="day-opening">{e(view['short'])}</p><span class="day-page-mark">山湖之间 / 八日旅行手记</span></div><figure class="day-watercolor">{photo(view['image'],'day-photo')}<figcaption><span>{e(view['label'])}</span><small>据实拍重绘 · 景观参考</small></figcaption></figure></header>
+          <div class="day-stats"><div class="day-fact">{icon('bus')}<span><small>路上时间</small><strong>{e(day['drive'])}</strong></span></div><div class="day-fact">{icon('mountain')}<span><small>海拔参考</small><strong>{e(day['altitude'])}</strong></span></div><div class="day-fact">{icon('bed')}<span><small>今晚落脚</small>{stay}</span></div><a class="text-link day-address" id="day-{n}-address" href="#places" data-address-day="{n}">{icon('map')}当天地址</a></div>{high}{stopline}
           {d7_choices() if n==7 else ''}
-          <div class="day-layout"><div class="day-agenda"><div class="day-all"><span>参考时段 · 尚未预订</span><button data-expand-day="{n}">展开当天步骤</button></div>{''.join(agenda(it,n) for it in day['items'])}</div>
-          <aside class="day-companion"><div class="day-postcard">{photo(companion)}<div><span class="kicker">换个角度 · 同一程风景</span><p>{e(view['short'])}</p>{chapter_mark('wheel' if n in [2,4] else 'salt' if n==6 else 'lake' if n==5 else 'contour')}</div></div>{conservative}{choices}<details class="day-notes"><summary>当天提醒与完整路程</summary><div class="detail-body"><p>{e(day['focus'])}</p><p>{e(day['km'])}（估算）</p><p class="serif">{e(day['story'])}</p></div></details><div class="fallback-heading">{icon('weather')}情况有变时</div>{''.join(alternative(a) for a in day['alternatives'])}</aside></div>
+          <div class="day-layout"><div class="day-agenda"><div class="day-all"><span><b>今日节奏</b><small>时段为规划参考</small></span><button data-expand-day="{n}">展开当天步骤</button></div>{''.join(agenda(it,n) for it in day['items'])}</div>
+          <aside class="day-companion" aria-label="D{n}随行小笺"><div class="day-margin-title"><span>FIELD NOTES</span><h4>随行小笺</h4></div><div class="day-postcard">{photo(companion)}<div><span class="kicker">换个角度，看这一程</span><p>{e(day['story'].split('。')[0]+'。')}</p>{chapter_mark('wheel' if n in [2,4] else 'salt' if n==6 else 'lake' if n==5 else 'contour')}</div></div>{conservative}{choices}<details class="day-notes"><summary>当天提醒与完整路程</summary><div class="detail-body"><p>{e(day['focus'])}</p><p>{e(day['km'])}（估算）</p><p class="serif">{e(day['story'])}</p></div></details><div class="fallback-heading">{icon('weather')}情况有变时</div>{''.join(alternative(a) for a in day['alternatives'])}</aside></div>
           <div class="day-utility"><div>{quicklinks}</div>{next_day}</div></article>'''
 
     def d7_choices():
@@ -289,7 +305,7 @@ def render(data, manifest, root, offline=True):
     }
     if 'pattern-wheel' in images:
         substitutions['WHEEL']=picture('pattern-wheel','motif-picture')
-    css=(root/'style.css').read_text()+'\n'+((root/'refinement.css').read_text() if (root/'refinement.css').exists() else '')+'\n'+(root/'atlas.css').read_text()+'\n'+(root/'spacing.css').read_text()+'\n'+(root/'polish.css').read_text()
+    css=(root/'style.css').read_text()+'\n'+((root/'refinement.css').read_text() if (root/'refinement.css').exists() else '')+'\n'+(root/'atlas.css').read_text()+'\n'+(root/'spacing.css').read_text()+'\n'+(root/'polish.css').read_text()+'\n'+(root/'journal.css').read_text()
     for token, name in [('@@font_serif@@','title-serif.woff2'),('@@font_num@@','numbers.woff2')]:
         body=(root/'fonts'/name).read_bytes()
         if offline:

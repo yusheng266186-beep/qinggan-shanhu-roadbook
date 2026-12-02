@@ -359,7 +359,7 @@
     for(const [id,original]of Object.entries(d7Original)){
       const item={...original,...(id==='d7-breakfast'?plan?.breakfast:{}),...overrides[id]},article=document.getElementById(id);
       if(!article)continue;
-      $('time',article).textContent=item.start+'–'+item.end;$('h4',article).textContent=item.title;
+      $('time',article).innerHTML='<span>'+escape(item.start)+'</span><small>–'+escape(item.end)+'</small>';$('h4',article).textContent=item.title;
       $('.full-summary',article).textContent=item.detail;
       const list=$('.detail-body>ol',article);if(list)list.innerHTML=(item.steps||[]).map(s=>`<li><strong>${escape(s.label)}</strong><p>${escape(s.detail)}</p></li>`).join('');
       const link=$('.stop-top [data-place]',article),pid=item.to_id||item.place_id;

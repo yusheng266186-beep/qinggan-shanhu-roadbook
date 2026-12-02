@@ -25,6 +25,10 @@ python3 -m http.server 8000 --directory dist
 
 GitHub Actions从源码构建并发布`dist/`，无需第三方地图密钥或运行时CDN。地图[路网与地点 © OpenStreetMap contributors（ODbL）](https://www.openstreetmap.org/copyright)，高程来自[Mapzen / AWS Terrain Tiles](https://registry.opendata.aws/terrain-tiles/)，湖岸来自[公有领域Natural Earth数据](https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_10m_lakes.geojson)。
 
+## 每日行程版式
+
+八天连续阅读采用浅纸色手记：日期、标题和路线放在图外，水彩图版独立呈现；时间索引与行动分列，重点游览图卡和随行小笺各有层次。手机单列，大字号时将时间移回正文上方。样式集中在`source/journal.css`，沿用全部行程锚点和原有交互。
+
 ## 今日随行与旅行安排
 
 封面和手机底部“随行”进入短面板，手动选D1–D8和当前步骤；完整行程、地图与查址保持独立。出发日期和确认状态在“旅行安排”管理，只存当前浏览器。“已确认”须由你核对订单后手动标记，不代表网站代订。群聊摘要跟随人数、预算、D7走法与状态更新，使用前可先预览。
