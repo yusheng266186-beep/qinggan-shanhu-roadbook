@@ -147,7 +147,7 @@ def render(data, manifest, root, offline=True):
         companion=['lanzhou-second','temple-detail','ganjia-second','longwu-second','hero-second','heimahe','xining-second','xnn-2'][n-1]
         return f'''<article class="day-panel tone-{view['tone']}" id="day-{n}" data-scene="{background}" aria-labelledby="day-title-{n}">
           <header class="day-scene"><div class="scene-copy">{day_title}<p class="day-route-line">{e(day['area'])}</p><p class="day-opening">{e(view['short'])}</p><span class="day-page-mark">山湖之间 / 八日旅行手记</span></div><figure class="day-watercolor">{photo(view['image'],'day-photo')}<figcaption><span>{e(view['label'])}</span><small>据实拍重绘 · 景观参考</small></figcaption></figure></header>
-          <div class="day-stats"><div class="day-fact">{icon('bus')}<span><small>路上时间</small><strong>{e(day['drive'])}</strong></span></div><div class="day-fact">{icon('mountain')}<span><small>海拔参考</small><strong>{e(day['altitude'])}</strong></span></div><div class="day-fact">{icon('bed')}<span><small>今晚落脚</small>{stay}</span></div><a class="text-link day-address" id="day-{n}-address" href="#places" data-address-day="{n}">{icon('map')}当天地址</a></div>{high}{stopline}
+          <div class="day-brief"><div class="day-stats"><div class="day-fact">{icon('bus')}<span><small>路上时间</small><strong>{e(day['drive'])}</strong></span></div><div class="day-fact">{icon('mountain')}<span><small>海拔参考</small><strong>{e(day['altitude'])}</strong></span></div><div class="day-fact">{icon('bed')}<span><small>今晚落脚</small>{stay}</span></div><a class="text-link day-address" id="day-{n}-address" href="#places" data-address-day="{n}">{icon('map')}当天地址</a></div>{high}{stopline}</div>
           {d7_choices() if n==7 else ''}
           <div class="day-layout"><div class="day-agenda"><div class="day-all"><span><b>今日节奏</b><small>时段为规划参考</small></span><button data-expand-day="{n}">展开当天步骤</button></div>{''.join(agenda(it,n) for it in day['items'])}</div>
           <aside class="day-companion" aria-label="D{n}随行小笺"><div class="day-margin-title"><span>FIELD NOTES</span><h4>随行小笺</h4></div><div class="day-postcard">{photo(companion)}<div><span class="kicker">换个角度，看这一程</span><p>{e(day['story'].split('。')[0]+'。')}</p>{chapter_mark('wheel' if n in [2,4] else 'salt' if n==6 else 'lake' if n==5 else 'contour')}</div></div>{conservative}{choices}<details class="day-notes"><summary>当天提醒与完整路程</summary><div class="detail-body"><p>{e(day['focus'])}</p><p>{e(day['km'])}（估算）</p><p class="serif">{e(day['story'])}</p></div></details><div class="fallback-heading">{icon('weather')}情况有变时</div>{''.join(alternative(a) for a in day['alternatives'])}</aside></div>
@@ -300,12 +300,12 @@ def render(data, manifest, root, offline=True):
       'MOBILE_DOCK':''.join(f'<a href="#{key}">{icon(iconnames[key])}<span>{label}</span></a>' for key,label in navnames.items()),
       'DATA':j(data),'MEDIA':j(public_media),'READING':j(reading),'MARKDOWN':j((root/'exports/roadbook.md').read_text()),
       'REFINEMENT':j({k:v for k,v in refinement.items() if k in {'checked_at','day_briefs','d7_variants','sight_summaries','meal_labels','city_intros'}}),
-      'JS':(root/'app.js').read_text()+'\n'+(root/'companion.js').read_text(),
+      'JS':(root/'app.js').read_text()+'\n'+(root/'companion.js').read_text()+'\n'+(root/'controls.js').read_text(),
       'FONT_LICENSE':(root/'fonts/OFL-NotoSerifSC.txt').read_text().replace('--','—'),
     }
     if 'pattern-wheel' in images:
         substitutions['WHEEL']=picture('pattern-wheel','motif-picture')
-    css=(root/'style.css').read_text()+'\n'+((root/'refinement.css').read_text() if (root/'refinement.css').exists() else '')+'\n'+(root/'atlas.css').read_text()+'\n'+(root/'spacing.css').read_text()+'\n'+(root/'polish.css').read_text()+'\n'+(root/'journal.css').read_text()+'\n'+(root/'mobile.css').read_text()
+    css=(root/'style.css').read_text()+'\n'+((root/'refinement.css').read_text() if (root/'refinement.css').exists() else '')+'\n'+(root/'atlas.css').read_text()+'\n'+(root/'spacing.css').read_text()+'\n'+(root/'polish.css').read_text()+'\n'+(root/'journal.css').read_text()+'\n'+(root/'mobile.css').read_text()+'\n'+(root/'material.css').read_text()
     for token, name in [('@@font_songti@@','songti.woff2'),('@@font_songti_semibold@@','songti-semibold.woff2')]:
         body=(root/'fonts'/name).read_bytes()
         if offline:
