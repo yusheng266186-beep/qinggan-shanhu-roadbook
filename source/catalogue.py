@@ -49,7 +49,21 @@ def manifest_for(root, online_dir):
         target=f'{id}.{digest[:12]}.webp'
         (assets/target).write_bytes(body)
         output.append({**m,'url':'assets/'+target,'sha256':digest})
-    retained={Path(m['url']).name for m in output}
+    responsive_path=root/'responsive-media.json'
+    extra_retained=set()
+    if responsive_path.exists():
+        responsive=json.loads(responsive_path.read_text())['images']
+        for m in output:
+            variants=responsive.get(m['id'],{}).get('variants',[])
+            m['responsive']=[]
+            for v in variants:
+                body=(root/v['file']).read_bytes();digest=hashlib.sha256(body).hexdigest()
+                if digest!=v['sha256']:raise ValueError('Responsive image integrity mismatch')
+                name=f'{m["id"]}-{v["width"]}.{digest[:12]}.webp';(assets/name).write_bytes(body);extra_retained.add(name)
+                m['responsive'].append({**v,'url':'assets/'+name})
+            if m['responsive']:
+                m['srcset']=', '.join(v['url']+' '+str(v['width'])+'w' for v in m['responsive'])
+    retained={Path(m['url']).name for m in output}|extra_retained
     for stale in assets.glob('*.webp'):
         if stale.name not in retained:stale.unlink()
     delivery={**original,'notice':f'{len(output)}幅生成图；图集按实际地点和独立实拍视角组织，原片仅留制作源，图注与来源随当前图更新。','images':output}

@@ -4,7 +4,7 @@
 
 [打开旅游攻略](https://yusheng266186-beep.github.io/qinggan-shanhu-roadbook/)
 
-包含八日逐站安排、真实地理水彩地图、16处游览地点、分城食单、酒店候选、预算、行前清单、返程倒推及完整离线保存。地图使用真实经纬度、统一Mercator投影、真实高程参考和公开公路轨迹；可点天次、地点或放大滑动。手机用引线分开近邻标注，保持真实点位。路网参考不含实时路况；甘加具体许可停车点仍须司机核实。
+包含今日随行、手动安排确认、群聊摘要、轻量/高清双离线版、八日逐站安排、真实地理水彩地图、16处游览地点、分城食单、酒店候选、预算、行前清单、返程倒推及完整离线保存。地图使用真实经纬度、统一Mercator投影、真实高程参考和公开公路轨迹；可点天次、地点或放大滑动。手机用引线分开近邻标注，保持真实点位。路网参考不含实时路况；甘加具体许可停车点仍须司机核实。
 
 ## 本地构建
 
@@ -24,6 +24,14 @@ python3 -m http.server 8000 --directory dist
 - `source/app.js`：筛选、地图、图集、预算与保存。
 
 GitHub Actions从源码构建并发布`dist/`，无需第三方地图密钥或运行时CDN。地图[路网与地点 © OpenStreetMap contributors（ODbL）](https://www.openstreetmap.org/copyright)，高程来自[Mapzen / AWS Terrain Tiles](https://registry.opendata.aws/terrain-tiles/)，湖岸来自[公有领域Natural Earth数据](https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_10m_lakes.geojson)。
+
+## 今日随行与旅行安排
+
+封面和手机底部“随行”进入短面板，手动选D1–D8和当前步骤；完整行程、地图与查址保持独立。出发日期和确认状态在“旅行安排”管理，只存当前浏览器。“已确认”须由你核对订单后手动标记，不代表网站代订。群聊摘要跟随人数、预算、D7走法与状态更新，使用前可先预览。
+
+线上响应图片按设备选择480/960/1440宽度，图集保留原图；高清地图接近视口才加载。网页提供约13.8MB轻量版与约42.3MB高清版，两版均包含完整57图、字体、8天和工具。普通构建仍只用Python标准库。更换图片后，安装Pillow并执行`python3 source/optimize_media.py`可重新准备响应素材。
+
+编辑`source/companion.py`中的安排条目，交互见`companion.js`，阅读和手机细节见`polish.css`。`qa-six.mjs`为新增功能检查，需自行准备Playwright与Edge。
 
 ## 图片与资料说明
 

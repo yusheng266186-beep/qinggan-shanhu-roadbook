@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Build the portable HTML and the hosted static site from one itinerary snapshot."""
-import base64, hashlib, html, json, re, shutil, sys
+import base64, hashlib, html, json, re, shutil, sys, copy
 from pathlib import Path
 P=Path(__file__).resolve().parent
 OUT=P.parent/'dist'; OUT.mkdir(exist_ok=True)
@@ -32,6 +32,14 @@ offline, used = render(d,manifest,P,offline=True)
 online, _ = render(d,manifest,P,offline=False)
 (OUT/'index.html').write_text(online)
 (P.parent/'山湖之间-自贡往返青甘八日.html').write_text(offline)
+responsive=json.loads((P/'responsive-media.json').read_text())['images']
+lite_manifest=copy.deepcopy(manifest)
+for item in lite_manifest['images']:
+    variant=responsive[item['id']]['lite'];item.update(variant)
+lite, _ = render(d,lite_manifest,P,offline=True)
+lite=lite.replace('data-page-mode="offline"','data-page-mode="offline" data-edition="lite"',1)
+(P.parent/'山湖之间-轻量随行版.html').write_text(lite)
+
 legacy=OUT/'山湖之间-离线路书.html'
 if legacy.exists():legacy.unlink()
 download_dir=OUT/'offline';download_dir.mkdir(exist_ok=True)
@@ -44,9 +52,19 @@ retained={Path(part['url']).name for part in parts}
 for stale in download_dir.glob('*.bin'):
     if stale.name not in retained:stale.unlink()
 (download_dir/'manifest.json').write_text(json.dumps({'filename':'山湖之间-自贡往返青甘八日.html','bytes':len(body),'sha256':hashlib.sha256(body).hexdigest(),'parts':parts},ensure_ascii=False))
+lite_dir=OUT/'offline-lite';lite_dir.mkdir(exist_ok=True);lite_body=lite.encode('utf-8');lite_parts=[]
+for n,start in enumerate(range(0,len(lite_body),chunk_size),1):
+    chunk=lite_body[start:start+chunk_size];digest=hashlib.sha256(chunk).hexdigest();filename=f'part-{n:02d}.{digest[:12]}.bin'
+    (lite_dir/filename).write_bytes(chunk);lite_parts.append({'url':'offline-lite/'+filename,'bytes':len(chunk),'sha256':digest})
+keep={Path(p['url']).name for p in lite_parts}
+for stale in lite_dir.glob('*.bin'):
+    if stale.name not in keep:stale.unlink()
+(lite_dir/'manifest.json').write_text(json.dumps({'filename':'山湖之间-轻量随行版.html','bytes':len(lite_body),'sha256':hashlib.sha256(lite_body).hexdigest(),'parts':lite_parts},ensure_ascii=False))
+
 snapshot=json.dumps(d,ensure_ascii=False,indent=2)
 (OUT/'itinerary.json').write_text(snapshot)
 (P/'exports/itinerary.json').write_text(snapshot)
 for name in ['roadbook.md','budget.csv']:
     shutil.copy2(P/'exports'/name,OUT/name)
+print(f'Lite edition {len(lite_body):,} bytes; full edition {len(body):,} bytes')
 print(f'Built online {len(online.encode()):,} bytes; offline {len(offline.encode()):,} bytes; {len(manifest["images"])} image assets; {len(days)} days')

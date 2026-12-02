@@ -7,6 +7,7 @@ import re
 from pathlib import Path
 from visuals import icon, chapter_mark, vehicle_illustration, packing_illustration, altitude_chart
 from atlas import atlas_html
+from companion import companion_html, arrangements_html, arrangement_records
 
 
 def render(data, manifest, root, offline=True):
@@ -20,7 +21,7 @@ def render(data, manifest, root, offline=True):
     places = {p['id']: p for p in data['places']}
     sources = {s['id']: s for s in data['sources']}
     route = data['routes'][0]
-    public_media_keys={'id','title','alt','url','caption','angle','actual_subject','generated_note','source_url','author','sha256','generated','verified','style','width','height'}
+    public_media_keys={'id','title','alt','url','caption','angle','actual_subject','generated_note','source_url','author','sha256','generated','verified','style','width','height','srcset'}
     public_media={'notice':manifest.get('notice',''),'images':[{k:v for k,v in m.items() if k in public_media_keys} for m in manifest['images']]}
     used = set()
     e = lambda s: html.escape(str(s), quote=True)
@@ -38,8 +39,12 @@ def render(data, manifest, root, offline=True):
         used.add(id)
         if not offline:
             eager='hero-photo' in cls
+            variants=images[id].get('responsive',[])
+            initial=next((v['url'] for v in variants if v['width']>=960),images[id]['url'])
+            sizes='(max-aspect-ratio: 1/1) 160vh, 100vw' if eager else '(max-width:760px) calc(100vw - 46px), (max-width:1100px) 46vw, 560px'
+            responsive=f' srcset="{e(images[id]["srcset"])}" sizes="{sizes}"' if images[id].get('srcset') else ''
             shape=f'width="{images[id]["width"]}" height="{images[id]["height"]}"' if images[id].get('width') and images[id].get('height') else ''
-            return f'<img class="picture {cls}" data-image="{id}" src="{e(images[id]["url"])}" alt="{e(images[id]["alt"])}" loading="{"eager" if eager else "lazy"}" decoding="async" {shape} {"fetchpriority=high" if eager else ""} style="--focal:{focal}">'
+            return f'<img class="picture {cls}" data-image="{id}" src="{e(initial)}"{responsive} alt="{e(images[id]["alt"])}" loading="{"eager" if eager else "lazy"}" decoding="async" {shape} {"fetchpriority=high" if eager else ""} style="--focal:{focal}">'
         return f'<div class="picture {cls}" data-image="{id}" role="img" aria-label="{e(images[id]["alt"])}" style="--image:var(--photo-{id});--focal:{focal}" {"aria-hidden=true" if hidden else ""}></div>'
 
     def photo(id, cls='', label=None):
@@ -80,9 +85,11 @@ def render(data, manifest, root, offline=True):
             endpoints = f'<div class="transfer-route"><span>{e(endpoint("from"))}</span><i></i>{icon(symbol)}<i></i><span>{e(endpoint("to"))}</span></div>'
         from_link = loc(it['from_id'],'出发地点') if it.get('from_id') and it['from_id']!=target else ''
         hard = f'<strong class="hard-boundary">{e(it["arrive_label"])} · {e(it["arrive_by"])}</strong>' if it.get('arrive_by') else ''
+        arrangement_id = 'flight-out' if it['id']=='d1-flight' else 'flight-back' if it['id']=='d8-flight' else 'car-sichuan' if it['id']=='d1-pickup' else 'car-northwest' if it['id']=='d2-drive' else None
+        arrangement_badge=f'<span class="arrangement-badge" data-arrangement-badge="{arrangement_id}">待落实</span>' if arrangement_id else ''
         return f'''<article class="agenda-item {appearance}" id="{it['id']}">
           <div class="stop-marker">{icon(symbol)}</div><div class="stop-body">
-          <div class="stop-top"><time>{duration}</time>{address}</div><h4 tabindex="-1">{e(it['title'])}</h4>{endpoints}
+          <div class="stop-top"><time>{duration}</time>{address}</div><h4 tabindex="-1">{e(it['title'])}</h4>{arrangement_badge}{endpoints}
           {f'<p class="action-chip">{e(chip)}</p>' if chip else ''}{hard}
           <div class="stop-visual-row">{visual}<details class="action-detail"><summary>{task_label}</summary><div class="detail-body"><p class="full-summary">{e(it['detail'])}</p><ol>{steps}</ol><div class="detail-links">{from_link}{refs(it.get('source_ids',[]))}</div></div></details></div>{related}
           </div></article>'''
@@ -134,7 +141,7 @@ def render(data, manifest, root, offline=True):
         return '''<section class="day-plan-choice" aria-labelledby="d7-plan-title"><div><span class="kicker">D6晚确认 · D7只选一种</span><h4 id="d7-plan-title">回城这天，按体力做取舍。</h4></div><div class="d7-tabs" role="radiogroup" aria-label="D7行程走法"><label><input type="radio" name="d7-plan" value="rest" checked><span>回城休息<small>主线 · 不加票</small></span></label><label><input type="radio" name="d7-plan" value="museum"><span>藏文化博物院<small>早返城 · 另计门票</small></span></label><label><input type="radio" name="d7-plan" value="riyue"><span>日月山短停<small>天气允许 · 可取消</small></span></label></div><p id="d7-plan-summary" role="status">08:30离开黑马河，直回西宁，下午整理与休息。</p></section>'''
 
     def hotel(h,n):
-        return f'''<article class="hotel-panel" id="hotel-panel-{n}" data-scene="{reading['hotel_images'][n]}" aria-labelledby="hotel-tab-{n}"><div class="hotel-scene">{picture(reading['hotel_images'][n])}<span class="hotel-city">{e(h['city'])}<small>{e(h['nights'])}</small></span><span class="scene-credit">城市景观参考 · 非酒店房型</span></div><div class="hotel-ticket"><span class="kicker">{e(reading['hotel_keys'][n])}</span><h3>{e(h['name'])}</h3><p class="hotel-address">{icon('map')}{e(h['address'])}</p><div class="hotel-price"><strong>¥{h['price']}</strong><span>每间每晚 · 规划估算</span></div><div class="hotel-actions">{loc(h['pid'],'查址与接驳')}<a class="text-link" href="{e(h['url'])}" target="_blank" rel="noopener noreferrer">酒店资料</a></div><details class="hotel-note"><summary>这家为什么合适，订前看什么</summary><div class="detail-body"><p>{e(h['note'])}</p><p>{e(h['alt'])}；需要3间双床，司机房餐另列。价格和房态按出行日期核实。</p></div></details></div></article>'''
+        return f'''<article class="hotel-panel" id="hotel-panel-{n}" data-scene="{reading['hotel_images'][n]}" aria-labelledby="hotel-tab-{n}"><div class="hotel-scene">{picture(reading['hotel_images'][n])}<span class="hotel-city">{e(h['city'])}<small>{e(h['nights'])}</small></span><span class="scene-credit">城市景观参考 · 非酒店房型</span></div><div class="hotel-ticket"><span class="kicker">{e(reading['hotel_keys'][n])}</span><span class="arrangement-badge" data-arrangement-badge="hotel-{h['pid']}">候选</span><h3>{e(h['name'])}</h3><p class="hotel-address">{icon('map')}{e(h['address'])}</p><div class="hotel-price"><strong>¥{h['price']}</strong><span>每间每晚 · 规划估算</span></div><div class="hotel-actions">{loc(h['pid'],'查址与接驳')}<a class="text-link" href="{e(h['url'])}" target="_blank" rel="noopener noreferrer">酒店资料</a></div><details class="hotel-note"><summary>这家为什么合适，订前看什么</summary><div class="detail-body"><p>{e(h['note'])}</p><p>{e(h['alt'])}；需要3间双床，司机房餐另列。价格和房态按出行日期核实。</p></div></details></div></article>'''
 
     def food(f,n):
         asset=['noodles','tibetan','yogurt','handgrab'][n]
@@ -232,12 +239,14 @@ def render(data, manifest, root, offline=True):
     base_mid=(base_low+base_high)/2
     number=lambda n:format(int(n+.5),',')
     nights=[('D1','兰州',0),('D2','夏河',1),('D3','同仁',2),('D4','西宁',3),('D5–D6','黑马河·连住',4),('D7','西宁',3)]
-    navnames={'itinerary':'行程','explore':'图册','places':'查址','budget':'预算','prepare':'行前'}
-    iconnames={'itinerary':'ticket','explore':'camera','places':'map','budget':'check','prepare':'bag'}
+    navnames={'today':'随行','explore':'图册','places':'查址','budget':'预算','prepare':'行前'}
+    iconnames={'today':'ticket','explore':'camera','places':'map','budget':'check','prepare':'bag'}
     substitutions={
       'HERO_IMAGE':picture('hero','hero-photo'),
       'HERO_SMALL_ONE':picture('temple-detail' if 'temple-detail' in images else 'labrang'),
       'HERO_SMALL_TWO':picture('chaka'),
+      'COMPANION':companion_html(data,picture),'ARRANGEMENTS':arrangements_html(data),
+      'ARRANGEMENT_DATA':j(arrangement_records(data)),
       'ROUTE_MAP':atlas_html(root,picture,offline=offline),
       'WHEEL':chapter_mark('wheel'),'LAKE':chapter_mark('lake'),'SALT':chapter_mark('salt'),'CONTOUR':chapter_mark('contour'),
       'ROUTE_DAYS':''.join(f'<a href="#day-{i}" data-day="{i}"><span>D{i:02d}</span><div><strong>{e(c)}</strong><small>{e(day_briefs.get(i,{}).get("summary",reading["days"][i-1]["short"]))}</small></div></a>' for i,c in enumerate(city,1)),
@@ -275,12 +284,12 @@ def render(data, manifest, root, offline=True):
       'MOBILE_DOCK':''.join(f'<a href="#{key}">{icon(iconnames[key])}<span>{label}</span></a>' for key,label in navnames.items()),
       'DATA':j(data),'MEDIA':j(public_media),'READING':j(reading),'MARKDOWN':j((root/'exports/roadbook.md').read_text()),
       'REFINEMENT':j({k:v for k,v in refinement.items() if k in {'checked_at','day_briefs','d7_variants','sight_summaries','meal_labels','city_intros'}}),
-      'JS':(root/'app.js').read_text(),
+      'JS':(root/'app.js').read_text()+'\n'+(root/'companion.js').read_text(),
       'FONT_LICENSE':(root/'fonts/OFL.txt').read_text().replace('--','—'),
     }
     if 'pattern-wheel' in images:
         substitutions['WHEEL']=picture('pattern-wheel','motif-picture')
-    css=(root/'style.css').read_text()+'\n'+((root/'refinement.css').read_text() if (root/'refinement.css').exists() else '')+'\n'+(root/'atlas.css').read_text()+'\n'+(root/'spacing.css').read_text()
+    css=(root/'style.css').read_text()+'\n'+((root/'refinement.css').read_text() if (root/'refinement.css').exists() else '')+'\n'+(root/'atlas.css').read_text()+'\n'+(root/'spacing.css').read_text()+'\n'+(root/'polish.css').read_text()
     for token, name in [('@@font_serif@@','title-serif.woff2'),('@@font_num@@','numbers.woff2')]:
         body=(root/'fonts'/name).read_bytes()
         if offline:
@@ -292,7 +301,7 @@ def render(data, manifest, root, offline=True):
         css=css.replace(token,value)
     photo_css=(':root{'+''.join(f'--photo-{m["id"]}:url("data:image/webp;base64,{base64.b64encode((root/m["file"]).read_bytes()).decode()}");' for m in manifest['images'])+'}') if offline else ''
     substitutions['PAGE_MODE']='offline' if offline else 'online'
-    substitutions['PRELOAD']=f'<link rel="preload" as="image" href="{e(images["hero"]["url"])}" fetchpriority="high">' if not offline else ''
+    substitutions['PRELOAD']=f'<link rel="preload" as="image" href="{e(images["hero"]["url"])}" imagesrcset="{e(images["hero"].get("srcset",""))}" imagesizes="(max-aspect-ratio: 1/1) 160vh, 100vw" fetchpriority="high">' if not offline else ''
     substitutions['CSS']=css+photo_css
     template=(root/'presentation/site.html').read_text()
     result=re.sub(r'@@([A-Z_]+)@@',lambda m:substitutions[m[1]],template)

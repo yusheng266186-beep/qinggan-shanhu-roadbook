@@ -411,15 +411,15 @@
   function download(name,text,type='text/plain;charset=utf-8'){
     const url=URL.createObjectURL(new Blob([text],{type}));const a=document.createElement('a');a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);toast('已生成下载文件');
   }
-  $('#download-html').addEventListener('click',async e=>{
+  async function saveOffline(e,lite=false){
     if(document.body.dataset.pageMode==='online'){
       const button=e.currentTarget,label=button.textContent;button.disabled=true;button.textContent='正在准备离线版…';
       try{
-        const response=await fetch('offline/manifest.json');if(!response.ok)throw Error('download');const manifest=await response.json();
+        const response=await fetch((lite?'offline-lite':'offline')+'/manifest.json');if(!response.ok)throw Error('download');const manifest=await response.json();
         let completed=0;
         const chunks=await Promise.all(manifest.parts.map(async part=>{const r=await fetch(part.url);if(!r.ok)throw Error('download');const bytes=await r.arrayBuffer();if(bytes.byteLength!==part.bytes)throw Error('size');if(crypto.subtle){const hash=[...new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))].map(v=>v.toString(16).padStart(2,'0')).join('');if(hash!==part.sha256)throw Error('hash');}completed++;button.textContent=`正在准备 ${completed}/${manifest.parts.length}`;return bytes;}));
         const blob=new Blob(chunks,{type:'text/html;charset=utf-8'});if(blob.size!==manifest.bytes)throw Error('size');
-        download(manifest.filename,blob,'text/html;charset=utf-8');toast('完整离线版已准备好');
+        download(manifest.filename,blob,'text/html;charset=utf-8');toast(lite?'轻量随行版已准备好':'完整离线版已准备好');
       }catch{toast('暂时无法保存，请联网后再试');}
       finally{button.disabled=false;button.textContent=label;}
       return;
@@ -437,7 +437,9 @@
       const modal=clone.querySelector('#modal-content');if(modal)modal.innerHTML='';
       download('山湖之间-自贡往返青甘八日.html','<!DOCTYPE html>\n'+clone.outerHTML,'text/html;charset=utf-8');
     }
-  });
+  }
+  $('#download-html').addEventListener('click',e=>saveOffline(e));
+  $('#download-lite').addEventListener('click',e=>saveOffline(e,true));
   $('#print-plan').addEventListener('click',()=>window.print());
   $('#copy-contract').addEventListener('click',e=>copy(data.transport_contract,e.currentTarget));
   let printOpen=[];
@@ -478,8 +480,8 @@
   window.addEventListener('scrollend',()=>{if(navigating&&arrivedAtDay())finishNavigation();},{passive:true});
   for(const event of ['wheel','touchstart'])window.addEventListener(event,()=>{navigating=false;navigationTarget=null;clearTimeout(navigationTimer);},{passive:true});
   document.documentElement.classList.add('js-enabled');
-  function measureNavigation(){document.documentElement.style.setProperty('--mast-height',$('.topbar').getBoundingClientRect().height+'px');document.documentElement.style.setProperty('--day-rail-height',$('.daytabs').getBoundingClientRect().height+'px');}
-  if('ResizeObserver'in window){const observer=new ResizeObserver(()=>{measureNavigation();});observer.observe($('.topbar'));observer.observe($('.daytabs'));}else window.addEventListener('resize',measureNavigation);
+  function measureNavigation(){document.body.classList.toggle('large-text',parseFloat(getComputedStyle(document.documentElement).fontSize)>=24);document.documentElement.style.setProperty('--dock-height',$('.mobile-dock').getBoundingClientRect().height+'px');document.documentElement.style.setProperty('--mast-height',$('.topbar').getBoundingClientRect().height+'px');document.documentElement.style.setProperty('--day-rail-height',$('.daytabs').getBoundingClientRect().height+'px');}
+  if('ResizeObserver'in window){const observer=new ResizeObserver(()=>{measureNavigation();});observer.observe($('.topbar'));observer.observe($('.daytabs'));observer.observe($('.mobile-dock'));}else window.addEventListener('resize',measureNavigation);
   measureNavigation();
   const budgetSaved=persisted.budget;
   if(budgetSaved&&typeof budgetSaved==='object'){
@@ -492,5 +494,10 @@
   setDay(getHashDay() || 1);setHotel(0);setTaskGroup('booking');filterPlaces();applyD7Plan(planFromBudget());updateBudget();updateChecklist();updateReturn();save();
   selectMap(getHashDay()||1,null,{background:false});
   if(location.hash.startsWith('#place-')||location.hash.startsWith('#photo-'))routeHash();else if(getHashDay())requestAnimationFrame(()=>{$('#day-'+day).scrollIntoView({block:'start'});changeScene(dayScene(day));});else requestAnimationFrame(syncReadingPosition);
-  window.__shanhu={get day(){return day;},get people(){return people;},calcBudget};
+  const mapPaint=$('#atlas-map-paint');
+  if(mapPaint?.dataset.src){
+    const loadMap=()=>{if(!mapPaint.dataset.src)return;mapPaint.setAttribute('href',mapPaint.dataset.src);delete mapPaint.dataset.src;mapPaint.dataset.loaded='true';};
+    if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>{if(entries.some(e=>e.isIntersecting)){loadMap();observer.disconnect();}},{rootMargin:'180px'});observer.observe($('#atlas-viewport'));}else loadMap();
+  }
+  window.__shanhu={get day(){return day;},get people(){return people;},calcBudget,copy,toast,changeScene,renderPicture:(host,id,cls)=>{let pic=host.querySelector('.picture');if(pic?.dataset.image===id)return;const m=media.images.find(m=>m.id===id);if(!m)return;if(document.body.dataset.pageMode==='online'){if(!pic||pic.tagName!=='IMG'){pic=document.createElement('img');host.prepend(pic);}pic.className='picture '+cls;pic.dataset.image=id;pic.alt=m.alt;pic.decoding='async';pic.src=m.url;if(m.srcset){pic.srcset=m.srcset;pic.sizes='(max-width:760px) 100vw, 420px';}}else{if(!pic){pic=document.createElement('div');host.prepend(pic);}pic.className='picture '+cls;pic.dataset.image=id;pic.setAttribute('role','img');pic.setAttribute('aria-label',m.alt);pic.style.setProperty('--image','var(--photo-'+id+')');}}};
 })();

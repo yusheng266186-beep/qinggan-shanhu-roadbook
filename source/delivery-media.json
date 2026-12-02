@@ -26,7 +26,34 @@
       "sha256": "55910cbd553950e5d2e153c2881f2292d93757a6576967209584b4be2ed6c26a",
       "display_quality": 95,
       "display_resolution": "原始生成稿全尺寸，不降采样",
-      "url": "assets/hero.55910cbd5539.webp"
+      "url": "assets/hero.55910cbd5539.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 320,
+          "file": "assets/responsive/hero-480.webp",
+          "bytes": 43338,
+          "sha256": "b6284044cdc8bce89a6bd902a7be45229573b958952fb1e1304ffac0b2859aa2",
+          "url": "assets/hero-480.b6284044cdc8.webp"
+        },
+        {
+          "width": 960,
+          "height": 640,
+          "file": "assets/responsive/hero-960.webp",
+          "bytes": 171906,
+          "sha256": "f7203aeda1cbfd396db497ec0a42979d6cfc7c66e490f62743e1609f4eb21256",
+          "url": "assets/hero-960.f7203aeda1cb.webp"
+        },
+        {
+          "width": 1440,
+          "height": 960,
+          "file": "assets/responsive/hero-1440.webp",
+          "bytes": 393642,
+          "sha256": "392576055f6eb95e84b37d43e355218081da163bb0b4371dfb33e78bed8c0083",
+          "url": "assets/hero-1440.392576055f6e.webp"
+        }
+      ],
+      "srcset": "assets/hero-480.b6284044cdc8.webp 480w, assets/hero-960.f7203aeda1cb.webp 960w, assets/hero-1440.392576055f6e.webp 1440w"
     },
     {
       "id": "chaka",
@@ -52,7 +79,34 @@
       "sha256": "6efc797b4da161b200cd55df457524fccd1490bdee5161ebb862e637b7a2fed9",
       "display_quality": 95,
       "display_resolution": "原始生成稿全尺寸，不降采样",
-      "url": "assets/chaka.6efc797b4da1.webp"
+      "url": "assets/chaka.6efc797b4da1.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 227,
+          "file": "assets/responsive/chaka-480.webp",
+          "bytes": 27272,
+          "sha256": "dee164867825a983c9435bc9a317874af6d81a905cd57109aa81816640d4c488",
+          "url": "assets/chaka-480.dee164867825.webp"
+        },
+        {
+          "width": 960,
+          "height": 454,
+          "file": "assets/responsive/chaka-960.webp",
+          "bytes": 120002,
+          "sha256": "8bb62227bf14ec41841455b298de85f4fae62ff0fd79924da2f3bba0155c48b0",
+          "url": "assets/chaka-960.8bb62227bf14.webp"
+        },
+        {
+          "width": 1440,
+          "height": 682,
+          "file": "assets/responsive/chaka-1440.webp",
+          "bytes": 275248,
+          "sha256": "2a0d599ceb6ae661cbce938781075aeb583e2c850e67472008e885f5497f704a",
+          "url": "assets/chaka-1440.2a0d599ceb6a.webp"
+        }
+      ],
+      "srcset": "assets/chaka-480.dee164867825.webp 480w, assets/chaka-960.8bb62227bf14.webp 960w, assets/chaka-1440.2a0d599ceb6a.webp 1440w"
     },
     {
       "id": "noodles",
@@ -76,7 +130,34 @@
       "height": 825,
       "bytes": 433104,
       "sha256": "cc6cb47e400d35846e1588dbef4f5d3bd700e1d1a2409f48dbc335e2b393b1a3",
-      "url": "assets/noodles.cc6cb47e400d.webp"
+      "url": "assets/noodles.cc6cb47e400d.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 360,
+          "file": "assets/responsive/noodles-480.webp",
+          "bytes": 62816,
+          "sha256": "498423d80f1b73945459d2de04dd827acc0bfe416e4918431acc5994521099c9",
+          "url": "assets/noodles-480.498423d80f1b.webp"
+        },
+        {
+          "width": 960,
+          "height": 720,
+          "file": "assets/responsive/noodles-960.webp",
+          "bytes": 245904,
+          "sha256": "95de270e26adb2811bfa320d445d6b2517fa36fc154f33b97ccf47cdb4c59670",
+          "url": "assets/noodles-960.95de270e26ad.webp"
+        },
+        {
+          "width": 1100,
+          "height": 825,
+          "file": "assets/responsive/noodles-1100.webp",
+          "bytes": 347202,
+          "sha256": "7b225efcabbef7ddc31bf10a7c8a0609d053770e36c14aa8b4356a0aa1aab7a0",
+          "url": "assets/noodles-1100.7b225efcabbe.webp"
+        }
+      ],
+      "srcset": "assets/noodles-480.498423d80f1b.webp 480w, assets/noodles-960.95de270e26ad.webp 960w, assets/noodles-1100.7b225efcabbe.webp 1100w"
     },
     {
       "id": "labrang",
@@ -102,7 +183,34 @@
       "sha256": "9b520d50a8c0dd6d197022498949f8b9289dd93c139241b1421ef3b726c73fb2",
       "display_quality": 95,
       "display_resolution": "原始生成稿全尺寸，不降采样",
-      "url": "assets/labrang.9b520d50a8c0.webp"
+      "url": "assets/labrang.9b520d50a8c0.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 188,
+          "file": "assets/responsive/labrang-480.webp",
+          "bytes": 30298,
+          "sha256": "7a7da2f45a9edfd34cb5b101ad9a98ca9d023dc70b87d1842746dd8a63600b8d",
+          "url": "assets/labrang-480.7a7da2f45a9e.webp"
+        },
+        {
+          "width": 960,
+          "height": 375,
+          "file": "assets/responsive/labrang-960.webp",
+          "bytes": 130356,
+          "sha256": "8dd451ec9a56272080e3bc077b4ecf06c0e43c1529ba3588bc3b4bb16db6ac6e",
+          "url": "assets/labrang-960.8dd451ec9a56.webp"
+        },
+        {
+          "width": 1440,
+          "height": 563,
+          "file": "assets/responsive/labrang-1440.webp",
+          "bytes": 312436,
+          "sha256": "d28dce80a769b3c707cabc296ee6dea02465d0c6ea14bcdacf40e3b7aa9e8f20",
+          "url": "assets/labrang-1440.d28dce80a769.webp"
+        }
+      ],
+      "srcset": "assets/labrang-480.7a7da2f45a9e.webp 480w, assets/labrang-960.8dd451ec9a56.webp 960w, assets/labrang-1440.d28dce80a769.webp 1440w"
     },
     {
       "id": "ganjia",
@@ -128,7 +236,34 @@
       "sha256": "b434ecfd36102020dbe56c26097ad207bab74ba250da4507b6e40d48af56c185",
       "display_quality": 95,
       "display_resolution": "原始生成稿全尺寸，不降采样",
-      "url": "assets/ganjia.b434ecfd3610.webp"
+      "url": "assets/ganjia.b434ecfd3610.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 320,
+          "file": "assets/responsive/ganjia-480.webp",
+          "bytes": 31578,
+          "sha256": "6441f3959d461d04308dc8c8d35ed28dc65e22a9fef25ded75f92eb5da979c0b",
+          "url": "assets/ganjia-480.6441f3959d46.webp"
+        },
+        {
+          "width": 960,
+          "height": 640,
+          "file": "assets/responsive/ganjia-960.webp",
+          "bytes": 140908,
+          "sha256": "c73fad7f78d67aa5f53b80988c83094c6622a0e6dedfbfd29a310aa0be823026",
+          "url": "assets/ganjia-960.c73fad7f78d6.webp"
+        },
+        {
+          "width": 1440,
+          "height": 960,
+          "file": "assets/responsive/ganjia-1440.webp",
+          "bytes": 330864,
+          "sha256": "2d4fd9872fe035beed60cc5907e8d7182c72ff593ac7d4244be031b08c3513de",
+          "url": "assets/ganjia-1440.2d4fd9872fe0.webp"
+        }
+      ],
+      "srcset": "assets/ganjia-480.6441f3959d46.webp 480w, assets/ganjia-960.c73fad7f78d6.webp 960w, assets/ganjia-1440.2d4fd9872fe0.webp 1440w"
     },
     {
       "id": "sangke",
@@ -152,7 +287,34 @@
       "height": 733,
       "bytes": 366760,
       "sha256": "20c445845b5fdab2ceb808cd2a6e1e78c8404d0f12c3cb7c21cb1409934123a2",
-      "url": "assets/sangke.20c445845b5f.webp"
+      "url": "assets/sangke.20c445845b5f.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 320,
+          "file": "assets/responsive/sangke-480.webp",
+          "bytes": 48456,
+          "sha256": "4bd4b890ac2a0646349249fff77755638a0e9bbe4b682c1711c868b7275deed5",
+          "url": "assets/sangke-480.4bd4b890ac2a.webp"
+        },
+        {
+          "width": 960,
+          "height": 640,
+          "file": "assets/responsive/sangke-960.webp",
+          "bytes": 200204,
+          "sha256": "b69d961c949473db29a68db22e32bca7d7377b20c68fb6fd4e55250c74673c99",
+          "url": "assets/sangke-960.b69d961c9494.webp"
+        },
+        {
+          "width": 1100,
+          "height": 733,
+          "file": "assets/responsive/sangke-1100.webp",
+          "bytes": 294014,
+          "sha256": "44ed5a92f545b8d11aec3f7bf673be04bf0489c1abefcd82ad3163d480f18239",
+          "url": "assets/sangke-1100.44ed5a92f545.webp"
+        }
+      ],
+      "srcset": "assets/sangke-480.4bd4b890ac2a.webp 480w, assets/sangke-960.b69d961c9494.webp 960w, assets/sangke-1100.44ed5a92f545.webp 1100w"
     },
     {
       "id": "yogurt",
@@ -176,7 +338,34 @@
       "height": 825,
       "bytes": 344808,
       "sha256": "7e5b81c071cec17d6db4a57daffebb4353cd4e87ee2696748fd98701c44fc5d8",
-      "url": "assets/yogurt.7e5b81c071ce.webp"
+      "url": "assets/yogurt.7e5b81c071ce.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 360,
+          "file": "assets/responsive/yogurt-480.webp",
+          "bytes": 44752,
+          "sha256": "0b794a79c9e6c2bc26fd254afd026db2f81ab2e16d2f30e6f932609e0d5a2dd5",
+          "url": "assets/yogurt-480.0b794a79c9e6.webp"
+        },
+        {
+          "width": 960,
+          "height": 720,
+          "file": "assets/responsive/yogurt-960.webp",
+          "bytes": 173686,
+          "sha256": "f6d3547d331c861fabd73bd254f1276ea96f4fd0c7f5715626d770defe74b0a6",
+          "url": "assets/yogurt-960.f6d3547d331c.webp"
+        },
+        {
+          "width": 1100,
+          "height": 825,
+          "file": "assets/responsive/yogurt-1100.webp",
+          "bytes": 261888,
+          "sha256": "fdc1112061e9e04da9e03a5b0d05f0d49d83b12861ab7b683a4f51d3245b3e56",
+          "url": "assets/yogurt-1100.fdc1112061e9.webp"
+        }
+      ],
+      "srcset": "assets/yogurt-480.0b794a79c9e6.webp 480w, assets/yogurt-960.f6d3547d331c.webp 960w, assets/yogurt-1100.fdc1112061e9.webp 1100w"
     },
     {
       "id": "packing",
@@ -200,7 +389,34 @@
       "height": 733,
       "bytes": 355810,
       "sha256": "546ce8a48537df1fdd2251a9c82e26ffaefb4cdb97b403253467c8422b962a5e",
-      "url": "assets/packing.546ce8a48537.webp"
+      "url": "assets/packing.546ce8a48537.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 320,
+          "file": "assets/responsive/packing-480.webp",
+          "bytes": 43376,
+          "sha256": "118e31787bed715d48aa40fb3ad8aabd716caeab5f80ad7394df5d872dbce88c",
+          "url": "assets/packing-480.118e31787bed.webp"
+        },
+        {
+          "width": 960,
+          "height": 640,
+          "file": "assets/responsive/packing-960.webp",
+          "bytes": 185354,
+          "sha256": "b69c27dc6075e8601fe1179dae2ce7f92b31f57c1a46b45c3350d2cbd7aef138",
+          "url": "assets/packing-960.b69c27dc6075.webp"
+        },
+        {
+          "width": 1100,
+          "height": 733,
+          "file": "assets/responsive/packing-1100.webp",
+          "bytes": 276996,
+          "sha256": "a49121623a9eebcd5da13573f7abd130591de028fd9976fb4ee4230ecb9bfb83",
+          "url": "assets/packing-1100.a49121623a9e.webp"
+        }
+      ],
+      "srcset": "assets/packing-480.118e31787bed.webp 480w, assets/packing-960.b69c27dc6075.webp 960w, assets/packing-1100.a49121623a9e.webp 1100w"
     },
     {
       "id": "tibetan",
@@ -224,7 +440,34 @@
       "height": 825,
       "bytes": 427426,
       "sha256": "7c9e13c2964ad7f0870a5c4a2152d01e296424bf414695ca233dee61c174f2a3",
-      "url": "assets/tibetan.7c9e13c2964a.webp"
+      "url": "assets/tibetan.7c9e13c2964a.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 360,
+          "file": "assets/responsive/tibetan-480.webp",
+          "bytes": 61968,
+          "sha256": "fe0b63815fba834fdaf43be57b18a1d9c875526d25607e8bd345bba6c3dd5042",
+          "url": "assets/tibetan-480.fe0b63815fba.webp"
+        },
+        {
+          "width": 960,
+          "height": 720,
+          "file": "assets/responsive/tibetan-960.webp",
+          "bytes": 243908,
+          "sha256": "2d0f364c252864ba4787451627f1aaaa2b202478212fd20591f5549feb576e20",
+          "url": "assets/tibetan-960.2d0f364c2528.webp"
+        },
+        {
+          "width": 1100,
+          "height": 825,
+          "file": "assets/responsive/tibetan-1100.webp",
+          "bytes": 346140,
+          "sha256": "037249fad8b97e43e3429c6243edc4d2f6aa9677be6f837fae8a1cc941c9cff6",
+          "url": "assets/tibetan-1100.037249fad8b9.webp"
+        }
+      ],
+      "srcset": "assets/tibetan-480.fe0b63815fba.webp 480w, assets/tibetan-960.2d0f364c2528.webp 960w, assets/tibetan-1100.037249fad8b9.webp 1100w"
     },
     {
       "id": "handgrab",
@@ -248,7 +491,34 @@
       "height": 733,
       "bytes": 321122,
       "sha256": "c77973a683d15e42c544c2ac46028c1ff03b902a537ffba9d5029c47b40b7c4c",
-      "url": "assets/handgrab.c77973a683d1.webp"
+      "url": "assets/handgrab.c77973a683d1.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 320,
+          "file": "assets/responsive/handgrab-480.webp",
+          "bytes": 45932,
+          "sha256": "167249026bcd15cbd8b25a3bfe7e3f14c3ed7567d79def74ad57f49cba339e12",
+          "url": "assets/handgrab-480.167249026bcd.webp"
+        },
+        {
+          "width": 960,
+          "height": 640,
+          "file": "assets/responsive/handgrab-960.webp",
+          "bytes": 174126,
+          "sha256": "f1f05279b1bd56ca85999471ff94d6cab09c354fac09679dfb9a6f94a644b7a6",
+          "url": "assets/handgrab-960.f1f05279b1bd.webp"
+        },
+        {
+          "width": 1100,
+          "height": 733,
+          "file": "assets/responsive/handgrab-1100.webp",
+          "bytes": 256398,
+          "sha256": "69f3a3354e8f30339151abc506138ccbc621750fc8ab6261d29395c3469ba3dd",
+          "url": "assets/handgrab-1100.69f3a3354e8f.webp"
+        }
+      ],
+      "srcset": "assets/handgrab-480.167249026bcd.webp 480w, assets/handgrab-960.f1f05279b1bd.webp 960w, assets/handgrab-1100.69f3a3354e8f.webp 1100w"
     },
     {
       "id": "lanzhou",
@@ -274,7 +544,34 @@
       "sha256": "0e31292bd958dba11d31d7aaa7e494624af11678edd00dda246e0d0f00b965e5",
       "display_quality": 95,
       "display_resolution": "原始生成稿全尺寸，不降采样",
-      "url": "assets/lanzhou.0e31292bd958.webp"
+      "url": "assets/lanzhou.0e31292bd958.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 291,
+          "file": "assets/responsive/lanzhou-480.webp",
+          "bytes": 54966,
+          "sha256": "23113ee4fb15ffcfefd4ad2eb78dcdaaa76a6526a6d020dd43250b1eaf45a6a8",
+          "url": "assets/lanzhou-480.23113ee4fb15.webp"
+        },
+        {
+          "width": 960,
+          "height": 581,
+          "file": "assets/responsive/lanzhou-960.webp",
+          "bytes": 232308,
+          "sha256": "c74ffdde511716f168d81a57d75f88dd6e3341a9aeda9c276ea29c67e1787abb",
+          "url": "assets/lanzhou-960.c74ffdde5117.webp"
+        },
+        {
+          "width": 1440,
+          "height": 872,
+          "file": "assets/responsive/lanzhou-1440.webp",
+          "bytes": 526696,
+          "sha256": "b4e46b53c9b7fd643005ad71bc343f7688a3d132268426779459b07a0276035e",
+          "url": "assets/lanzhou-1440.b4e46b53c9b7.webp"
+        }
+      ],
+      "srcset": "assets/lanzhou-480.23113ee4fb15.webp 480w, assets/lanzhou-960.c74ffdde5117.webp 960w, assets/lanzhou-1440.b4e46b53c9b7.webp 1440w"
     },
     {
       "id": "longwu",
@@ -300,7 +597,34 @@
       "sha256": "86ecc256114cc776a37fd1d0426fde6b89560388bfa298c9aab2125e7d5aa6c4",
       "display_quality": 95,
       "display_resolution": "原始生成稿全尺寸，不降采样",
-      "url": "assets/longwu.86ecc256114c.webp"
+      "url": "assets/longwu.86ecc256114c.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 360,
+          "file": "assets/responsive/longwu-480.webp",
+          "bytes": 55958,
+          "sha256": "fb7d0f88b7ce9109d0f7b5f1ae9d296f67382acbc88f86aeddefaed75acceee4",
+          "url": "assets/longwu-480.fb7d0f88b7ce.webp"
+        },
+        {
+          "width": 960,
+          "height": 720,
+          "file": "assets/responsive/longwu-960.webp",
+          "bytes": 242632,
+          "sha256": "8f2565daacd0cb3eff6c700fb54f10de1d7d077081efc4fdb5b649c35cba7cb4",
+          "url": "assets/longwu-960.8f2565daacd0.webp"
+        },
+        {
+          "width": 1440,
+          "height": 1080,
+          "file": "assets/responsive/longwu-1440.webp",
+          "bytes": 543070,
+          "sha256": "029a3ab451cd97dbd988e3deef84115171f3fe98068abb5498eb146d40b096f7",
+          "url": "assets/longwu-1440.029a3ab451cd.webp"
+        }
+      ],
+      "srcset": "assets/longwu-480.fb7d0f88b7ce.webp 480w, assets/longwu-960.8f2565daacd0.webp 960w, assets/longwu-1440.029a3ab451cd.webp 1440w"
     },
     {
       "id": "xining",
@@ -326,7 +650,34 @@
       "sha256": "c9067206131dc5be5fb93a2a89c844e3c9de4bc97a956ae6f6cd1aaf5236f432",
       "display_quality": 95,
       "display_resolution": "原始生成稿全尺寸，不降采样",
-      "url": "assets/xining.c9067206131d.webp"
+      "url": "assets/xining.c9067206131d.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 320,
+          "file": "assets/responsive/xining-480.webp",
+          "bytes": 70390,
+          "sha256": "3b38620116f21625d41b8374827ed6be083d8d63468038e06c34db4a85e3f040",
+          "url": "assets/xining-480.3b38620116f2.webp"
+        },
+        {
+          "width": 960,
+          "height": 640,
+          "file": "assets/responsive/xining-960.webp",
+          "bytes": 290832,
+          "sha256": "b94b79531c63bc80f12caaa31b69f5022fa3fca5ee8da8ba28d38e89302ceb68",
+          "url": "assets/xining-960.b94b79531c63.webp"
+        },
+        {
+          "width": 1440,
+          "height": 960,
+          "file": "assets/responsive/xining-1440.webp",
+          "bytes": 625886,
+          "sha256": "d9addce0a4f6b217b54723a20e9461f422f45c5206278f35afacb2090a532466",
+          "url": "assets/xining-1440.d9addce0a4f6.webp"
+        }
+      ],
+      "srcset": "assets/xining-480.3b38620116f2.webp 480w, assets/xining-960.b94b79531c63.webp 960w, assets/xining-1440.d9addce0a4f6.webp 1440w"
     },
     {
       "id": "heimahe",
@@ -352,7 +703,34 @@
       "sha256": "01d705b1e95709927a03641297b7ed2ae9a6ead48262dda9ffc4f1cc41e8f8f5",
       "display_quality": 95,
       "display_resolution": "原始生成稿全尺寸，不降采样",
-      "url": "assets/heimahe.01d705b1e957.webp"
+      "url": "assets/heimahe.01d705b1e957.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 360,
+          "file": "assets/responsive/heimahe-480.webp",
+          "bytes": 44858,
+          "sha256": "caa3333c5c1580a98914181717aeb9c6c1475b824963541ec8ab5f3acd335dfb",
+          "url": "assets/heimahe-480.caa3333c5c15.webp"
+        },
+        {
+          "width": 960,
+          "height": 720,
+          "file": "assets/responsive/heimahe-960.webp",
+          "bytes": 202936,
+          "sha256": "cdce3c65584b4013194085562f029557388ef6aff9c9a160a7318b57a0180aba",
+          "url": "assets/heimahe-960.cdce3c65584b.webp"
+        },
+        {
+          "width": 1440,
+          "height": 1080,
+          "file": "assets/responsive/heimahe-1440.webp",
+          "bytes": 481418,
+          "sha256": "73e12635250a605db95c159bdba5fda83dfa752f2336b3961eee0e7ae4ab682f",
+          "url": "assets/heimahe-1440.73e12635250a.webp"
+        }
+      ],
+      "srcset": "assets/heimahe-480.caa3333c5c15.webp 480w, assets/heimahe-960.cdce3c65584b.webp 960w, assets/heimahe-1440.73e12635250a.webp 1440w"
     },
     {
       "id": "temple-detail",
@@ -376,7 +754,34 @@
       "height": 733,
       "bytes": 431672,
       "sha256": "3cc2bb230f4dc874b86c0f0df2f72652c976afb2f224a8579d2616c9be0b67b8",
-      "url": "assets/temple-detail.3cc2bb230f4d.webp"
+      "url": "assets/temple-detail.3cc2bb230f4d.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 320,
+          "file": "assets/responsive/temple-detail-480.webp",
+          "bytes": 64854,
+          "sha256": "20aff8e6d02e55a885db9678e05127203ed843be8d91393cf9e0fc711e39fbef",
+          "url": "assets/temple-detail-480.20aff8e6d02e.webp"
+        },
+        {
+          "width": 960,
+          "height": 640,
+          "file": "assets/responsive/temple-detail-960.webp",
+          "bytes": 248704,
+          "sha256": "b7b9f8eabdb5af88fe994d1e1d87f559b43b16fc05f9efc203e0ce9e6c11700f",
+          "url": "assets/temple-detail-960.b7b9f8eabdb5.webp"
+        },
+        {
+          "width": 1100,
+          "height": 733,
+          "file": "assets/responsive/temple-detail-1100.webp",
+          "bytes": 359888,
+          "sha256": "0d59cb6b7d2147e2f82ba6a332f409683f9d93e8462cd1a19269b514aa683e55",
+          "url": "assets/temple-detail-1100.0d59cb6b7d21.webp"
+        }
+      ],
+      "srcset": "assets/temple-detail-480.20aff8e6d02e.webp 480w, assets/temple-detail-960.b7b9f8eabdb5.webp 960w, assets/temple-detail-1100.0d59cb6b7d21.webp 1100w"
     },
     {
       "id": "travel-detail",
@@ -402,7 +807,34 @@
       "sha256": "244fe766bafbda26c67f7b76b57b708c07216a3e10edbc916ea506d24e660b43",
       "display_quality": 95,
       "display_resolution": "原始生成稿全尺寸，不降采样",
-      "url": "assets/travel-detail.244fe766bafb.webp"
+      "url": "assets/travel-detail.244fe766bafb.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 320,
+          "file": "assets/responsive/travel-detail-480.webp",
+          "bytes": 39650,
+          "sha256": "6b9f43c86d58b47550bf3469e9b2a3c337862d4e28dd2c12003e566277043632",
+          "url": "assets/travel-detail-480.6b9f43c86d58.webp"
+        },
+        {
+          "width": 960,
+          "height": 640,
+          "file": "assets/responsive/travel-detail-960.webp",
+          "bytes": 174682,
+          "sha256": "946cbabdf18d44414d46db89e8f7836316c9a44a5e739d15076e66c79eb963ce",
+          "url": "assets/travel-detail-960.946cbabdf18d.webp"
+        },
+        {
+          "width": 1440,
+          "height": 960,
+          "file": "assets/responsive/travel-detail-1440.webp",
+          "bytes": 418052,
+          "sha256": "c8a47eb7ccac02d1e14b60748eb431e145715a3fc103313c3fe205907cc414c5",
+          "url": "assets/travel-detail-1440.c8a47eb7ccac.webp"
+        }
+      ],
+      "srcset": "assets/travel-detail-480.6b9f43c86d58.webp 480w, assets/travel-detail-960.946cbabdf18d.webp 960w, assets/travel-detail-1440.c8a47eb7ccac.webp 1440w"
     },
     {
       "id": "mother-1",
@@ -427,7 +859,34 @@
       "height": 688,
       "bytes": 364434,
       "sha256": "7c55319e28993a84dc532202c8b6c0837ed5ca9b59682abdf38f22945e0ff416",
-      "url": "assets/mother-1.7c55319e2899.webp"
+      "url": "assets/mother-1.7c55319e2899.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 300,
+          "file": "assets/responsive/mother-1-480.webp",
+          "bytes": 55886,
+          "sha256": "4f64cd7640edd3bc06561d9f8976733289cf75fbec472f9417b724f2f0043018",
+          "url": "assets/mother-1-480.4f64cd7640ed.webp"
+        },
+        {
+          "width": 960,
+          "height": 600,
+          "file": "assets/responsive/mother-1-960.webp",
+          "bytes": 208556,
+          "sha256": "078e325419b55c08d31df7dcd2c95f8ce5e9dc01e065f97d56ca22b1670806bb",
+          "url": "assets/mother-1-960.078e325419b5.webp"
+        },
+        {
+          "width": 1100,
+          "height": 688,
+          "file": "assets/responsive/mother-1-1100.webp",
+          "bytes": 288744,
+          "sha256": "c1cd4ee38514b826bcdefec09f6bded491669416086691bff70b5e742c065fe6",
+          "url": "assets/mother-1-1100.c1cd4ee38514.webp"
+        }
+      ],
+      "srcset": "assets/mother-1-480.4f64cd7640ed.webp 480w, assets/mother-1-960.078e325419b5.webp 960w, assets/mother-1-1100.c1cd4ee38514.webp 1100w"
     },
     {
       "id": "mother-2",
@@ -452,7 +911,34 @@
       "height": 733,
       "bytes": 326452,
       "sha256": "1d76f1704a7cf7b8c3cdff870fc1831b6ab6bddcd2d9c1c7f001ab51a32a824c",
-      "url": "assets/mother-2.1d76f1704a7c.webp"
+      "url": "assets/mother-2.1d76f1704a7c.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 320,
+          "file": "assets/responsive/mother-2-480.webp",
+          "bytes": 39032,
+          "sha256": "7bb343eb9e917f003a4da9eb2bc65bacc76c9465aaf26ca9051f2c64f151f7f4",
+          "url": "assets/mother-2-480.7bb343eb9e91.webp"
+        },
+        {
+          "width": 960,
+          "height": 640,
+          "file": "assets/responsive/mother-2-960.webp",
+          "bytes": 173290,
+          "sha256": "a512c52bfcae5e6ef954c5b4c985f6aa2f05591c724f55eccde2a50d3eeea4e4",
+          "url": "assets/mother-2-960.a512c52bfcae.webp"
+        },
+        {
+          "width": 1100,
+          "height": 733,
+          "file": "assets/responsive/mother-2-1100.webp",
+          "bytes": 258088,
+          "sha256": "144fd9508da2ebbff8336532ef20deb75c39857a262c3da092d63f46395e3805",
+          "url": "assets/mother-2-1100.144fd9508da2.webp"
+        }
+      ],
+      "srcset": "assets/mother-2-480.7bb343eb9e91.webp 480w, assets/mother-2-960.a512c52bfcae.webp 960w, assets/mother-2-1100.144fd9508da2.webp 1100w"
     },
     {
       "id": "baita-1",
@@ -477,7 +963,34 @@
       "height": 1650,
       "bytes": 645704,
       "sha256": "da3275bc74cf0d0c75a45640a30deb65bf3133a03390f94c731d82011fed74ef",
-      "url": "assets/baita-1.da3275bc74cf.webp"
+      "url": "assets/baita-1.da3275bc74cf.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 720,
+          "file": "assets/responsive/baita-1-480.webp",
+          "bytes": 85194,
+          "sha256": "e10b82821b3245b78a29fb92f768bd58a43783d8dcfd4b3d720cfeeecc4cbd3c",
+          "url": "assets/baita-1-480.e10b82821b32.webp"
+        },
+        {
+          "width": 960,
+          "height": 1440,
+          "file": "assets/responsive/baita-1-960.webp",
+          "bytes": 333458,
+          "sha256": "d9200b8ccf52c20b34ab11254fd1048dfa07c2cb9129cfaf78cad68e124b0e77",
+          "url": "assets/baita-1-960.d9200b8ccf52.webp"
+        },
+        {
+          "width": 1100,
+          "height": 1650,
+          "file": "assets/responsive/baita-1-1100.webp",
+          "bytes": 498560,
+          "sha256": "1ab8697f0b974f71d01c4b00318c904603460fb65ae7d03046c4e5a5ee969702",
+          "url": "assets/baita-1-1100.1ab8697f0b97.webp"
+        }
+      ],
+      "srcset": "assets/baita-1-480.e10b82821b32.webp 480w, assets/baita-1-960.d9200b8ccf52.webp 960w, assets/baita-1-1100.1ab8697f0b97.webp 1100w"
     },
     {
       "id": "baita-2",
@@ -502,7 +1015,34 @@
       "height": 825,
       "bytes": 507496,
       "sha256": "14b8b413b28af5919c401c80296a73ccb78d2f214e57334938e0199090f887b8",
-      "url": "assets/baita-2.14b8b413b28a.webp"
+      "url": "assets/baita-2.14b8b413b28a.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 360,
+          "file": "assets/responsive/baita-2-480.webp",
+          "bytes": 73612,
+          "sha256": "b5b134f4ffa817b1fe72750650c1c33ea52f77a55cb6935a47f2c7a450dc6d99",
+          "url": "assets/baita-2-480.b5b134f4ffa8.webp"
+        },
+        {
+          "width": 960,
+          "height": 720,
+          "file": "assets/responsive/baita-2-960.webp",
+          "bytes": 304772,
+          "sha256": "a82f9638104927b48f9860bdc334f789e56fefcde64fdd113e25956d5fae2a94",
+          "url": "assets/baita-2-960.a82f96381049.webp"
+        },
+        {
+          "width": 1100,
+          "height": 825,
+          "file": "assets/responsive/baita-2-1100.webp",
+          "bytes": 439452,
+          "sha256": "99a0cfa4bd4775183cf9343b41db2a96904785f68c9c81352272d57d998dff48",
+          "url": "assets/baita-2-1100.99a0cfa4bd47.webp"
+        }
+      ],
+      "srcset": "assets/baita-2-480.b5b134f4ffa8.webp 480w, assets/baita-2-960.a82f96381049.webp 960w, assets/baita-2-1100.99a0cfa4bd47.webp 1100w"
     },
     {
       "id": "wutun-1",
@@ -527,7 +1067,34 @@
       "height": 733,
       "bytes": 405582,
       "sha256": "ea0a77250c6776334b71e64c97269ac76c44233fb84f869a5f9139b059fa636b",
-      "url": "assets/wutun-1.ea0a77250c67.webp"
+      "url": "assets/wutun-1.ea0a77250c67.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 320,
+          "file": "assets/responsive/wutun-1-480.webp",
+          "bytes": 51258,
+          "sha256": "ae9b172d70cdf9d525eb515fded5975894eeeb090b16d6e9059bcc154b4f2ec6",
+          "url": "assets/wutun-1-480.ae9b172d70cd.webp"
+        },
+        {
+          "width": 960,
+          "height": 640,
+          "file": "assets/responsive/wutun-1-960.webp",
+          "bytes": 223554,
+          "sha256": "311c2a8dc6cb9be7746338b1307c325222cb8c55dcc92ea44cc03ffd04b7fbec",
+          "url": "assets/wutun-1-960.311c2a8dc6cb.webp"
+        },
+        {
+          "width": 1100,
+          "height": 733,
+          "file": "assets/responsive/wutun-1-1100.webp",
+          "bytes": 326784,
+          "sha256": "b5e8aff05e2ead22ed842ad25981eda8e0911f2cf32a8ca24ccf8593f19688ac",
+          "url": "assets/wutun-1-1100.b5e8aff05e2e.webp"
+        }
+      ],
+      "srcset": "assets/wutun-1-480.ae9b172d70cd.webp 480w, assets/wutun-1-960.311c2a8dc6cb.webp 960w, assets/wutun-1-1100.b5e8aff05e2e.webp 1100w"
     },
     {
       "id": "wutun-2",
@@ -552,7 +1119,34 @@
       "height": 733,
       "bytes": 425536,
       "sha256": "aa13bd6392e99fd182b5eb9132874dda7e95a4ae55ea1b5aae92da63f9d4931d",
-      "url": "assets/wutun-2.aa13bd6392e9.webp"
+      "url": "assets/wutun-2.aa13bd6392e9.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 320,
+          "file": "assets/responsive/wutun-2-480.webp",
+          "bytes": 55926,
+          "sha256": "19751a27bd8c06660adedf78ff9015963ac0d440cc0e2950ad051ec15f5ff8dd",
+          "url": "assets/wutun-2-480.19751a27bd8c.webp"
+        },
+        {
+          "width": 960,
+          "height": 640,
+          "file": "assets/responsive/wutun-2-960.webp",
+          "bytes": 240130,
+          "sha256": "36caf33764cc98d6240ae05d97deb56ebd9783457b71842fcc3ff2c69abf3dc7",
+          "url": "assets/wutun-2-960.36caf33764cc.webp"
+        },
+        {
+          "width": 1100,
+          "height": 733,
+          "file": "assets/responsive/wutun-2-1100.webp",
+          "bytes": 349164,
+          "sha256": "7878b54f294f74b51442d3da6159f97285bc717878664a29709f800deef3ecb3",
+          "url": "assets/wutun-2-1100.7878b54f294f.webp"
+        }
+      ],
+      "srcset": "assets/wutun-2-480.19751a27bd8c.webp 480w, assets/wutun-2-960.36caf33764cc.webp 960w, assets/wutun-2-1100.7878b54f294f.webp 1100w"
     },
     {
       "id": "qinghai-museum-1",
@@ -577,7 +1171,34 @@
       "height": 733,
       "bytes": 419594,
       "sha256": "75eb4a2ddb47445c17f56e0d2cd3ff2bfff8ae2799568c4086de6e04d714377b",
-      "url": "assets/qinghai-museum-1.75eb4a2ddb47.webp"
+      "url": "assets/qinghai-museum-1.75eb4a2ddb47.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 320,
+          "file": "assets/responsive/qinghai-museum-1-480.webp",
+          "bytes": 53000,
+          "sha256": "3cb020a52ad4ceba130d04e3403589db842783b01f6a6b71b2d9076dd7430ac6",
+          "url": "assets/qinghai-museum-1-480.3cb020a52ad4.webp"
+        },
+        {
+          "width": 960,
+          "height": 640,
+          "file": "assets/responsive/qinghai-museum-1-960.webp",
+          "bytes": 226210,
+          "sha256": "c227319b527a4834a2fc921377b3b237de19e9d3632a5ccbe4867c5ab3c2efc5",
+          "url": "assets/qinghai-museum-1-960.c227319b527a.webp"
+        },
+        {
+          "width": 1100,
+          "height": 733,
+          "file": "assets/responsive/qinghai-museum-1-1100.webp",
+          "bytes": 326736,
+          "sha256": "92cebbfe94aa4ba98feb32f3eb20b9a57319366d4deb095bac4df8faaae62fe5",
+          "url": "assets/qinghai-museum-1-1100.92cebbfe94aa.webp"
+        }
+      ],
+      "srcset": "assets/qinghai-museum-1-480.3cb020a52ad4.webp 480w, assets/qinghai-museum-1-960.c227319b527a.webp 960w, assets/qinghai-museum-1-1100.92cebbfe94aa.webp 1100w"
     },
     {
       "id": "qinghai-museum-2",
@@ -602,7 +1223,34 @@
       "height": 619,
       "bytes": 358658,
       "sha256": "9f328de10f7e1a4890a337c6332559cdb031798f0875631d11e1d0a5213783db",
-      "url": "assets/qinghai-museum-2.9f328de10f7e.webp"
+      "url": "assets/qinghai-museum-2.9f328de10f7e.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 270,
+          "file": "assets/responsive/qinghai-museum-2-480.webp",
+          "bytes": 44764,
+          "sha256": "e1c41f88d508bc44b6ff8b88969563589e1f8752820c7a89ba7f2fdf9c6bfbe9",
+          "url": "assets/qinghai-museum-2-480.e1c41f88d508.webp"
+        },
+        {
+          "width": 960,
+          "height": 540,
+          "file": "assets/responsive/qinghai-museum-2-960.webp",
+          "bytes": 200092,
+          "sha256": "942f96acdb09d889dc455cf9cd096a28a4736e67da7e98c7828f8d7f47cb49ee",
+          "url": "assets/qinghai-museum-2-960.942f96acdb09.webp"
+        },
+        {
+          "width": 1100,
+          "height": 619,
+          "file": "assets/responsive/qinghai-museum-2-1100.webp",
+          "bytes": 291576,
+          "sha256": "0b10665b2efba25179767e1ca33e3d9fe19ee8768777b46951d46d4240c54a76",
+          "url": "assets/qinghai-museum-2-1100.0b10665b2efb.webp"
+        }
+      ],
+      "srcset": "assets/qinghai-museum-2-480.e1c41f88d508.webp 480w, assets/qinghai-museum-2-960.942f96acdb09.webp 960w, assets/qinghai-museum-2-1100.0b10665b2efb.webp 1100w"
     },
     {
       "id": "museum",
@@ -628,7 +1276,34 @@
       "sha256": "b281e423c8e88122493fcc1e250229aa63c39d4aff4865f97952bdad43bec8f0",
       "reference_sha256": "de6a7d7f7ba8bd4cee2c1c0967b205b0bb6f3261fb3daabe37800442ed12c7c8",
       "actual_subject": "2016年报道历史外观参考；不代表当前入口或新馆房貌",
-      "url": "assets/museum.b281e423c8e8.webp"
+      "url": "assets/museum.b281e423c8e8.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 320,
+          "file": "assets/responsive/museum-480.webp",
+          "bytes": 48232,
+          "sha256": "9ae9884ca2944814d5a7374bb7aea84da2cf01b9253c26d89982ca79905a13ca",
+          "url": "assets/museum-480.9ae9884ca294.webp"
+        },
+        {
+          "width": 960,
+          "height": 640,
+          "file": "assets/responsive/museum-960.webp",
+          "bytes": 203438,
+          "sha256": "40bf8009aeb849d5ece18ac56c96bb5b17355986148b2cad4bbdb664dc19adcf",
+          "url": "assets/museum-960.40bf8009aeb8.webp"
+        },
+        {
+          "width": 1400,
+          "height": 933,
+          "file": "assets/responsive/museum-1400.webp",
+          "bytes": 437932,
+          "sha256": "49c0ed562d2882ceadd1e84b0b1d93d6954d2509f775208c52b3276a57d1e9d7",
+          "url": "assets/museum-1400.49c0ed562d28.webp"
+        }
+      ],
+      "srcset": "assets/museum-480.9ae9884ca294.webp 480w, assets/museum-960.40bf8009aeb8.webp 960w, assets/museum-1400.49c0ed562d28.webp 1400w"
     },
     {
       "id": "museum-second",
@@ -654,7 +1329,34 @@
       "sha256": "2be1f1a26cd975e6d31150bd9e85583c484a4de636b6f98bbbc1baacbc8a0eed",
       "reference_sha256": "37b8c52167174b89f26f741edd709421a5573b56c5dbadcb2c652a4c626be00f",
       "actual_subject": "依据2024年展厅实拍再绘，只表达展览空间氛围，不作展品细节复制",
-      "url": "assets/museum-second.2be1f1a26cd9.webp"
+      "url": "assets/museum-second.2be1f1a26cd9.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 320,
+          "file": "assets/responsive/museum-second-480.webp",
+          "bytes": 47622,
+          "sha256": "cf9a6a0aec21c74a6831307808b534dfce0f1865674b6a79aa697aa26fea2dce",
+          "url": "assets/museum-second-480.cf9a6a0aec21.webp"
+        },
+        {
+          "width": 960,
+          "height": 640,
+          "file": "assets/responsive/museum-second-960.webp",
+          "bytes": 220918,
+          "sha256": "81b86cc41eccd89a51fec4f318f5b0b8c2c6faf9b8a44233baecb7f4bc330bf1",
+          "url": "assets/museum-second-960.81b86cc41ecc.webp"
+        },
+        {
+          "width": 1400,
+          "height": 933,
+          "file": "assets/responsive/museum-second-1400.webp",
+          "bytes": 486156,
+          "sha256": "a55150515180f95bf8c4a60995d5d5c8a30269d2e840d6835d4dda7e3b7c88f7",
+          "url": "assets/museum-second-1400.a55150515180.webp"
+        }
+      ],
+      "srcset": "assets/museum-second-480.cf9a6a0aec21.webp 480w, assets/museum-second-960.81b86cc41ecc.webp 960w, assets/museum-second-1400.a55150515180.webp 1400w"
     },
     {
       "id": "riyue",
@@ -680,7 +1382,34 @@
       "sha256": "0901148283c80ba85846fe0aeecb38d4770c85b46786bc480a1da7364701d45c",
       "reference_sha256": "f5ce5c70768f2c2e3742b8001fba930bd6390c4272de79cf03bbc2286cdb8909",
       "actual_subject": "日月山真实山脚视角；历史景观参考，不证明当前票务或开放区域",
-      "url": "assets/riyue.0901148283c8.webp"
+      "url": "assets/riyue.0901148283c8.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 320,
+          "file": "assets/responsive/riyue-480.webp",
+          "bytes": 45456,
+          "sha256": "0c61cf0d9a3223d4c3dd2676039bcc7bd7b1be5253c5fa64dbcf583db1bac11e",
+          "url": "assets/riyue-480.0c61cf0d9a32.webp"
+        },
+        {
+          "width": 960,
+          "height": 640,
+          "file": "assets/responsive/riyue-960.webp",
+          "bytes": 191728,
+          "sha256": "50787e53c080742d39cc34210f92eb8d8d7b3b3881bd2bee778ce28daa80b21b",
+          "url": "assets/riyue-960.50787e53c080.webp"
+        },
+        {
+          "width": 1400,
+          "height": 933,
+          "file": "assets/responsive/riyue-1400.webp",
+          "bytes": 404524,
+          "sha256": "012369f78f07fc6c895f2b7e63803146daef9a07f48e6300198090c2021afdd5",
+          "url": "assets/riyue-1400.012369f78f07.webp"
+        }
+      ],
+      "srcset": "assets/riyue-480.0c61cf0d9a32.webp 480w, assets/riyue-960.50787e53c080.webp 960w, assets/riyue-1400.012369f78f07.webp 1400w"
     },
     {
       "id": "riyue-second",
@@ -706,7 +1435,34 @@
       "sha256": "713ad6b54b72897ef9d88512e13cc3eb0011f11fa321466b57ee5c1d6594a02c",
       "reference_sha256": "98e22ebdc693f55c564a2fd7766927748b51277eefa9e16da24ac5131bf9e0cf",
       "actual_subject": "日月山亭台近景参考；与山脚标石图为独立视角",
-      "url": "assets/riyue-second.713ad6b54b72.webp"
+      "url": "assets/riyue-second.713ad6b54b72.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 320,
+          "file": "assets/responsive/riyue-second-480.webp",
+          "bytes": 44890,
+          "sha256": "1d27b27a1264d650bba8aae314def06759199937e29931a4b99980902c998f67",
+          "url": "assets/riyue-second-480.1d27b27a1264.webp"
+        },
+        {
+          "width": 960,
+          "height": 640,
+          "file": "assets/responsive/riyue-second-960.webp",
+          "bytes": 191570,
+          "sha256": "6d6a16c7b295e2655074697aa459f9a858a896192680e8790277c3865fa0f78c",
+          "url": "assets/riyue-second-960.6d6a16c7b295.webp"
+        },
+        {
+          "width": 1400,
+          "height": 933,
+          "file": "assets/responsive/riyue-second-1400.webp",
+          "bytes": 413014,
+          "sha256": "50600aaf72bf0d074dd5c8766c64c81178cde4942ac0cdf897b226ff6952ad0c",
+          "url": "assets/riyue-second-1400.50600aaf72bf.webp"
+        }
+      ],
+      "srcset": "assets/riyue-second-480.1d27b27a1264.webp 480w, assets/riyue-second-960.6d6a16c7b295.webp 960w, assets/riyue-second-1400.50600aaf72bf.webp 1400w"
     },
     {
       "id": "hero-second",
@@ -732,7 +1488,34 @@
       "sha256": "aa97620943d7d351085771ea5ec4ab7a83738168ec24ef60f76cf60ada44b71c",
       "reference_sha256": "cd812e74eef13aabf245d86cf950e5ebfa2081b983cbadcbd5ef8ab5dff9011c",
       "actual_subject": "历史湖岸景观参考，保留原片雪山状态；不表示夏季必有积雪或标石为实际集合入口",
-      "url": "assets/hero-second.aa97620943d7.webp"
+      "url": "assets/hero-second.aa97620943d7.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 320,
+          "file": "assets/responsive/hero-second-480.webp",
+          "bytes": 28016,
+          "sha256": "f5d03a270a9a86ae66f10b47e8aa9c482dc431b9f73c3c20fe4429931c06e21f",
+          "url": "assets/hero-second-480.f5d03a270a9a.webp"
+        },
+        {
+          "width": 960,
+          "height": 640,
+          "file": "assets/responsive/hero-second-960.webp",
+          "bytes": 134474,
+          "sha256": "b2dab45e174b4815b2aaca383c45d9bea54e03b50598462e4b25e49f20bb80eb",
+          "url": "assets/hero-second-960.b2dab45e174b.webp"
+        },
+        {
+          "width": 1400,
+          "height": 933,
+          "file": "assets/responsive/hero-second-1400.webp",
+          "bytes": 305776,
+          "sha256": "b725e86d0a58cb25b90c12245fa3e379baedd4a6bbd42cc1146e0f1507f98122",
+          "url": "assets/hero-second-1400.b725e86d0a58.webp"
+        }
+      ],
+      "srcset": "assets/hero-second-480.f5d03a270a9a.webp 480w, assets/hero-second-960.b2dab45e174b.webp 960w, assets/hero-second-1400.b725e86d0a58.webp 1400w"
     },
     {
       "id": "chaka-second",
@@ -758,7 +1541,34 @@
       "sha256": "e157bcdca82e09f3d847f57f643087b5af49adff61f39c9e3a1411235aea9d8c",
       "reference_sha256": "9ad5c73c383b4c37a5d18ca02934d129ce362ada9f423b529af715c8cd2f5874",
       "actual_subject": "实拍黄色列车侧面视角；景观参考不保证当期车型、班次或天气",
-      "url": "assets/chaka-second.e157bcdca82e.webp"
+      "url": "assets/chaka-second.e157bcdca82e.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 320,
+          "file": "assets/responsive/chaka-second-480.webp",
+          "bytes": 42030,
+          "sha256": "6e5db4d170f08c0febb7a7957596917639d3b7a8974f2898fb69e214fdab4ecd",
+          "url": "assets/chaka-second-480.6e5db4d170f0.webp"
+        },
+        {
+          "width": 960,
+          "height": 640,
+          "file": "assets/responsive/chaka-second-960.webp",
+          "bytes": 177404,
+          "sha256": "4e1efa00303278c6fd9d74d5c88bc564a8c1684cd1d156dd7f1339eb9119c94d",
+          "url": "assets/chaka-second-960.4e1efa003032.webp"
+        },
+        {
+          "width": 1400,
+          "height": 933,
+          "file": "assets/responsive/chaka-second-1400.webp",
+          "bytes": 378332,
+          "sha256": "afad2002ac8368072c61fb792ebc0a17b9e33887eb4f5cf5cda1f518255c449c",
+          "url": "assets/chaka-second-1400.afad2002ac83.webp"
+        }
+      ],
+      "srcset": "assets/chaka-second-480.6e5db4d170f0.webp 480w, assets/chaka-second-960.4e1efa003032.webp 960w, assets/chaka-second-1400.afad2002ac83.webp 1400w"
     },
     {
       "id": "ganjia-second",
@@ -784,7 +1594,34 @@
       "sha256": "b574a32d6938ef871f83b1fc7d2724d5b3078034b8b8f1f9ade82102b42ef442",
       "reference_sha256": "8a35d149c2599443c2abecb96a0b8ec439fce2ad7bddfacb0dd1965208e4358d",
       "actual_subject": "甘加八角城和白石崖航拍景观参考；不表示主线进入古城收费区或开放无人机飞行",
-      "url": "assets/ganjia-second.b574a32d6938.webp"
+      "url": "assets/ganjia-second.b574a32d6938.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 320,
+          "file": "assets/responsive/ganjia-second-480.webp",
+          "bytes": 50704,
+          "sha256": "36460fae5f2e796f91e5e1c8a1a3fb40d4e1d03a7508f97dbecf371f8249c65f",
+          "url": "assets/ganjia-second-480.36460fae5f2e.webp"
+        },
+        {
+          "width": 960,
+          "height": 640,
+          "file": "assets/responsive/ganjia-second-960.webp",
+          "bytes": 224872,
+          "sha256": "3ff617fc36d652cb854f289e689dff002e78635aafe482014a2b8451042630e2",
+          "url": "assets/ganjia-second-960.3ff617fc36d6.webp"
+        },
+        {
+          "width": 1400,
+          "height": 933,
+          "file": "assets/responsive/ganjia-second-1400.webp",
+          "bytes": 486142,
+          "sha256": "c7611a24ee41078416a6236e7814829a01db5819c21953d95e4ff2141857c847",
+          "url": "assets/ganjia-second-1400.c7611a24ee41.webp"
+        }
+      ],
+      "srcset": "assets/ganjia-second-480.36460fae5f2e.webp 480w, assets/ganjia-second-960.3ff617fc36d6.webp 960w, assets/ganjia-second-1400.c7611a24ee41.webp 1400w"
     },
     {
       "id": "longwu-second",
@@ -810,7 +1647,34 @@
       "sha256": "6a79acf6088ad125111803f269c82fe539d2b682aaa352a250fd5d264bd3bd2e",
       "reference_sha256": "8862c455730a3ad5708a0986cd9dabeae8fd785df10b6b2bd02778ab08ddb654",
       "actual_subject": "隆务寺院落景观参考；不作为售票入口或殿堂开放证据",
-      "url": "assets/longwu-second.6a79acf6088a.webp"
+      "url": "assets/longwu-second.6a79acf6088a.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 320,
+          "file": "assets/responsive/longwu-second-480.webp",
+          "bytes": 56960,
+          "sha256": "57447541cc196f5ddb614357a1c9d45bfaa848bda30f57794318ae47d5c421ef",
+          "url": "assets/longwu-second-480.57447541cc19.webp"
+        },
+        {
+          "width": 960,
+          "height": 640,
+          "file": "assets/responsive/longwu-second-960.webp",
+          "bytes": 248084,
+          "sha256": "805c5612a4bd3ab9039861c5a1acd22966fcf784d080cb9e273fbe2fbda36b77",
+          "url": "assets/longwu-second-960.805c5612a4bd.webp"
+        },
+        {
+          "width": 1400,
+          "height": 933,
+          "file": "assets/responsive/longwu-second-1400.webp",
+          "bytes": 531972,
+          "sha256": "4262c7d2bfb00b18745199811849f3932f540cb166fdae45e4137829fcd13bd9",
+          "url": "assets/longwu-second-1400.4262c7d2bfb0.webp"
+        }
+      ],
+      "srcset": "assets/longwu-second-480.57447541cc19.webp 480w, assets/longwu-second-960.805c5612a4bd.webp 960w, assets/longwu-second-1400.4262c7d2bfb0.webp 1400w"
     },
     {
       "id": "niangpi",
@@ -836,7 +1700,34 @@
       "sha256": "3995fb46e505a78f432c726cf256bfa36b3c17347da765f2aa7346123ae7931c",
       "reference_sha256": "e5747da81847a52b7bd013b94e3b14fcc138963ffc0dac8ff2004f0835e04136",
       "actual_subject": "青海酿皮菜式参考，不代表所推荐店家实际出品；宽黄皮、面筋和调味与参考一致",
-      "url": "assets/niangpi.3995fb46e505.webp"
+      "url": "assets/niangpi.3995fb46e505.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 320,
+          "file": "assets/responsive/niangpi-480.webp",
+          "bytes": 50580,
+          "sha256": "bc005872a5f78ec59c9ec7c63beb70c5588dfa662c78ca9a3ed0db668e0e8f15",
+          "url": "assets/niangpi-480.bc005872a5f7.webp"
+        },
+        {
+          "width": 960,
+          "height": 640,
+          "file": "assets/responsive/niangpi-960.webp",
+          "bytes": 205804,
+          "sha256": "375e3cfe26972898b6e7e7152096e03c4780acef19a27cd5ac710ca3c3c8c621",
+          "url": "assets/niangpi-960.375e3cfe2697.webp"
+        },
+        {
+          "width": 1100,
+          "height": 733,
+          "file": "assets/responsive/niangpi-1100.webp",
+          "bytes": 298284,
+          "sha256": "83d6eb89dcafb4e888fc40bfbea889a71077242ddf39e7899d52314fd2974cf4",
+          "url": "assets/niangpi-1100.83d6eb89dcaf.webp"
+        }
+      ],
+      "srcset": "assets/niangpi-480.bc005872a5f7.webp 480w, assets/niangpi-960.375e3cfe2697.webp 960w, assets/niangpi-1100.83d6eb89dcaf.webp 1100w"
     },
     {
       "id": "tianpei",
@@ -862,7 +1753,34 @@
       "sha256": "8a07c0087622219f16735675a17ede1f2e7d74d88cb1344dcb992b84bd8c6b4b",
       "reference_sha256": "c7d018ece2a209381694f6025c43d83e9474651561f6e5bc4d420cbfc2f6e905",
       "actual_subject": "青海甜醅菜式参考，不代表所推荐店家实际出品；保留发酵谷粒形态，不画成酸奶/米布丁",
-      "url": "assets/tianpei.8a07c0087622.webp"
+      "url": "assets/tianpei.8a07c0087622.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 320,
+          "file": "assets/responsive/tianpei-480.webp",
+          "bytes": 36014,
+          "sha256": "0bfb44f8bcb9fa3804fb418b66f038ef3648ed59c62a8f97fac44012741c930d",
+          "url": "assets/tianpei-480.0bfb44f8bcb9.webp"
+        },
+        {
+          "width": 960,
+          "height": 640,
+          "file": "assets/responsive/tianpei-960.webp",
+          "bytes": 144206,
+          "sha256": "53d5381715fe3540be15701992d37d328e5584ef68858d2e435f494f0bc87b7f",
+          "url": "assets/tianpei-960.53d5381715fe.webp"
+        },
+        {
+          "width": 1100,
+          "height": 733,
+          "file": "assets/responsive/tianpei-1100.webp",
+          "bytes": 222648,
+          "sha256": "078f605f992c280ee90ea5bcc0fb1cf6a8c8330af6283837404fcf402dd0c4ce",
+          "url": "assets/tianpei-1100.078f605f992c.webp"
+        }
+      ],
+      "srcset": "assets/tianpei-480.0bfb44f8bcb9.webp 480w, assets/tianpei-960.53d5381715fe.webp 960w, assets/tianpei-1100.078f605f992c.webp 1100w"
     },
     {
       "id": "juema",
@@ -888,7 +1806,34 @@
       "sha256": "b8f1c28e6f881238c49098c7587803e5d7bf6c6b799c5ed063e8efe0c05a2908",
       "reference_sha256": "dc28117270f1803626cb29224f6739314b0c0d5297e635752fb1d5df58a1f598",
       "actual_subject": "甘南蕨麻米饭菜式参考，照片实际出自合作市旅游资料；不表示夏河某店出品",
-      "url": "assets/juema.b8f1c28e6f88.webp"
+      "url": "assets/juema.b8f1c28e6f88.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 320,
+          "file": "assets/responsive/juema-480.webp",
+          "bytes": 43426,
+          "sha256": "e8c18b540b5ac8a7002d51e5e333b56b9ac940dce8d0dd360b6c971b2b402252",
+          "url": "assets/juema-480.e8c18b540b5a.webp"
+        },
+        {
+          "width": 960,
+          "height": 640,
+          "file": "assets/responsive/juema-960.webp",
+          "bytes": 177812,
+          "sha256": "e524878620f5a36408aa36f9563ca7b9e1c5a3bae84a8e35e20df0d44e015e69",
+          "url": "assets/juema-960.e524878620f5.webp"
+        },
+        {
+          "width": 1100,
+          "height": 733,
+          "file": "assets/responsive/juema-1100.webp",
+          "bytes": 269914,
+          "sha256": "9077f95e466d7f2077d41d5cc5b52c71f60fa8e71b46081bb0c5edd74c7f8f3a",
+          "url": "assets/juema-1100.9077f95e466d.webp"
+        }
+      ],
+      "srcset": "assets/juema-480.e8c18b540b5a.webp 480w, assets/juema-960.e524878620f5.webp 960w, assets/juema-1100.9077f95e466d.webp 1100w"
     },
     {
       "id": "mianpian",
@@ -914,7 +1859,34 @@
       "sha256": "f7a754aea1c07814fc57ad4ebb6c00a9a495a9d9d76b3c2d43206b3ee358f26c",
       "reference_sha256": "0248edfdf4b87f028e93d6c3682c89a1e61d41238487f93715f35a3a3d13fd82",
       "actual_subject": "依据图中炒/烩尕面片形式绘制，不代表汤面片的所有做法或某店出品",
-      "url": "assets/mianpian.f7a754aea1c0.webp"
+      "url": "assets/mianpian.f7a754aea1c0.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 320,
+          "file": "assets/responsive/mianpian-480.webp",
+          "bytes": 43916,
+          "sha256": "7c3119412d4fa36db9806ae212b2b52470ab323f365240045e2a2ebd19189922",
+          "url": "assets/mianpian-480.7c3119412d4f.webp"
+        },
+        {
+          "width": 960,
+          "height": 640,
+          "file": "assets/responsive/mianpian-960.webp",
+          "bytes": 183016,
+          "sha256": "4ac261faaf67bf37f217f6a70997b6be85124d8f910cbd091f62bba74426665b",
+          "url": "assets/mianpian-960.4ac261faaf67.webp"
+        },
+        {
+          "width": 1100,
+          "height": 733,
+          "file": "assets/responsive/mianpian-1100.webp",
+          "bytes": 271034,
+          "sha256": "1e629543f5281c9c6c1779861ce3e708973dd21b9b46ff18d7c9e3ae3ccd22cd",
+          "url": "assets/mianpian-1100.1e629543f528.webp"
+        }
+      ],
+      "srcset": "assets/mianpian-480.7c3119412d4f.webp 480w, assets/mianpian-960.4ac261faaf67.webp 960w, assets/mianpian-1100.1e629543f528.webp 1100w"
     },
     {
       "id": "lanzhou-second",
@@ -940,7 +1912,34 @@
       "sha256": "0413454b48254692e4a64ff557b0499c8f655fb3f3669a2e8bcc21ccea8e1954",
       "reference_sha256": "9a2ca286e4b1b24eeee44bf95b128adbf63fb2aa2043b6cd979ce2df513d8c5c",
       "actual_subject": "历史桥面独立视角参考，与黄河远景主图不同；不作为当日人流或落客口证明",
-      "url": "assets/lanzhou-second.0413454b4825.webp"
+      "url": "assets/lanzhou-second.0413454b4825.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 320,
+          "file": "assets/responsive/lanzhou-second-480.webp",
+          "bytes": 61386,
+          "sha256": "746bcbf517475cd5a5fb8827aa3f67acc9dc6deee7068fda5726817a36649de4",
+          "url": "assets/lanzhou-second-480.746bcbf51747.webp"
+        },
+        {
+          "width": 960,
+          "height": 640,
+          "file": "assets/responsive/lanzhou-second-960.webp",
+          "bytes": 260120,
+          "sha256": "34205fdc835a64fb1c157edbae0bfb4bc63a58a96364ae0ae29da54fbb6c65e1",
+          "url": "assets/lanzhou-second-960.34205fdc835a.webp"
+        },
+        {
+          "width": 1400,
+          "height": 933,
+          "file": "assets/responsive/lanzhou-second-1400.webp",
+          "bytes": 545238,
+          "sha256": "d9dc071c3fe4b5e6d9956c33e8f8d88bdab9a3c20b683ba49babb7ba2025f985",
+          "url": "assets/lanzhou-second-1400.d9dc071c3fe4.webp"
+        }
+      ],
+      "srcset": "assets/lanzhou-second-480.746bcbf51747.webp 480w, assets/lanzhou-second-960.34205fdc835a.webp 960w, assets/lanzhou-second-1400.d9dc071c3fe4.webp 1400w"
     },
     {
       "id": "xining-second",
@@ -966,7 +1965,34 @@
       "sha256": "eacbfe0d809a780b8589124a922317bd19a4f908c81945d4a5241bbafd65bdc4",
       "reference_sha256": "2b39f5ec8f3f1344897e48275a6b4a01e1c55c08f9e01a846b573460d075be69",
       "actual_subject": "实际拍摄对象为西宁下南关街；不能当莫家街或具体餐馆图片，招牌不承担信息功能",
-      "url": "assets/xining-second.eacbfe0d809a.webp"
+      "url": "assets/xining-second.eacbfe0d809a.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 320,
+          "file": "assets/responsive/xining-second-480.webp",
+          "bytes": 66534,
+          "sha256": "4701478d2cd870ecf33a75d7d0655bbd484b193bf67b23e5aabf28ab743d89dd",
+          "url": "assets/xining-second-480.4701478d2cd8.webp"
+        },
+        {
+          "width": 960,
+          "height": 640,
+          "file": "assets/responsive/xining-second-960.webp",
+          "bytes": 277624,
+          "sha256": "e457279da9ad633ea36ac9ec363f76248a2284b096d43e02bee852918a0de4d8",
+          "url": "assets/xining-second-960.e457279da9ad.webp"
+        },
+        {
+          "width": 1400,
+          "height": 933,
+          "file": "assets/responsive/xining-second-1400.webp",
+          "bytes": 586798,
+          "sha256": "b78a5b504d5768903b82be59c346d6446a2c7d73a279340a3a286bbefa402ccf",
+          "url": "assets/xining-second-1400.b78a5b504d57.webp"
+        }
+      ],
+      "srcset": "assets/xining-second-480.4701478d2cd8.webp 480w, assets/xining-second-960.e457279da9ad.webp 960w, assets/xining-second-1400.b78a5b504d57.webp 1400w"
     },
     {
       "id": "pattern-wheel",
@@ -992,7 +2018,34 @@
       "sha256": "1c1ca398d929f28888e082f60d05291f172794cbbacbee96d898fd8a21ab8ab0",
       "reference_sha256": "ecbc1ddf9ca718cc251c693aaf07098a7e86f7c9aa02133b14e3d92a2245a313",
       "actual_subject": "以实际经轮圆柱、彩绘环与木架提炼为水彩纹样；移除宗教文字与人物，不作宗教标识或建筑事实用途",
-      "url": "assets/pattern-wheel.1c1ca398d929.webp"
+      "url": "assets/pattern-wheel.1c1ca398d929.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 160,
+          "file": "assets/responsive/pattern-wheel-480.webp",
+          "bytes": 6072,
+          "sha256": "0e670a12afdc3dd093432ce0d14bd8b90a3bd3de3104be06c37cc3559271da19",
+          "url": "assets/pattern-wheel-480.0e670a12afdc.webp"
+        },
+        {
+          "width": 960,
+          "height": 320,
+          "file": "assets/responsive/pattern-wheel-960.webp",
+          "bytes": 26066,
+          "sha256": "c0181c46438fbc1e208a7a6a7369e76cad14b2b6d2af6c8786e17eab4658f4fc",
+          "url": "assets/pattern-wheel-960.c0181c46438f.webp"
+        },
+        {
+          "width": 1400,
+          "height": 467,
+          "file": "assets/responsive/pattern-wheel-1400.webp",
+          "bytes": 72290,
+          "sha256": "10806c6cce2164c275ba21ed6e16909d104ff4b0da54a2211720789c347a455b",
+          "url": "assets/pattern-wheel-1400.10806c6cce21.webp"
+        }
+      ],
+      "srcset": "assets/pattern-wheel-480.0e670a12afdc.webp 480w, assets/pattern-wheel-960.c0181c46438f.webp 960w, assets/pattern-wheel-1400.10806c6cce21.webp 1400w"
     },
     {
       "id": "zanba",
@@ -1018,7 +2071,34 @@
       "sha256": "c2287917a7c94ac71f5b5df47946c26c84f1a8e33ad1ed25eb1eb80a93d3495c",
       "reference_sha256": "67fba0e1fa6f6e0d49fafa0b0e9d137285ed38c54c0ed568a2fa83788d61f36b",
       "actual_subject": "青稞糌粑菜式参考；不代表某店实际出品",
-      "url": "assets/zanba.c2287917a7c9.webp"
+      "url": "assets/zanba.c2287917a7c9.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 320,
+          "file": "assets/responsive/zanba-480.webp",
+          "bytes": 36252,
+          "sha256": "8398f4191db52a8829530e85ca90862b4925ab27f17e9011c527abf14dbd8b7c",
+          "url": "assets/zanba-480.8398f4191db5.webp"
+        },
+        {
+          "width": 960,
+          "height": 640,
+          "file": "assets/responsive/zanba-960.webp",
+          "bytes": 155258,
+          "sha256": "51d27940b67a9c432c8e2b6f7085deb6b5c66068bd0005d92384aa2f69bccb03",
+          "url": "assets/zanba-960.51d27940b67a.webp"
+        },
+        {
+          "width": 1100,
+          "height": 733,
+          "file": "assets/responsive/zanba-1100.webp",
+          "bytes": 238826,
+          "sha256": "9c0387850d561cc9c60f64a57ddba460459cf259362f230875ca59222fce0a0f",
+          "url": "assets/zanba-1100.9c0387850d56.webp"
+        }
+      ],
+      "srcset": "assets/zanba-480.8398f4191db5.webp 480w, assets/zanba-960.51d27940b67a.webp 960w, assets/zanba-1100.9c0387850d56.webp 1100w"
     },
     {
       "id": "buttertea",
@@ -1044,7 +2124,34 @@
       "sha256": "f75ca981e7b67c014f8bdfa27ee25d654d5cada5a038ce196169d6372c61b168",
       "reference_sha256": "8a5870b29c1cf35ccb3be41c2702387039a0457952036bbe7bf080c03f408d8a",
       "actual_subject": "夏河文旅实拍酥油茶场景参考，不代表某店套餐；不作缓解/预防高反的医学宣传",
-      "url": "assets/buttertea.f75ca981e7b6.webp"
+      "url": "assets/buttertea.f75ca981e7b6.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 320,
+          "file": "assets/responsive/buttertea-480.webp",
+          "bytes": 45796,
+          "sha256": "8ba5170f62ac1099e7838cfe629a9e8f1e93a225d532a454066812177d2fe3df",
+          "url": "assets/buttertea-480.8ba5170f62ac.webp"
+        },
+        {
+          "width": 960,
+          "height": 640,
+          "file": "assets/responsive/buttertea-960.webp",
+          "bytes": 188402,
+          "sha256": "4ddc6add93e8b7dcc3a2a44677a2e8184e4bfc0c155a13faa966447f2942bfab",
+          "url": "assets/buttertea-960.4ddc6add93e8.webp"
+        },
+        {
+          "width": 1100,
+          "height": 733,
+          "file": "assets/responsive/buttertea-1100.webp",
+          "bytes": 274962,
+          "sha256": "bd8f59e2560a2fd5a6e84a76986d340837437bec582f1db607d8b24ab9ad4390",
+          "url": "assets/buttertea-1100.bd8f59e2560a.webp"
+        }
+      ],
+      "srcset": "assets/buttertea-480.8ba5170f62ac.webp 480w, assets/buttertea-960.4ddc6add93e8.webp 960w, assets/buttertea-1100.bd8f59e2560a.webp 1100w"
     },
     {
       "id": "tibetan-bun",
@@ -1070,7 +2177,34 @@
       "sha256": "b78a610b837629a7b7e088653efc91ec384f56f2510b2f995b7bf5a012e7f913",
       "reference_sha256": "8ad874f21e9cd2c220e8105ed3051421681b45ad3fec431b004dc4a088e45b70",
       "actual_subject": "通用藏式灌汤死面包子菜式实拍参考，未核得特定夏河分店；原盘文字在重绘中删除",
-      "url": "assets/tibetan-bun.b78a610b8376.webp"
+      "url": "assets/tibetan-bun.b78a610b8376.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 320,
+          "file": "assets/responsive/tibetan-bun-480.webp",
+          "bytes": 36372,
+          "sha256": "4e44ce197b83089c0f77d165a02787836065504c4f92da157e6338285bc34050",
+          "url": "assets/tibetan-bun-480.4e44ce197b83.webp"
+        },
+        {
+          "width": 960,
+          "height": 640,
+          "file": "assets/responsive/tibetan-bun-960.webp",
+          "bytes": 141900,
+          "sha256": "df6cf1dad9213ad45d3aa205d3705c88d6c351551eebec8dc481f34b0f318a58",
+          "url": "assets/tibetan-bun-960.df6cf1dad921.webp"
+        },
+        {
+          "width": 1100,
+          "height": 733,
+          "file": "assets/responsive/tibetan-bun-1100.webp",
+          "bytes": 215876,
+          "sha256": "a361c09cca0acb1d9cd6b96e6cfe57e30d38d23585e98145b4aa8443e5d783c3",
+          "url": "assets/tibetan-bun-1100.a361c09cca0a.webp"
+        }
+      ],
+      "srcset": "assets/tibetan-bun-480.4e44ce197b83.webp 480w, assets/tibetan-bun-960.df6cf1dad921.webp 960w, assets/tibetan-bun-1100.a361c09cca0a.webp 1100w"
     },
     {
       "id": "kangguo",
@@ -1096,7 +2230,34 @@
       "sha256": "140612174b7d126784ac5354fe352507947bdb45903070c1fc5e6670fba52b10",
       "reference_sha256": "f7c08f52f371a2193a58477f5871fe37dd870d06c2c0fd209595c6751727b2d0",
       "actual_subject": "西宁炕锅羊排菜式实拍参考，非火锅，不代表具体推荐店家的当日出品",
-      "url": "assets/kangguo.140612174b7d.webp"
+      "url": "assets/kangguo.140612174b7d.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 320,
+          "file": "assets/responsive/kangguo-480.webp",
+          "bytes": 56868,
+          "sha256": "43ce7dd0ba6ae72b05227ebada0b96fb72bf6994438846328c63a742b0c727f9",
+          "url": "assets/kangguo-480.43ce7dd0ba6a.webp"
+        },
+        {
+          "width": 960,
+          "height": 640,
+          "file": "assets/responsive/kangguo-960.webp",
+          "bytes": 243242,
+          "sha256": "b5049d967ec6858b0a406d3eb8064263457e7053574ab55422475ac6df984000",
+          "url": "assets/kangguo-960.b5049d967ec6.webp"
+        },
+        {
+          "width": 1100,
+          "height": 733,
+          "file": "assets/responsive/kangguo-1100.webp",
+          "bytes": 351740,
+          "sha256": "063b2a6c937f3147ece965df587897a2eb22faa510c6af8f64fa5b0f47c04860",
+          "url": "assets/kangguo-1100.063b2a6c937f.webp"
+        }
+      ],
+      "srcset": "assets/kangguo-480.43ce7dd0ba6a.webp 480w, assets/kangguo-960.b5049d967ec6.webp 960w, assets/kangguo-1100.063b2a6c937f.webp 1100w"
     },
     {
       "id": "heimahe-second",
@@ -1122,7 +2283,34 @@
       "sha256": "21eb57ae037959a8b143138e730e8fda7b2de9fc543751cf4cd45f35c22f4b0e",
       "reference_sha256": "6d9cc0aead75033c3e5388dfefba09edd714b29581be375e03ee43840aad9ead",
       "actual_subject": "实际为黑马河生态观景点航拍，和原黑马河日出图为独立视角；历史景观参考不作导航、入口布局或无人机许可证明",
-      "url": "assets/heimahe-second.21eb57ae0379.webp"
+      "url": "assets/heimahe-second.21eb57ae0379.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 320,
+          "file": "assets/responsive/heimahe-second-480.webp",
+          "bytes": 37424,
+          "sha256": "21978d6c623530a90fc650166b30f12eecd42a150febed04f9a63aa6fc2714a1",
+          "url": "assets/heimahe-second-480.21978d6c6235.webp"
+        },
+        {
+          "width": 960,
+          "height": 640,
+          "file": "assets/responsive/heimahe-second-960.webp",
+          "bytes": 172984,
+          "sha256": "9d7557a4c69389a9aefd16375eac4512a10804a4c4c3109269178d62de13010c",
+          "url": "assets/heimahe-second-960.9d7557a4c693.webp"
+        },
+        {
+          "width": 1400,
+          "height": 933,
+          "file": "assets/responsive/heimahe-second-1400.webp",
+          "bytes": 382938,
+          "sha256": "1e2f4843cbd659e3ee7c0130e3fddf6a44f38958838aca14d5926797ccf147e3",
+          "url": "assets/heimahe-second-1400.1e2f4843cbd6.webp"
+        }
+      ],
+      "srcset": "assets/heimahe-second-480.21978d6c6235.webp 480w, assets/heimahe-second-960.9d7557a4c693.webp 960w, assets/heimahe-second-1400.1e2f4843cbd6.webp 1400w"
     },
     {
       "id": "sangke-second",
@@ -1148,7 +2336,34 @@
       "sha256": "89d70e4b848fc553f29d8e4dfd603f47afb929def9e1bf5fe5b7fbc96b1d57d5",
       "reference_sha256": "6483e3be9d87a8ccfe93d3f79a1c16e08a6d7e4b29982bdc96095ca94ad23bc1",
       "actual_subject": "桑科草原实际羊群草坡视角，与花草前景主图不同；不代表可进入私人牧场或可投喂牲畜",
-      "url": "assets/sangke-second.89d70e4b848f.webp"
+      "url": "assets/sangke-second.89d70e4b848f.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 320,
+          "file": "assets/responsive/sangke-second-480.webp",
+          "bytes": 38578,
+          "sha256": "620bfe5bebae48367a65eaeb36bf88541f1281ffe9fb2bb5243c3ab01c29d1a8",
+          "url": "assets/sangke-second-480.620bfe5bebae.webp"
+        },
+        {
+          "width": 960,
+          "height": 640,
+          "file": "assets/responsive/sangke-second-960.webp",
+          "bytes": 165206,
+          "sha256": "ecebece04b572514c5f98254ab7e04209b1ca0d9360366bfa76366a3d6224e40",
+          "url": "assets/sangke-second-960.ecebece04b57.webp"
+        },
+        {
+          "width": 1400,
+          "height": 933,
+          "file": "assets/responsive/sangke-second-1400.webp",
+          "bytes": 359470,
+          "sha256": "4d829fe2f82ea580b558549f3d7a9c2504ee222dd0ef07e05a50a36c84c3e1dd",
+          "url": "assets/sangke-second-1400.4d829fe2f82e.webp"
+        }
+      ],
+      "srcset": "assets/sangke-second-480.620bfe5bebae.webp 480w, assets/sangke-second-960.ecebece04b57.webp 960w, assets/sangke-second-1400.4d829fe2f82e.webp 1400w"
     },
     {
       "id": "gansu-museum-1",
@@ -1173,7 +2388,34 @@
       "source_url": "https://www.chinadiscovery.com/lanzhou-tours/lanzhou-attractions.html",
       "source_image_url": "https://www.chinadiscovery.com/assets/images/lanzhou/things-to-do/Gansu-Provincial-Musuem-800%281%29.jpg",
       "alt": "从台阶下正看中部竖窗、门廊与两侧蓝色玻璃，矿物水彩细线写生",
-      "url": "assets/gansu-museum-1.de3550cf7fd2.webp"
+      "url": "assets/gansu-museum-1.de3550cf7fd2.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 320,
+          "file": "assets/responsive/gansu-museum-1-480.webp",
+          "bytes": 43780,
+          "sha256": "adbf2ed73d8b33d1c9d6610ef057609882e78313a14b3a249118cefab7131db8",
+          "url": "assets/gansu-museum-1-480.adbf2ed73d8b.webp"
+        },
+        {
+          "width": 960,
+          "height": 640,
+          "file": "assets/responsive/gansu-museum-1-960.webp",
+          "bytes": 191428,
+          "sha256": "7f855651045791fe355bbc678003df60232618c4fca43cd3534179c566abaf0c",
+          "url": "assets/gansu-museum-1-960.7f8556510457.webp"
+        },
+        {
+          "width": 1440,
+          "height": 960,
+          "file": "assets/responsive/gansu-museum-1-1440.webp",
+          "bytes": 448084,
+          "sha256": "058fdb8b8b23397d2273224d3942bb8cea02c42c8af586388e2e511a7f25bdf3",
+          "url": "assets/gansu-museum-1-1440.058fdb8b8b23.webp"
+        }
+      ],
+      "srcset": "assets/gansu-museum-1-480.adbf2ed73d8b.webp 480w, assets/gansu-museum-1-960.7f8556510457.webp 960w, assets/gansu-museum-1-1440.058fdb8b8b23.webp 1440w"
     },
     {
       "id": "gansu-museum-2",
@@ -1198,7 +2440,34 @@
       "source_url": "https://jiu.ifeng.com/c/87HLJleWEoN",
       "source_image_url": "https://x0.ifengimg.com/ucms/2021_26/3D381212C69E3E8F99E3361CF70EECFDE09AA5EA_size139_w1000_h903.jpg",
       "alt": "以刻字粗石牌为前景、馆舍与国旗为后景的独立角度，矿物水彩细线写生",
-      "url": "assets/gansu-museum-2.750c5412e9f9.webp"
+      "url": "assets/gansu-museum-2.750c5412e9f9.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 320,
+          "file": "assets/responsive/gansu-museum-2-480.webp",
+          "bytes": 46838,
+          "sha256": "905a895b6527cf29eabc10cbdc45b088b60adde706f8e98de1ff68fefb30b290",
+          "url": "assets/gansu-museum-2-480.905a895b6527.webp"
+        },
+        {
+          "width": 960,
+          "height": 640,
+          "file": "assets/responsive/gansu-museum-2-960.webp",
+          "bytes": 214026,
+          "sha256": "04ebc048bcba7c4d81d685e6c345e6c63f4ee9b3f49d4c435da33091a15ddb45",
+          "url": "assets/gansu-museum-2-960.04ebc048bcba.webp"
+        },
+        {
+          "width": 1440,
+          "height": 960,
+          "file": "assets/responsive/gansu-museum-2-1440.webp",
+          "bytes": 499446,
+          "sha256": "a34e2bf964c0871a7ccf8a430a13082c757f6fd5ccec7849a330eb57a6c54ecb",
+          "url": "assets/gansu-museum-2-1440.a34e2bf964c0.webp"
+        }
+      ],
+      "srcset": "assets/gansu-museum-2-480.905a895b6527.webp 480w, assets/gansu-museum-2-960.04ebc048bcba.webp 960w, assets/gansu-museum-2-1440.a34e2bf964c0.webp 1440w"
     },
     {
       "id": "shuijing-1",
@@ -1223,7 +2492,34 @@
       "source_url": "https://www.qhnews.com/index/system/2024/12/30/030327639.shtml",
       "source_image_url": "https://www.qhnews.com/pic/003/001/569/00300156949_c24adbb8.jpg",
       "alt": "从门外斜看水井巷老集市蓝边招牌、砖墙与玻璃门，矿物水彩细线写生",
-      "url": "assets/shuijing-1.39e1cf09b8b6.webp"
+      "url": "assets/shuijing-1.39e1cf09b8b6.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 320,
+          "file": "assets/responsive/shuijing-1-480.webp",
+          "bytes": 55396,
+          "sha256": "8f25e596c8c4e7b1597e69732d1db6ada2d76044fb40bdbae83118ad921de535",
+          "url": "assets/shuijing-1-480.8f25e596c8c4.webp"
+        },
+        {
+          "width": 960,
+          "height": 640,
+          "file": "assets/responsive/shuijing-1-960.webp",
+          "bytes": 248050,
+          "sha256": "5de1b2893174d76d3c66501c44fa75c463e9a024c8aa70cef1950af40374afba",
+          "url": "assets/shuijing-1-960.5de1b2893174.webp"
+        },
+        {
+          "width": 1440,
+          "height": 960,
+          "file": "assets/responsive/shuijing-1-1440.webp",
+          "bytes": 561050,
+          "sha256": "eaf4136b7a8bb5a180b8bfda67064bf5eae2614af2fe42511be739dc244961c5",
+          "url": "assets/shuijing-1-1440.eaf4136b7a8b.webp"
+        }
+      ],
+      "srcset": "assets/shuijing-1-480.8f25e596c8c4.webp 480w, assets/shuijing-1-960.5de1b2893174.webp 960w, assets/shuijing-1-1440.eaf4136b7a8b.webp 1440w"
     },
     {
       "id": "shuijing-2",
@@ -1248,7 +2544,34 @@
       "source_url": "https://www.qhnews.com/newscenter/system/2024/12/28/030326517.shtml",
       "source_image_url": "https://www.qhnews.com/pic/003/001/566/00300156666_20601952.png",
       "alt": "外部楼梯、三字方招牌与食堂店招的独立街面视角，矿物水彩细线写生",
-      "url": "assets/shuijing-2.42870bcc441b.webp"
+      "url": "assets/shuijing-2.42870bcc441b.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 320,
+          "file": "assets/responsive/shuijing-2-480.webp",
+          "bytes": 66394,
+          "sha256": "6a0de85f706c4560486ed2eebe1920fe4e15642c5d897c363012bb753ad1270d",
+          "url": "assets/shuijing-2-480.6a0de85f706c.webp"
+        },
+        {
+          "width": 960,
+          "height": 640,
+          "file": "assets/responsive/shuijing-2-960.webp",
+          "bytes": 276178,
+          "sha256": "a59c496c6819426c176fe28b502bfbf20b580f1b49b57ee4ce5a487dea3af102",
+          "url": "assets/shuijing-2-960.a59c496c6819.webp"
+        },
+        {
+          "width": 1440,
+          "height": 960,
+          "file": "assets/responsive/shuijing-2-1440.webp",
+          "bytes": 620594,
+          "sha256": "22973fc0bcb64defc7efe24776f7847aa3704497163337eb368c58696416fb2b",
+          "url": "assets/shuijing-2-1440.22973fc0bcb6.webp"
+        }
+      ],
+      "srcset": "assets/shuijing-2-480.6a0de85f706c.webp 480w, assets/shuijing-2-960.a59c496c6819.webp 960w, assets/shuijing-2-1440.22973fc0bcb6.webp 1440w"
     },
     {
       "id": "tfu-1",
@@ -1274,7 +2597,34 @@
       "sha256": "0a107184b95726a885e599d85f19cb29ad222e296c8df45901b72892b2a5afb0",
       "reference_sha256": "5b3b6de723091e9891e52fb9d6910d7c1cfa3196fc9be3b18aaa50bb66a4e2d2",
       "actual_subject": "成都天府国际机场整体建筑与机坪历史实拍；不指定本团航站楼或上/下客门",
-      "url": "assets/tfu-1.0a107184b957.webp"
+      "url": "assets/tfu-1.0a107184b957.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 320,
+          "file": "assets/responsive/tfu-1-480.webp",
+          "bytes": 39470,
+          "sha256": "ddd3510397a7ca422b7402c03bd0a86342c8c92aedb97bf44e67ab92f3ca5b17",
+          "url": "assets/tfu-1-480.ddd3510397a7.webp"
+        },
+        {
+          "width": 960,
+          "height": 640,
+          "file": "assets/responsive/tfu-1-960.webp",
+          "bytes": 190566,
+          "sha256": "04e7a7c321ea906f5177971af905d927be026e1006d5295e49a2cebb987fe2e1",
+          "url": "assets/tfu-1-960.04e7a7c321ea.webp"
+        },
+        {
+          "width": 1400,
+          "height": 933,
+          "file": "assets/responsive/tfu-1-1400.webp",
+          "bytes": 444388,
+          "sha256": "7b92f6b590485de2f323531c09e8c22bcfebdd7a455a32455b9b1f3fcddaf91f",
+          "url": "assets/tfu-1-1400.7b92f6b59048.webp"
+        }
+      ],
+      "srcset": "assets/tfu-1-480.ddd3510397a7.webp 480w, assets/tfu-1-960.04e7a7c321ea.webp 960w, assets/tfu-1-1400.7b92f6b59048.webp 1400w"
     },
     {
       "id": "tfu-2",
@@ -1300,7 +2650,34 @@
       "sha256": "ad7f9b10b1434be109cdd48773cf30a638df99f30bf65c003fedd54512cb310d",
       "reference_sha256": "933f7b5a1659b5c6b15ea7be866215b15e3ea3a239274abca371db571d356f70",
       "actual_subject": "T2自助值机操作场景历史参考；人物口罩为原照片时代记录，航站楼、柜台与办理条件均需按实际票面复核，不作为当前集合点",
-      "url": "assets/tfu-2.ad7f9b10b143.webp"
+      "url": "assets/tfu-2.ad7f9b10b143.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 320,
+          "file": "assets/responsive/tfu-2-480.webp",
+          "bytes": 52950,
+          "sha256": "519821656371d61964d268be236a8d258d1085e7215dd40700148b1704b2be03",
+          "url": "assets/tfu-2-480.519821656371.webp"
+        },
+        {
+          "width": 960,
+          "height": 640,
+          "file": "assets/responsive/tfu-2-960.webp",
+          "bytes": 227196,
+          "sha256": "f881fd67a42776b18bdd5707697412ee9f26e71b0532659e30f0e666ccd75e2e",
+          "url": "assets/tfu-2-960.f881fd67a427.webp"
+        },
+        {
+          "width": 1400,
+          "height": 933,
+          "file": "assets/responsive/tfu-2-1400.webp",
+          "bytes": 499848,
+          "sha256": "2326e3d1f9320ceb597f5dafc33fccf69b448347c136a8acbb8bd17000285c75",
+          "url": "assets/tfu-2-1400.2326e3d1f932.webp"
+        }
+      ],
+      "srcset": "assets/tfu-2-480.519821656371.webp 480w, assets/tfu-2-960.f881fd67a427.webp 960w, assets/tfu-2-1400.2326e3d1f932.webp 1400w"
     },
     {
       "id": "lhw-1",
@@ -1326,7 +2703,34 @@
       "sha256": "6f450372666d1e8a54396ae40b19018569fd34848412b6b28791ff3f7efc65f4",
       "reference_sha256": "41bf087d286a18d0a00625d43b99f6a9fb8c7f6e2391548e5ef98ccaef987f55",
       "actual_subject": "中川机场T3启用后实际外景；不是T1/T2，也不是效果图。仅用于机场环境识别，车辆集合门牌须到达后与司机对表",
-      "url": "assets/lhw-1.6f450372666d.webp"
+      "url": "assets/lhw-1.6f450372666d.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 320,
+          "file": "assets/responsive/lhw-1-480.webp",
+          "bytes": 50472,
+          "sha256": "8a80db49b13d19438105705cd56fe0658c1d3173b03ad74da7838af74a8f2fb6",
+          "url": "assets/lhw-1-480.8a80db49b13d.webp"
+        },
+        {
+          "width": 960,
+          "height": 640,
+          "file": "assets/responsive/lhw-1-960.webp",
+          "bytes": 213492,
+          "sha256": "0726534d5144fc0ef8649319a171720a578374db87783849604917dd13c80a2e",
+          "url": "assets/lhw-1-960.0726534d5144.webp"
+        },
+        {
+          "width": 1400,
+          "height": 933,
+          "file": "assets/responsive/lhw-1-1400.webp",
+          "bytes": 469900,
+          "sha256": "27fdd972ea14a6ff15985045325cf92ccabd1ab230626ce6349cd8d7d621694e",
+          "url": "assets/lhw-1-1400.27fdd972ea14.webp"
+        }
+      ],
+      "srcset": "assets/lhw-1-480.8a80db49b13d.webp 480w, assets/lhw-1-960.0726534d5144.webp 960w, assets/lhw-1-1400.27fdd972ea14.webp 1400w"
     },
     {
       "id": "lhw-2",
@@ -1352,7 +2756,34 @@
       "sha256": "84a58b16c93b402b5f704c5f402f19ed83ee18289aeab16ea0d2dac0e180bd34",
       "reference_sha256": "f83a2876ba2a8b5db64432cb86bbb639de9d635397d8a2c575b46fab34df719f",
       "actual_subject": "T3投用首日值机大厅实拍参考；人物与排队为历史场景，不承诺当日柜台、等候时间或到达出口",
-      "url": "assets/lhw-2.84a58b16c93b.webp"
+      "url": "assets/lhw-2.84a58b16c93b.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 320,
+          "file": "assets/responsive/lhw-2-480.webp",
+          "bytes": 53828,
+          "sha256": "64627de2cae6ba6d22c0ff685ed8de904d760500530e8e317c2c6a4ec268de00",
+          "url": "assets/lhw-2-480.64627de2cae6.webp"
+        },
+        {
+          "width": 960,
+          "height": 640,
+          "file": "assets/responsive/lhw-2-960.webp",
+          "bytes": 231750,
+          "sha256": "d0baa86815f63088391b4dcb77fc8808a73aa6c49681840e27d430fc69cd8be6",
+          "url": "assets/lhw-2-960.d0baa86815f6.webp"
+        },
+        {
+          "width": 1400,
+          "height": 933,
+          "file": "assets/responsive/lhw-2-1400.webp",
+          "bytes": 514106,
+          "sha256": "367d0bc34e1c82786ed97589fc248a0d76c9a6cd0bc0cdbf987d175a99c9c156",
+          "url": "assets/lhw-2-1400.367d0bc34e1c.webp"
+        }
+      ],
+      "srcset": "assets/lhw-2-480.64627de2cae6.webp 480w, assets/lhw-2-960.d0baa86815f6.webp 960w, assets/lhw-2-1400.367d0bc34e1c.webp 1400w"
     },
     {
       "id": "xnn-1",
@@ -1380,7 +2811,34 @@
       "display_quality": 95,
       "display_resolution": "原始生成稿全尺寸，不降采样",
       "actual_subject": "曹家堡T3启用时实际外景，不是已停用T2；仅为机场环境参考，不作具体值机口、落客层或进场路线证明",
-      "url": "assets/xnn-1.86f6781edd82.webp"
+      "url": "assets/xnn-1.86f6781edd82.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 320,
+          "file": "assets/responsive/xnn-1-480.webp",
+          "bytes": 38562,
+          "sha256": "0fc38edede757cd441eb14c2f5a89e5f8e8a18cb367eb0bee952c84693af465b",
+          "url": "assets/xnn-1-480.0fc38edede75.webp"
+        },
+        {
+          "width": 960,
+          "height": 640,
+          "file": "assets/responsive/xnn-1-960.webp",
+          "bytes": 185910,
+          "sha256": "92b4499f279c20adce0d4281aaf4950f9981623ae54563bffd35e378ef43cc7d",
+          "url": "assets/xnn-1-960.92b4499f279c.webp"
+        },
+        {
+          "width": 1440,
+          "height": 960,
+          "file": "assets/responsive/xnn-1-1440.webp",
+          "bytes": 445532,
+          "sha256": "1c32890caaef3a766a36169f79b5a980a7b4259c8502cd8aa40380f23c13105b",
+          "url": "assets/xnn-1-1440.1c32890caaef.webp"
+        }
+      ],
+      "srcset": "assets/xnn-1-480.0fc38edede75.webp 480w, assets/xnn-1-960.92b4499f279c.webp 960w, assets/xnn-1-1440.1c32890caaef.webp 1440w"
     },
     {
       "id": "xnn-2",
@@ -1406,7 +2864,34 @@
       "sha256": "99ac94c99c1ef9c188de53719828c9eeb50058b5466c070721973a724181a9ad",
       "reference_sha256": "9f4dcc08220f1a971af9ecbb9d5d98128d75de5c1391d80bf49b96805234dab4",
       "actual_subject": "T3实际出发大厅及当时中华水塔主题雕塑/雪豹形象；布置为历史实拍，不能据此约定当前集合位置或承诺雕塑仍在原处",
-      "url": "assets/xnn-2.99ac94c99c1e.webp"
+      "url": "assets/xnn-2.99ac94c99c1e.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 320,
+          "file": "assets/responsive/xnn-2-480.webp",
+          "bytes": 52070,
+          "sha256": "e2a96d4b9dad9b9f25be58778ec18bc88ca47c2cfd5098db22bbe0b214d1cbf4",
+          "url": "assets/xnn-2-480.e2a96d4b9dad.webp"
+        },
+        {
+          "width": 960,
+          "height": 640,
+          "file": "assets/responsive/xnn-2-960.webp",
+          "bytes": 218590,
+          "sha256": "1609f298ececb3cf36f377fa0e981f5b9e72ffcc23504a56d6e613fe4b89d3a2",
+          "url": "assets/xnn-2-960.1609f298ecec.webp"
+        },
+        {
+          "width": 1400,
+          "height": 933,
+          "file": "assets/responsive/xnn-2-1400.webp",
+          "bytes": 484570,
+          "sha256": "8e22e12f2f4d3dc0597cf052110afa56aac6b511521a70c345c99cb902bbbde6",
+          "url": "assets/xnn-2-1400.8e22e12f2f4d.webp"
+        }
+      ],
+      "srcset": "assets/xnn-2-480.e2a96d4b9dad.webp 480w, assets/xnn-2-960.1609f298ecec.webp 960w, assets/xnn-2-1400.8e22e12f2f4d.webp 1400w"
     },
     {
       "id": "linxia-1",
@@ -1432,7 +2917,34 @@
       "sha256": "bf367ad9aa9c9c2c3cf4355d2252d2977750202fafe73bfd10b30ea7d001e12d",
       "reference_sha256": "a78c7b58e9cb37c0f7fe7db270cfe959c9f7cd583177aeb51ea0a9d4ee616cd4",
       "actual_subject": "实际对象为临夏八坊十三巷民居院落，只作当地住宿片区附近人文环境参考，不表示酒店房貌、预约入户或本团必访院落",
-      "url": "assets/linxia-1.bf367ad9aa9c.webp"
+      "url": "assets/linxia-1.bf367ad9aa9c.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 320,
+          "file": "assets/responsive/linxia-1-480.webp",
+          "bytes": 68918,
+          "sha256": "b3f06fda7ab9cd86f77cd594551047aedc64336314eb3234134714af94dfa868",
+          "url": "assets/linxia-1-480.b3f06fda7ab9.webp"
+        },
+        {
+          "width": 960,
+          "height": 640,
+          "file": "assets/responsive/linxia-1-960.webp",
+          "bytes": 285632,
+          "sha256": "052e5f5daa2c6f4c76e27e30f992e5e7614887d2f8e2d7d63d798209b4d4b765",
+          "url": "assets/linxia-1-960.052e5f5daa2c.webp"
+        },
+        {
+          "width": 1400,
+          "height": 933,
+          "file": "assets/responsive/linxia-1-1400.webp",
+          "bytes": 607986,
+          "sha256": "887ec24e657aa381fd02bdada2b31add913875acc6d6dac6511562023e4401de",
+          "url": "assets/linxia-1-1400.887ec24e657a.webp"
+        }
+      ],
+      "srcset": "assets/linxia-1-480.b3f06fda7ab9.webp 480w, assets/linxia-1-960.052e5f5daa2c.webp 960w, assets/linxia-1-1400.887ec24e657a.webp 1400w"
     },
     {
       "id": "linxia-2",
@@ -1458,7 +2970,34 @@
       "sha256": "91946cd692a9511f7d2b9baf8483b67506d110173efbc436c0444f702c05c24d",
       "reference_sha256": "88359b49c7d28c6dc1e22359ddafcb80fbdd7e284be94c7983630bc756d9f01c",
       "actual_subject": "实际对象为临夏八坊十三巷街巷；仅作住宿片区周边参考，不表示某家酒店、餐馆或夜间营业承诺",
-      "url": "assets/linxia-2.91946cd692a9.webp"
+      "url": "assets/linxia-2.91946cd692a9.webp",
+      "responsive": [
+        {
+          "width": 480,
+          "height": 320,
+          "file": "assets/responsive/linxia-2-480.webp",
+          "bytes": 60542,
+          "sha256": "b5a42697ef58f70b4d68e8f37fdcaa9c273b1b024413e942791746f9cbd234cf",
+          "url": "assets/linxia-2-480.b5a42697ef58.webp"
+        },
+        {
+          "width": 960,
+          "height": 640,
+          "file": "assets/responsive/linxia-2-960.webp",
+          "bytes": 257504,
+          "sha256": "46d230388aff68da03dc7dbfa23a6c5507642422039b525a473d5daac43f2247",
+          "url": "assets/linxia-2-960.46d230388aff.webp"
+        },
+        {
+          "width": 1400,
+          "height": 933,
+          "file": "assets/responsive/linxia-2-1400.webp",
+          "bytes": 559642,
+          "sha256": "821f3e2789c3592edb5c619e3f1e01e905dffa4ffffbe6df7c92341c7470347f",
+          "url": "assets/linxia-2-1400.821f3e2789c3.webp"
+        }
+      ],
+      "srcset": "assets/linxia-2-480.b5a42697ef58.webp 480w, assets/linxia-2-960.46d230388aff.webp 960w, assets/linxia-2-1400.821f3e2789c3.webp 1400w"
     }
   ]
 }

@@ -61,8 +61,10 @@ def atlas_html(root, picture, offline=True):
         return path
 
     art = asset('atlas-watercolor.webp')
+    preview = art if offline else asset('atlas-preview.webp')
+    deferred = '' if offline else ' data-src="'+e(art)+'"'
     # A shared image definition avoids duplicating the embedded bitmap on mobile.
-    definitions = f'<svg class="atlas-definitions" width="0" height="0" aria-hidden="true"><defs><image id="atlas-map-paint" width="1200" height="{1200/ASPECT:.3f}" href="{e(art)}" preserveAspectRatio="none"/></defs></svg>'
+    definitions = f'<svg class="atlas-definitions" width="0" height="0" aria-hidden="true"><defs><image id="atlas-map-paint" width="1200" height="{1200/ASPECT:.3f}" href="{e(preview)}"{deferred} preserveAspectRatio="none"/></defs></svg>'
     labels = {
         'wide': {'lanzhou': (1065, 427), 'xiahe': (925, 765), 'ganjia': (1000, 620), 'tongren': (640, 680), 'xining': (760, 291), 'erlangjian': (488, 453), 'heimahe': (270, 420), 'chaka': (105, 382)},
         'mobile': {'lanzhou': (610, 225), 'xiahe': (508, 665), 'ganjia': (610, 485), 'tongren': (252, 548), 'xining': (418, 95), 'erlangjian': (304, 350), 'heimahe': (129, 90), 'chaka': (100, 390)}
