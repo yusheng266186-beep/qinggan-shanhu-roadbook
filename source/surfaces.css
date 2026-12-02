@@ -1,0 +1,37 @@
+/* A single paper plane per chapter. Images and foreground text stay fully opaque. */
+@media screen {
+ :root {--page-paper:rgba(248,250,241,.64);--overlay-paper:rgba(247,249,235,.94)}
+ .immersion::before {content:'';position:absolute;inset:0;background-image:var(--cover-ambient,none);background-size:cover;background-position:50% 54%;pointer-events:none}
+ body[data-scene-ready=false] .immersion {opacity:.86}
+ main>.season,main>.section,main>.landscapes,main>.transport-section,main>.sources-section,.footer {background:transparent}
+ main>.season>.wrap,main>.section:not(.hero)>.wrap,main>.landscapes>.wrap,main>.transport-section>.wrap,main>.sources-section>.wrap,.footer>.wrap {background:var(--page-paper)}
+ .itinerary .day-panel,.companion-layout,.today-board,.hotel-panel,.hotel-ticket,.room-recipe,
+ .vehicle-art,.route-atlas,.cost-grid>div,.budget-summary,.budget-adjust,.budget-options,
+ .arrangement-meta,.team-summary pre,.health-panel,.weather-panel,
+ .return-section .return-calculator,.boarding-pass,.boarding-route,.boarding-rule,
+ .city-intro,.food-city-note,.explore-card,.dish-card,.place-card,.task-group,
+ .itinerary .day-essential,.itinerary .health-essential,.itinerary .day-postcard,
+ .itinerary .fallback,.itinerary .medical-fallback,.itinerary .day-plan-choice,
+ .itinerary .day-watercolor,.itinerary .main-stop .stop-visual-row,
+ .itinerary .main-stop .stop-visual-row:has(.action-detail[open]),.budget-mini-photo {background:transparent}
+ .itinerary .day-panel {box-shadow:0 4px 13px #244d4808}
+ .itinerary .day-essential,.itinerary .health-essential {border-top:1px solid #b9c9a780;border-bottom:1px solid #b9c9a780}
+ .health-panel,.weather-panel,.cost-grid>div,.room-recipe,.arrangement-meta,.team-summary pre {border:1px solid #aebf9c80}
+ .health-panel {border-left:2px solid #b3935c}
+ .weather-panel {border-left:2px solid #8cab7d}
+ .city-intro,.food-city-note {padding-left:0;margin-left:0}
+ .season>.wrap {border-bottom:1px solid #b8c8ac66}
+ .landscapes>.wrap {padding-top:15px;padding-bottom:15px}
+ .sources-section>.wrap,.footer>.wrap {border-top:1px solid #b8c8ac66}
+ .footer>.wrap {padding-top:16px;padding-bottom:16px}
+ .itinerary .daytabs,.topbar.is-scrolled,.mobile-dock,.city-index {background:var(--overlay-paper)}
+ dialog,.amap-dialog,.temporal-dialog,.rb-picker {background:var(--overlay-paper)}
+ .modal-head,.amap-head,.temporal-head,.temporal-footer {background:var(--overlay-paper)}
+ .road-interlude {background:transparent}
+}
+@media screen and (min-width:761px) and (max-width:1024px) {body.large-text .cost-grid {grid-template-columns:1fr}}
+@media screen and (prefers-reduced-transparency:reduce) {
+ :root {--page-paper:#f8faf1;--overlay-paper:#f7f9eb}
+ body[data-scene-ready=false] .immersion,.immersion::before {opacity:0}
+ main>.season,main>.section,main>.landscapes,main>.transport-section,main>.sources-section,.footer {background:#f0f3e7}
+}

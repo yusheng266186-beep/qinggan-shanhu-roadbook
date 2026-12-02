@@ -300,13 +300,14 @@ def render(data, manifest, root, offline=True):
       'MOBILE_DOCK':''.join(f'<a href="#{key}">{icon(iconnames[key])}<span>{label}</span></a>' for key,label in navnames.items()),
       'DATA':j(data),'MEDIA':j(public_media),'READING':j(reading),'MARKDOWN':j((root/'exports/roadbook.md').read_text()),
       'REFINEMENT':j({k:v for k,v in refinement.items() if k in {'checked_at','day_briefs','d7_variants','sight_summaries','meal_labels','city_intros'}}),
-      'JS':(root/'app.js').read_text()+'\n'+(root/'companion.js').read_text()+'\n'+(root/'controls.js').read_text()+'\n'+(root/'amap.js').read_text(),
+      'JS':(root/'app.js').read_text()+'\n'+(root/'companion.js').read_text()+'\n'+(root/'controls.js').read_text()+'\n'+(root/'amap.js').read_text()+'\n'+(root/'temporal.js').read_text(),
       'FONT_LICENSE':(root/'fonts/OFL-NotoSerifSC.txt').read_text().replace('--','—'),
     }
     if 'pattern-wheel' in images:
         substitutions['WHEEL']=picture('pattern-wheel','motif-picture')
     css=(root/'style.css').read_text()+'\n'+((root/'refinement.css').read_text() if (root/'refinement.css').exists() else '')+'\n'+(root/'atlas.css').read_text()+'\n'+(root/'spacing.css').read_text()+'\n'+(root/'polish.css').read_text()+'\n'+(root/'journal.css').read_text()+'\n'+(root/'mobile.css').read_text()+'\n'+(root/'material.css').read_text()
     css+='\n'+(root/'amap.css').read_text()
+    css+='\n'+(root/'temporal.css').read_text()+'\n'+(root/'surfaces.css').read_text()
     for token, name in [('@@font_songti@@','songti.woff2'),('@@font_songti_semibold@@','songti-semibold.woff2')]:
         body=(root/'fonts'/name).read_bytes()
         if offline:

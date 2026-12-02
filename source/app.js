@@ -23,6 +23,9 @@
   const dialog = $('#detail-dialog');
   const photoURL = id => document.body.dataset.pageMode==='online'?media.images.find(m=>m.id===id)?.url:getComputedStyle(document.documentElement).getPropertyValue('--photo-'+id).trim().replace(/^url\(["']?/, '').replace(/["']?\)$/, '');
   const dayScene=n=>reading.backgrounds?.day_images?.[n-1]||reading.days[n-1].image;
+  const coverPhoto=$('.hero-photo');
+  function syncCoverAmbient(){if(coverPhoto?.tagName==='IMG'){const src=coverPhoto.currentSrc;if(src)document.documentElement.style.setProperty('--cover-ambient',`url("${src}")`);}else document.documentElement.style.setProperty('--cover-ambient','var(--photo-hero)');}
+  syncCoverAmbient();if(coverPhoto?.tagName==='IMG')coverPhoto.addEventListener('load',syncCoverAmbient);
   function clearScene(){
     if(document.body.dataset.sceneReady==='false'&&!requestedScene)return;
     ++sceneToken;clearTimeout(sceneTimer);requestedScene=null;currentScene='hero';
@@ -459,12 +462,12 @@
     $('#reading-progress').style.transform='scaleX('+(total>0?Math.min(1,Math.max(0,scrollY/total)):0)+')';
     if(dialog.open||navigating)return;
     const probe=Math.min(innerHeight*.45,parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--mast-height'))+parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--day-rail-height'))+25);
-    const sections=$$('main>section');const contains=el=>{const b=el.getBoundingClientRect();return b.top<=probe&&b.bottom>probe;};
+    const sections=$$('main>section,main>.season,body>.footer');const contains=el=>{const b=el.getBoundingClientRect();return b.top<=probe&&b.bottom>probe;};
     const current=sections.find(contains);
     if(current)$$('.topnav a,.mobile-dock a').forEach(a=>{const active=a.hash==='#'+current.id;a.classList.toggle('active',active);if(active)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');});
     if(current?.id==='top'){clearScene();return;}
     if(!current)return;
-    let scene=current.dataset.scene||reading.backgrounds?.section_images?.[current.id];
+    let scene=current.dataset.scene||reading.backgrounds?.section_images?.[current.id]||(current.classList.contains('season')?'hero':current.classList.contains('footer')?'xining':null);
     if(current.id==='overview'&&mapActive){const rect=$('#route-atlas').getBoundingClientRect();if(rect.bottom>probe&&rect.top<innerHeight)scene=mapScene;}
     if(current.id==='itinerary'){
       const panel=$$('.day-panel').find(contains);if(panel){if(+panel.id.slice(4)!==day)setDay(+panel.id.slice(4));scene=panel.dataset.scene;}else scene=dayScene(day);

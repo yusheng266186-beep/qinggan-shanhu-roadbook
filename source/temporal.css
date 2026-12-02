@@ -1,0 +1,76 @@
+@media screen {
+ .rb-temporal-field {display:block;position:relative;width:100%;max-width:100%;min-width:0}
+ .arrangement-meta .rb-temporal-field {width:220px}
+ .rb-temporal-field>input.rb-temporal-native {position:absolute!important;inset:0!important;width:100%!important;height:100%!important;padding:0!important;margin:0!important;opacity:0!important;pointer-events:none!important;z-index:-1;min-height:44px!important}
+ .rb-temporal-field>button.rb-temporal-trigger[aria-haspopup=dialog] {display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;min-width:0;min-height:44px;padding:8px 11px;border:1px solid var(--field-line);border-radius:3px;background:var(--field);color:var(--field-ink);font-size:1rem;line-height:1.6;text-align:left;box-shadow:inset 0 1px 2px #244c4410;cursor:pointer;transform:none}
+ .rb-temporal-trigger:hover {border-color:#86a080;background-color:#f0f5e7eb}
+ .rb-temporal-trigger[aria-expanded=true] {border-color:#a37f50;box-shadow:0 0 0 2px #a37f5020}
+ .rb-temporal-trigger[data-empty=true] {color:#6b816c}
+ .rb-temporal-value {min-width:0;overflow-wrap:anywhere}
+ .rb-temporal-trigger:disabled {opacity:.48;cursor:default}
+ .rb-temporal-icon {display:block;width:19px;height:19px;flex:0 0 19px;fill:none;stroke:#63816a;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round}
+ .temporal-dialog {padding:0;width:min(370px,calc(100vw - 24px));max-height:calc(100svh - 24px);border:1px solid #aebe9f;border-top:3px solid #a47c4d;color:#244b55;overflow:auto;overscroll-behavior:contain;box-shadow:0 18px 60px #173f4938}
+ .temporal-dialog::backdrop {background:#173c4966;backdrop-filter:none}
+ .temporal-head {position:sticky;top:0;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:6px 13px;background:#f2f6e8f5;border-bottom:1px solid #c2cfb5}
+ .temporal-head h2 {font-size:.9375rem;font-weight:400;line-height:1.8}
+ .temporal-dialog button {min-height:44px;padding:5px 9px;font-size:.875rem;color:#4b705d;line-height:1.6;border:1px solid transparent;background:transparent;border-radius:2px;cursor:pointer}
+ .temporal-dialog button:hover {background:#e1ebd5b3;border-color:#c3d0b3}
+ .temporal-dialog button:disabled {opacity:.35;cursor:default}
+ .temporal-dialog :focus-visible,.rb-temporal-trigger:focus-visible {outline:2px solid #a16c43;outline-offset:2px;box-shadow:0 0 0 4px #f5f7e9c9}
+ .temporal-content {padding:10px 12px}
+ .temporal-preview {font-size:1.15rem;line-height:1.6;padding:3px 0 10px;color:#315b58;letter-spacing:.02em;text-align:center}
+ .calendar-nav {display:flex;align-items:center;justify-content:space-between;gap:5px;padding-bottom:4px}
+ .calendar-nav>button {min-width:44px;display:grid;place-items:center}
+ .calendar-nav>div {display:flex;align-items:center;gap:2px}
+ .calendar-nav>div>button {font-size:1rem;color:#4a6b55;border-bottom:1px solid #c1d0b4}
+ .temporal-chevron {display:block;width:7px;height:7px;border-right:1px solid #658368;border-top:1px solid #658368;transform:rotate(45deg)}
+ .temporal-chevron.left {transform:rotate(225deg)}
+ .calendar-grid {width:100%;border-collapse:separate;border-spacing:2px;table-layout:fixed;color:#365b53}
+ .calendar-grid th {font-size:.75rem;font-weight:400;color:#7d8b6d;line-height:1.8;padding:3px 0}
+ .calendar-grid td {padding:0;text-align:center}
+ .calendar-grid .calendar-day {width:100%;min-width:0;min-height:42px;padding:3px 0;font-size:.9375rem;color:#345c53;border-radius:2px}
+ .calendar-grid td[aria-selected=true]>.calendar-day {background:#d7e5cc;border:1px solid #94ad81;color:#254d48;box-shadow:inset 0 -2px #a57b4c}
+ .calendar-day.is-outside {color:#97a28c}
+ .calendar-day[aria-current=date] {border:1px solid #c2b48c}
+ .calendar-tools {display:flex;justify-content:space-between;gap:10px;border-top:1px solid #ccd6bf;padding-top:3px;margin-top:4px}
+ .calendar-tools>button {font-size:.8125rem;min-height:40px}
+ .calendar-periods {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;padding:6px 0;min-height:196px}
+ .calendar-periods>button {border-color:#c6d3ba;background:#f2f6e5a6;font-size:.9375rem;min-height:44px}
+ .calendar-periods>button[aria-pressed=true] {background:#d7e5cc;border-color:#94ad81;color:#254d48}
+ .period-title {font-size:.8125rem;text-align:center;color:#8b7a55;line-height:1.8;padding:4px 0}
+ .temporal-footer {position:sticky;bottom:0;z-index:2;display:flex;gap:6px;align-items:center;padding:7px 12px;background:#f2f6e8f5;border-top:1px solid #c2cfb5}
+ .temporal-footer>span {flex:1}
+ .temporal-footer>button.temporal-confirm {background:#315e5d;color:#f7f8e9;border:1px solid #315e5d;padding-inline:16px}
+ .time-preview {font-size:2rem;line-height:1.4;padding:6px 0 12px;color:#2b595a;font-variant-numeric:tabular-nums}
+ .time-preview>span {display:inline-block;padding:0 9px;color:#91a07e}
+ .time-columns {display:grid;grid-template-columns:1fr 1fr;gap:15px;padding:0 9px 9px}
+ .time-columns h3 {font-size:.8125rem;line-height:1.8;text-align:center;font-weight:400;color:#77886a;padding-bottom:6px}
+ .time-list {position:relative;max-height:220px;height:clamp(132px,29svh,220px);overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y;border:1px solid #bfceb0;border-radius:2px;padding:4px;background:#eff4e3a6;scrollbar-width:thin;scrollbar-color:#a7b99c transparent}
+ .time-option {display:flex;align-items:center;justify-content:center;min-height:44px;font-size:1.125rem;line-height:1.6;border:1px solid transparent;border-radius:2px;cursor:pointer;color:#5b7862}
+ .time-option:hover {background:#e2ecd7}
+ .time-option[aria-selected=true] {background:#d5e4c8;border-color:#9db58d;box-shadow:inset 2px 0 #a57b4c;color:#254e49}
+ .temporal-dialog [hidden] {display:none!important}
+}
+@media screen and (max-width:760px) {
+ .arrangement-meta .rb-temporal-field {width:100%}
+ .temporal-dialog {width:min(370px,calc(100vw - 24px))}
+ .temporal-content {padding:8px 10px}
+ .calendar-grid {border-spacing:1px}
+ .calendar-grid .calendar-day {min-height:42px}
+ body.large-text .rb-temporal-trigger {white-space:normal;overflow-wrap:anywhere}
+ body.large-text .temporal-dialog {width:calc(100vw - 20px)}
+ body.large-text .temporal-content {padding:7px 8px}
+ body.large-text .temporal-head h2 {font-size:.7rem}
+ body.large-text .temporal-head>button,body.large-text .temporal-footer>button {font-size:.6875rem;padding:5px 6px}
+ body.large-text .temporal-preview {font-size:.85rem}
+ body.large-text .calendar-nav>div>button {font-size:.8rem;padding:5px 6px}
+ body.large-text .calendar-grid .calendar-day {font-size:.65rem}
+ body.large-text .calendar-grid th {font-size:.6rem}
+ body.large-text .calendar-periods>button {font-size:.7rem}
+ body.large-text .time-preview {font-size:1.4rem}
+ body.large-text .time-columns {padding-inline:2px;gap:10px}
+ body.large-text .time-option {font-size:.85rem}
+}
+@media(prefers-reduced-motion:reduce){.temporal-dialog,.temporal-dialog *,.temporal-dialog::backdrop {animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media(forced-colors:active){.temporal-dialog button,.time-option {border-color:ButtonText}.calendar-grid td[aria-selected=true]>.calendar-day,.time-option[aria-selected=true] {outline:2px solid Highlight;outline-offset:-3px}}
+@media print {.rb-temporal-trigger,.temporal-dialog {display:none!important}.rb-temporal-field>input.rb-temporal-native {position:static!important;opacity:1!important;pointer-events:auto!important;z-index:auto}}
