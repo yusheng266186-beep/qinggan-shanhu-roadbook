@@ -25,6 +25,13 @@ def search_link(query,city):
 
 def normalize_html_links(document):
     def rewrite(match):
-        raw=html.unescape(match[2]);normalized=normalize_url(raw)
-        return match[0] if raw==normalized else match[1]+html.escape(normalized,quote=True)+match[3]
-    return re.sub(r'(<a\b[^>]*?\bhref=")([^"]+)(")',rewrite,document,flags=re.I)
+        tag=match[0]
+        href=re.search(r'\bhref="([^"]+)"',tag,flags=re.I)
+        if not href:return tag
+        raw=html.unescape(href[1]);normalized=normalize_url(raw)
+        u=urlsplit(normalized)
+        if u.scheme!='https' or u.hostname!='uri.amap.com' or u.path not in PATHS:return tag
+        tag=tag[:href.start(1)]+html.escape(normalized,quote=True)+tag[href.end(1):]
+        tag=re.sub(r'\s+target\s*=\s*(?:"[^"]*"|\'[^\']*\'|[^\s>]+)','',tag,flags=re.I)
+        return tag[:-1]+' target="_self">'
+    return re.sub(r'<a\b[^>]*>',rewrite,document,flags=re.I)

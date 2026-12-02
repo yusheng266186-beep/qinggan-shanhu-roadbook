@@ -28,7 +28,7 @@
   $('#today-date').textContent=startDate?'D'+day+' · '+dateLabel(day-1):'日期未定 · 按D'+day+'预览';
   $('#today-time').textContent=item.start+'–'+item.end+' · 规划时段';$('#today-step-title').textContent=item.title;$('#today-step-note').textContent=item.detail;
   const pid=item.to_id||item.place_id||item.from_id,p=data.places.find(p=>p.id===pid);
-  $('#today-place-actions').innerHTML=placeLink(pid,'看地点与入口')+(p?`<a class="text-link" href="${escape(p.links[0]?.url||'#places')}" data-amap-place="${escape(p.id)}" target="_blank" rel="noopener noreferrer">地图导航 ↗</a><button class="text-link" data-copy-address="${escape(pid)}">复制地址</button>`:'<a class="text-link" href="#places">查全程地点</a>');
+  $('#today-place-actions').innerHTML=placeLink(pid,'看地点与入口')+(p?`<a class="text-link" href="${escape(p.links[0]?.url||'#places')}" data-amap-place="${escape(p.id)}" target="_self" rel="noopener noreferrer">地图导航 ↗</a><button class="text-link" data-copy-address="${escape(pid)}">复制地址</button>`:'<a class="text-link" href="#places">查全程地点</a>');
   $('#today-prev').disabled=chosen===0;$('#today-next').disabled=chosen===items.length-1;$('#today-next').textContent=chosen===items.length-1?'已到当天末项':'下一步';$('#today-progress').textContent=(chosen+1)+' / '+items.length;
   const hotel=data.hotels.find(h=>h.pid===d.stay_id),stay=hotel?.pid;
   $('#today-stay-name').textContent=hotel?hotel.city+' · '+hotel.name:'回到自贡';$('#today-stay-link').innerHTML=hotel?`<span class="arrangement-badge" data-arrangement-badge="hotel-${stay}">${labels[states['hotel-'+stay]]}</span>`+placeLink(stay,'住宿资料'):'<span class="today-muted">按真实航班安排接送</span>';

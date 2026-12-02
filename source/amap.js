@@ -39,8 +39,11 @@
   $('#amap-area-note').hidden=!d.place?.amap.area_only;
   const native=$('#amap-open'),compat=$('#amap-compatible'),web=$('#amap-web'),bridge=$('#amap-copy-browser'),steps=$('#amap-wechat-guide'),note=$('#amap-note');
   native.hidden=!mobile||wechat;compat.hidden=!android||wechat||!d.directSearch;bridge.hidden=!wechat;steps.hidden=!wechat;
-  web.href=d.web;web.target=wechat?'_self':'_blank';web.className=mobile?'text-link':'btn';
-  native.href=!d.directSearch?d.u.href:ios?appURI(d):android?`intent://poi?${new URL(appURI(d)).searchParams}#Intent;scheme=androidamap;package=com.autonavi.minimap;S.browser_fallback_url=${encodeURIComponent(d.web)};end`:d.u.href;
+  // Keep the user's gesture in this browsing context. An HTTP Intent fallback
+  // can introduce an intermediate map page instead of the native-app prompt.
+  for(const link of [native,compat,web])link.target='_self';
+  web.href=d.web;web.className=mobile?'text-link':'btn';
+  native.href=!d.directSearch?d.u.href:ios?appURI(d):android?`intent://poi?${new URL(appURI(d)).searchParams}#Intent;scheme=androidamap;package=com.autonavi.minimap;end`:d.u.href;
   compat.href=appURI(d);
   note.textContent=wechat?'从微信右上角选择「在浏览器打开」，再点高德 App。':mobile?'已安装高德时，允许浏览器打开 App；未打开可用网页版。':'在高德网页版查看；手机打开本攻略可前往高德 App。';
   if(wechat)history.replaceState(history.state,'',browserURL(d));
@@ -50,7 +53,7 @@
  }
  document.addEventListener('click',e=>{
   const a=e.target.closest('a[href]');if(!a||panel.contains(a)||e.defaultPrevented||e.button>0||e.metaKey||e.ctrlKey||e.altKey||e.shiftKey)return;
-  const d=detail(a.href,a);if(!d)return;e.preventDefault();show(d,a);
+  const d=detail(a.href,a);if(!d)return;a.target='_self';e.preventDefault();show(d,a);
  },true);
  $('#amap-close').addEventListener('click',close);
  panel.addEventListener('cancel',e=>{e.preventDefault();close();});
