@@ -301,12 +301,12 @@ def render(data, manifest, root, offline=True):
       'DATA':j(data),'MEDIA':j(public_media),'READING':j(reading),'MARKDOWN':j((root/'exports/roadbook.md').read_text()),
       'REFINEMENT':j({k:v for k,v in refinement.items() if k in {'checked_at','day_briefs','d7_variants','sight_summaries','meal_labels','city_intros'}}),
       'JS':(root/'app.js').read_text()+'\n'+(root/'companion.js').read_text(),
-      'FONT_LICENSE':(root/'fonts/OFL.txt').read_text().replace('--','—'),
+      'FONT_LICENSE':(root/'fonts/OFL-NotoSerifSC.txt').read_text().replace('--','—'),
     }
     if 'pattern-wheel' in images:
         substitutions['WHEEL']=picture('pattern-wheel','motif-picture')
-    css=(root/'style.css').read_text()+'\n'+((root/'refinement.css').read_text() if (root/'refinement.css').exists() else '')+'\n'+(root/'atlas.css').read_text()+'\n'+(root/'spacing.css').read_text()+'\n'+(root/'polish.css').read_text()+'\n'+(root/'journal.css').read_text()
-    for token, name in [('@@font_serif@@','title-serif.woff2'),('@@font_num@@','numbers.woff2')]:
+    css=(root/'style.css').read_text()+'\n'+((root/'refinement.css').read_text() if (root/'refinement.css').exists() else '')+'\n'+(root/'atlas.css').read_text()+'\n'+(root/'spacing.css').read_text()+'\n'+(root/'polish.css').read_text()+'\n'+(root/'journal.css').read_text()+'\n'+(root/'mobile.css').read_text()
+    for token, name in [('@@font_songti@@','songti.woff2'),('@@font_songti_semibold@@','songti-semibold.woff2')]:
         body=(root/'fonts'/name).read_bytes()
         if offline:
             value='data:font/woff2;base64,'+base64.b64encode(body).decode()
@@ -323,4 +323,8 @@ def render(data, manifest, root, offline=True):
     result=re.sub(r'@@([A-Z_]+)@@',lambda m:substitutions[m[1]],template)
     result=re.sub(r'\n[ \t]+\n','\n\n',result)
     if re.search(r'@@[A-Z_]+@@',result):raise ValueError('Unresolved presentation placeholder')
+    font_manifest=json.loads((root/'fonts/songti-manifest.json').read_text())
+    supported=set(font_manifest['covered_codepoints'])
+    missing_han=sorted({ord(c) for c in re.findall(r'[\u3400-\u9fff]',result)}-supported)
+    if missing_han:raise ValueError('Rebuild Songti font subset for new characters: '+''.join(map(chr,missing_han)))
     return result,used

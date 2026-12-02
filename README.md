@@ -33,9 +33,17 @@ GitHub Actions从源码构建并发布`dist/`，无需第三方地图密钥或�
 
 封面和手机底部“随行”进入短面板，手动选D1–D8和当前步骤；完整行程、地图与查址保持独立。出发日期和确认状态在“旅行安排”管理，只存当前浏览器。“已确认”须由你核对订单后手动标记，不代表网站代订。群聊摘要跟随人数、预算、D7走法与状态更新，使用前可先预览。
 
-线上响应图片按设备选择480/960/1440宽度，图集保留原图；高清地图接近视口才加载。网页提供约13.8MB轻量版与约42.3MB高清版，两版均包含完整57图、字体、8天和工具。普通构建仍只用Python标准库。更换图片后，安装Pillow并执行`python3 source/optimize_media.py`可重新准备响应素材。
+线上响应图片按设备选择480/960/1440宽度，图集保留原图；高清地图接近视口才加载。网页提供约15MB轻量版与约43MB高清版，两版均包含完整57图、字体、8天和工具。普通构建仍只用Python标准库。更换图片后，安装Pillow并执行`python3 source/optimize_media.py`可重新准备响应素材。
 
 编辑`source/companion.py`中的安排条目，交互见`companion.js`，阅读和手机细节见`polish.css`。`qa-six.mjs`为新增功能检查，需自行准备Playwright与Edge。
+
+## 全站宋体与手机尺寸
+
+标题、正文、英文、数字、表单、SVG地图、弹窗和打印共用内嵌宋体；不依赖设备安装字体。字库为[Noto Serif SC](https://github.com/google/fonts/tree/main/ofl/notoserifsc)的400/600字重子集，按SIL Open Font License 1.1以“Shanhu Songti”命名，许可与字形覆盖清单在`source/fonts/`。高清和轻量离线版使用相同字库。
+
+统一规则在最后载入的`source/mobile.css`：覆盖各章按钮、表单、导航、卡片、图集、酒店和清单标签、地图、费用表与返程计算。手机按钮通常44px高、14px字，阅读正文16px；收紧视觉尺寸并保留触控区域。320px小屏、横屏、200%字号另有重排。
+
+普通构建不需字体工具。新增汉字若不在子集中，构建会提示；从上述官方来源下载`NotoSerifSC[wght].ttf`到`source/fonts/masters/NotoSerifSC-wght.ttf`，安装`fonttools[woff]`后运行`python3 source/prepare_songti.py`，再构建并复验。`qa-mobile.mjs`包括逐元素字体、实际渲染字库、七档屏宽、全部折叠和30处弹窗等12项检查。
 
 ## 图片与资料说明
 
