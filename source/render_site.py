@@ -234,7 +234,7 @@ def render(data, manifest, root, offline=True):
     def place_card(p):
         asset=(p.get('gallery') or [reading['place_images'].get(p['id'])])[0]
         visual=picture(asset) if asset else f'<div class="place-symbol">{icon({"transport":"plane","stay":"bed","food":"food","sight":"temple"}.get(p["category"],"map"))}{chapter_mark("contour")}</div>'
-        return f'''<article class="place-card" id="place-{p['id']}" data-category="{p['category']}"><div class="place-visual">{visual}</div><div class="place-copy"><span class="place-area">{e(p['area'])} · {categories[p['category']]}</span><h3>{e(p['name'])}</h3><details class="place-more"><summary>完整地址与地点资料</summary><div class="detail-body"><p>{e(p['address'])}</p>{detail_prose(p)}<p class="gallery-coverage">{e(p.get('gallery_notice',''))}</p><a href="{e(p['links'][0]['url'])}" class="text-link" target="_blank" rel="noopener noreferrer">高德地图查找</a></div></details><div class="place-actions">{loc(p['id'],'地点详情')}<button class="text-link" data-copy-address="{p['id']}">复制地址</button></div></div></article>'''
+        return f'''<article class="place-card" id="place-{p['id']}" data-category="{p['category']}"><div class="place-visual">{visual}</div><div class="place-copy"><span class="place-area">{e(p['area'])} · {categories[p['category']]}</span><h3>{e(p['name'])}</h3><details class="place-more"><summary>完整地址与地点资料</summary><div class="detail-body"><p>{e(p['address'])}</p>{detail_prose(p)}<p class="gallery-coverage">{e(p.get('gallery_notice',''))}</p><a href="{e(p['links'][0]['url'])}" data-amap-place="{p['id']}" class="text-link" target="_blank" rel="noopener noreferrer">高德地图查找</a></div></details><div class="place-actions">{loc(p['id'],'地点详情')}<button class="text-link" data-copy-address="{p['id']}">复制地址</button></div></div></article>'''
 
     def task(t):
         return f'''<article class="task"><label><input type="checkbox" data-task="{t['id']}"><span><strong>{e(t['label'])}</strong><small>{e(t['when'])}</small></span></label><details><summary>核对要点</summary><div class="detail-body"><p>{e(t['detail'])}</p></div></details></article>'''
@@ -300,12 +300,13 @@ def render(data, manifest, root, offline=True):
       'MOBILE_DOCK':''.join(f'<a href="#{key}">{icon(iconnames[key])}<span>{label}</span></a>' for key,label in navnames.items()),
       'DATA':j(data),'MEDIA':j(public_media),'READING':j(reading),'MARKDOWN':j((root/'exports/roadbook.md').read_text()),
       'REFINEMENT':j({k:v for k,v in refinement.items() if k in {'checked_at','day_briefs','d7_variants','sight_summaries','meal_labels','city_intros'}}),
-      'JS':(root/'app.js').read_text()+'\n'+(root/'companion.js').read_text()+'\n'+(root/'controls.js').read_text(),
+      'JS':(root/'app.js').read_text()+'\n'+(root/'companion.js').read_text()+'\n'+(root/'controls.js').read_text()+'\n'+(root/'amap.js').read_text(),
       'FONT_LICENSE':(root/'fonts/OFL-NotoSerifSC.txt').read_text().replace('--','—'),
     }
     if 'pattern-wheel' in images:
         substitutions['WHEEL']=picture('pattern-wheel','motif-picture')
     css=(root/'style.css').read_text()+'\n'+((root/'refinement.css').read_text() if (root/'refinement.css').exists() else '')+'\n'+(root/'atlas.css').read_text()+'\n'+(root/'spacing.css').read_text()+'\n'+(root/'polish.css').read_text()+'\n'+(root/'journal.css').read_text()+'\n'+(root/'mobile.css').read_text()+'\n'+(root/'material.css').read_text()
+    css+='\n'+(root/'amap.css').read_text()
     for token, name in [('@@font_songti@@','songti.woff2'),('@@font_songti_semibold@@','songti-semibold.woff2')]:
         body=(root/'fonts'/name).read_bytes()
         if offline:
@@ -322,6 +323,8 @@ def render(data, manifest, root, offline=True):
     template=(root/'presentation/site.html').read_text()
     result=re.sub(r'@@([A-Z_]+)@@',lambda m:substitutions[m[1]],template)
     result=re.sub(r'\n[ \t]+\n','\n\n',result)
+    from amap_links import normalize_html_links
+    result=normalize_html_links(result)
     if re.search(r'@@[A-Z_]+@@',result):raise ValueError('Unresolved presentation placeholder')
     font_manifest=json.loads((root/'fonts/songti-manifest.json').read_text())
     supported=set(font_manifest['covered_codepoints'])

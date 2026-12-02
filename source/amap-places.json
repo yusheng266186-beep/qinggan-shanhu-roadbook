@@ -1,0 +1,130 @@
+{
+  "tfu": {
+    "query": "成都天府国际机场",
+    "city": "简阳"
+  },
+  "lhw": {
+    "query": "兰州中川国际机场",
+    "city": "兰州"
+  },
+  "zhongshan": {
+    "query": "中山桥",
+    "city": "兰州"
+  },
+  "labrang": {
+    "query": "拉卜楞寺游客接待处",
+    "city": "夏河"
+  },
+  "ganjia": {
+    "query": "甘加镇",
+    "city": "夏河",
+    "area_only": true
+  },
+  "longwu": {
+    "query": "隆务寺",
+    "city": "同仁"
+  },
+  "museum": {
+    "query": "青海藏文化博物院",
+    "city": "西宁"
+  },
+  "erlangjian": {
+    "query": "青海湖二郎剑景区游客中心",
+    "city": "共和"
+  },
+  "heimahe": {
+    "query": "旺湖酒店 黑马河镇店 青海共和",
+    "city": "共和"
+  },
+  "chaka": {
+    "query": "茶卡盐湖景区游客中心",
+    "city": "乌兰"
+  },
+  "riyue": {
+    "query": "日月山景区游客中心",
+    "city": "湟源"
+  },
+  "xnn": {
+    "query": "西宁曹家堡国际机场",
+    "city": "海东"
+  },
+  "lanzhou-stay": {
+    "query": "全季酒店 兰州中山桥张掖路步行街店 张掖路29号",
+    "city": "兰州"
+  },
+  "xiahe-stay": {
+    "query": "夏河玖盛国际饭店 人民西街29号",
+    "city": "夏河"
+  },
+  "tongren-stay": {
+    "query": "汉庭酒店 同仁迎宾大道店 青海黄南",
+    "city": "同仁"
+  },
+  "xining-stay": {
+    "query": "全季酒店 西宁大十字店 东大街53号",
+    "city": "西宁"
+  },
+  "nanguan": {
+    "query": "南关民族风味一条街",
+    "city": "兰州",
+    "area_only": true
+  },
+  "tibetan-food": {
+    "query": "珠穆朗玛音乐藏餐吧",
+    "city": "夏河"
+  },
+  "tongren-food": {
+    "query": "隆务寺 德合隆南路",
+    "city": "同仁",
+    "area_only": true
+  },
+  "xining-food": {
+    "query": "莫家街",
+    "city": "西宁",
+    "area_only": true
+  },
+  "chaka-food": {
+    "query": "茶卡镇 盐湖路",
+    "city": "乌兰",
+    "area_only": true
+  },
+  "linxia": {
+    "query": "红园路 团结路",
+    "city": "临夏",
+    "area_only": true
+  },
+  "huanghe-mother": {
+    "query": "黄河母亲雕塑",
+    "city": "兰州"
+  },
+  "baita-park": {
+    "query": "白塔山公园",
+    "city": "兰州"
+  },
+  "gansu-museum": {
+    "query": "甘肃省博物馆",
+    "city": "兰州"
+  },
+  "sangke-wetland": {
+    "query": "桑科湿地",
+    "city": "夏河",
+    "area_only": true
+  },
+  "wutun-lower": {
+    "query": "吾屯下寺",
+    "city": "同仁"
+  },
+  "qinghai-prov-museum": {
+    "query": "青海省博物馆 新宁广场",
+    "city": "西宁"
+  },
+  "shuijingxiang": {
+    "query": "水井巷 巷中井",
+    "city": "西宁"
+  },
+  "heimahe-view": {
+    "query": "黑马河景区",
+    "city": "共和",
+    "area_only": true
+  }
+}

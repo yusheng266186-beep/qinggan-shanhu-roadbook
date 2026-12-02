@@ -5,6 +5,7 @@ import hashlib
 import json
 from pathlib import Path
 from urllib.parse import quote
+from amap_links import search_link, normalize_url
 
 def assemble(data, root):
     root = Path(root)
@@ -18,6 +19,17 @@ def assemble(data, root):
     for p in book.get('extra_places', []):
         result['places'].append(dict(id=p['id'],name=p['name'],category=p.get('category','sight'),area=p['group'],days=p['days'],address=p['address'],note=p['onsite'],description=p,optional=True,links=[dict(label='高德查找',url='https://uri.amap.com/search?keyword='+quote(p['name']+' '+p['address'])+'&callnative=0')]))
     result['placebook'] = book
+    map_places=json.loads((root/'amap-places.json').read_text())
+    for place in result['places']:
+        if place['id'] not in map_places:
+            raise ValueError('Missing AMap handoff metadata: '+place['id'])
+        place['amap']=map_places[place['id']]
+        place['links'][0]['url']=search_link(place['amap']['query'],place['amap']['city'])
+    def normalize(value):
+        if isinstance(value,dict):return {k:normalize(v) for k,v in value.items()}
+        if isinstance(value,list):return [normalize(v) for v in value]
+        return normalize_url(value) if isinstance(value,str) and value.startswith('https://') else value
+    result=normalize(result)
     return result
 
 def manifest_for(root, online_dir):

@@ -26,7 +26,7 @@
       "links": [
         {
           "label": "高德查址",
-          "url": "https://uri.amap.com/search?keyword=%E6%88%90%E9%83%BD%E5%A4%A9%E5%BA%9C%E5%9B%BD%E9%99%85%E6%9C%BA%E5%9C%BA%20TFU%20%E6%88%90%E9%83%BD%E5%A4%A9%E5%BA%9C%E5%9B%BD%E9%99%85%E6%9C%BA%E5%9C%BA%EF%BC%9B%E5%85%B7%E4%BD%93T1/T2%E4%BB%A5%E7%A5%A8%E9%9D%A2%E4%B8%BA%E5%87%86&callnative=0"
+          "url": "https://uri.amap.com/search?keyword=%E6%88%90%E9%83%BD%E5%A4%A9%E5%BA%9C%E5%9B%BD%E9%99%85%E6%9C%BA%E5%9C%BA&city=%E7%AE%80%E9%98%B3&src=qinggan-shanhu-roadbook&callnative=1"
         }
       ],
       "source_ids": [],
@@ -61,6 +61,10 @@
           "https://www.cdairport.com/"
         ]
       },
+      "amap": {
+        "query": "成都天府国际机场",
+        "city": "简阳"
+      },
       "gallery": [
         "tfu-1",
         "tfu-2"
@@ -80,7 +84,7 @@
       "links": [
         {
           "label": "高德查址",
-          "url": "https://uri.amap.com/search?keyword=%E5%85%B0%E5%B7%9E%E4%B8%AD%E5%B7%9D%E5%9B%BD%E9%99%85%E6%9C%BA%E5%9C%BA%20LHW%20%E5%85%B0%E5%B7%9E%E4%B8%AD%E5%B7%9D%E5%9B%BD%E9%99%85%E6%9C%BA%E5%9C%BA%EF%BC%9B%E5%85%B7%E4%BD%93%E8%88%AA%E7%AB%99%E6%A5%BC%E4%BB%A5%E8%88%AA%E5%8F%B8%E9%80%9A%E7%9F%A5%E4%B8%BA%E5%87%86&callnative=0"
+          "url": "https://uri.amap.com/search?keyword=%E5%85%B0%E5%B7%9E%E4%B8%AD%E5%B7%9D%E5%9B%BD%E9%99%85%E6%9C%BA%E5%9C%BA&city=%E5%85%B0%E5%B7%9E&src=qinggan-shanhu-roadbook&callnative=1"
         }
       ],
       "source_ids": [],
@@ -116,6 +120,10 @@
         ],
         "source_note": "甘肃省交通运输厅转载省民航机场集团的2025年T3投运提示；未来航站楼与接机出口仍按真实票面核验。"
       },
+      "amap": {
+        "query": "兰州中川国际机场",
+        "city": "兰州"
+      },
       "gallery": [
         "lhw-1",
         "lhw-2"
@@ -135,7 +143,7 @@
       "links": [
         {
           "label": "高德查址",
-          "url": "https://uri.amap.com/search?keyword=%E4%B8%AD%E5%B1%B1%E6%A1%A5%E5%8D%97%E4%BE%A7%E6%AD%A5%E8%A1%8C%E5%85%A5%E5%8F%A3%20%E5%85%B0%E5%B7%9E%E5%B8%82%E5%9F%8E%E5%85%B3%E5%8C%BA%E6%BB%A8%E6%B2%B3%E8%B7%AF%E4%B8%AD%E5%B1%B1%E6%A1%A5%E5%8D%97%E4%BE%A7&callnative=0"
+          "url": "https://uri.amap.com/search?keyword=%E4%B8%AD%E5%B1%B1%E6%A1%A5&city=%E5%85%B0%E5%B7%9E&src=qinggan-shanhu-roadbook&callnative=1"
         }
       ],
       "source_ids": [],
@@ -170,6 +178,10 @@
           "https://wglj.linxia.gov.cn/wlj/zmhd/HDJL/art/2026/art_d607ffe15a154e5481eaa1e48c0bf579.html"
         ]
       },
+      "amap": {
+        "query": "中山桥",
+        "city": "兰州"
+      },
       "gallery": [
         "lanzhou",
         "lanzhou-second"
@@ -189,7 +201,7 @@
       "links": [
         {
           "label": "高德查址",
-          "url": "https://uri.amap.com/search?keyword=%E6%8B%89%E5%8D%9C%E6%A5%9E%E5%AF%BA%E6%B8%B8%E5%AE%A2%E6%8E%A5%E5%BE%85%E5%A4%84%20%E7%94%98%E5%8D%97%E5%B7%9E%E5%A4%8F%E6%B2%B3%E5%8E%BF%E6%8B%89%E5%8D%9C%E6%A5%9E%E9%95%87%E6%8B%89%E5%8D%9C%E6%A5%9E%E5%AF%BA%E6%99%AF%E5%8C%BA%E6%B8%B8%E5%AE%A2%E6%8E%A5%E5%BE%85%E5%A4%84&callnative=0"
+          "url": "https://uri.amap.com/search?keyword=%E6%8B%89%E5%8D%9C%E6%A5%9E%E5%AF%BA%E6%B8%B8%E5%AE%A2%E6%8E%A5%E5%BE%85%E5%A4%84&city=%E5%A4%8F%E6%B2%B3&src=qinggan-shanhu-roadbook&callnative=1"
         }
       ],
       "source_ids": [
@@ -226,6 +238,10 @@
           "https://you.ctrip.com/sight/xiahe2792/15540.html"
         ]
       },
+      "amap": {
+        "query": "拉卜楞寺游客接待处",
+        "city": "夏河"
+      },
       "gallery": [
         "labrang",
         "temple-detail"
@@ -245,7 +261,7 @@
       "links": [
         {
           "label": "高德查址",
-          "url": "https://uri.amap.com/search?keyword=%E7%94%98%E5%8A%A0%E8%8D%89%E5%8E%9F%E5%85%AC%E5%85%B1%E9%81%93%E8%B7%AF%E8%AE%B8%E5%8F%AF%E5%81%9C%E8%BD%A6%E7%82%B9%20%E7%94%98%E5%8D%97%E5%B7%9E%E5%A4%8F%E6%B2%B3%E5%8E%BF%E7%94%98%E5%8A%A0%E9%95%87%EF%BC%9B%E7%94%B1%E5%8F%B8%E6%9C%BA%E7%A1%AE%E8%AE%A4%E5%90%88%E6%B3%95%E5%BC%80%E6%94%BE%E5%81%9C%E8%BD%A6%E7%82%B9&callnative=0"
+          "url": "https://uri.amap.com/search?keyword=%E7%94%98%E5%8A%A0%E9%95%87&city=%E5%A4%8F%E6%B2%B3&src=qinggan-shanhu-roadbook&callnative=1"
         }
       ],
       "source_ids": [
@@ -284,6 +300,11 @@
           "https://www.xiahe.gov.cn/info/1141/3015.htm"
         ]
       },
+      "amap": {
+        "query": "甘加镇",
+        "city": "夏河",
+        "area_only": true
+      },
       "gallery": [
         "ganjia",
         "ganjia-second"
@@ -303,7 +324,7 @@
       "links": [
         {
           "label": "高德查址",
-          "url": "https://uri.amap.com/search?keyword=%E9%9A%86%E5%8A%A1%E5%AF%BA%E6%8E%A5%E5%BE%85%E5%85%A5%E5%8F%A3%20%E9%BB%84%E5%8D%97%E5%B7%9E%E5%90%8C%E4%BB%81%E5%B8%82%E9%9A%86%E5%8A%A1%E9%95%87%E5%BE%B7%E5%90%88%E9%9A%86%E5%8D%97%E8%B7%AF%E9%9A%86%E5%8A%A1%E5%AF%BA&callnative=0"
+          "url": "https://uri.amap.com/search?keyword=%E9%9A%86%E5%8A%A1%E5%AF%BA&city=%E5%90%8C%E4%BB%81&src=qinggan-shanhu-roadbook&callnative=1"
         }
       ],
       "source_ids": [
@@ -340,6 +361,10 @@
           "https://you.ctrip.com/sight/tongren895/67806.html"
         ]
       },
+      "amap": {
+        "query": "隆务寺",
+        "city": "同仁"
+      },
       "gallery": [
         "longwu",
         "longwu-second"
@@ -360,7 +385,7 @@
       "links": [
         {
           "label": "高德查址",
-          "url": "https://uri.amap.com/search?keyword=%E9%9D%92%E6%B5%B7%E8%97%8F%E6%96%87%E5%8C%96%E5%8D%9A%E7%89%A9%E9%99%A2%20%E8%A5%BF%E5%AE%81%E5%B8%82%E5%9F%8E%E5%8C%97%E5%8C%BA%E7%94%9F%E7%89%A9%E7%A7%91%E6%8A%80%E4%BA%A7%E4%B8%9A%E5%9B%AD%E5%8C%BA%E7%BB%8F%E4%BA%8C%E8%B7%AF36%E5%8F%B7&callnative=0"
+          "url": "https://uri.amap.com/search?keyword=%E9%9D%92%E6%B5%B7%E8%97%8F%E6%96%87%E5%8C%96%E5%8D%9A%E7%89%A9%E9%99%A2&city=%E8%A5%BF%E5%AE%81&src=qinggan-shanhu-roadbook&callnative=1"
         }
       ],
       "source_ids": [
@@ -399,6 +424,10 @@
           "https://www.qhnews.com/newscenter/system/2025/04/30/030387564.shtml"
         ]
       },
+      "amap": {
+        "query": "青海藏文化博物院",
+        "city": "西宁"
+      },
       "gallery": [
         "museum",
         "museum-second"
@@ -418,7 +447,7 @@
       "links": [
         {
           "label": "高德查址",
-          "url": "https://uri.amap.com/search?keyword=%E9%9D%92%E6%B5%B7%E6%B9%96%E4%BA%8C%E9%83%8E%E5%89%91%E6%99%AF%E5%8C%BA%E6%B8%B8%E5%AE%A2%E4%B8%AD%E5%BF%83%20%E6%B5%B7%E5%8D%97%E5%B7%9E%E5%85%B1%E5%92%8C%E5%8E%BF109%E5%9B%BD%E9%81%93%E9%9D%92%E6%B5%B7%E6%B9%96%E4%BA%8C%E9%83%8E%E5%89%91%E6%99%AF%E5%8C%BA%E6%B8%B8%E5%AE%A2%E4%B8%AD%E5%BF%83&callnative=0"
+          "url": "https://uri.amap.com/search?keyword=%E9%9D%92%E6%B5%B7%E6%B9%96%E4%BA%8C%E9%83%8E%E5%89%91%E6%99%AF%E5%8C%BA%E6%B8%B8%E5%AE%A2%E4%B8%AD%E5%BF%83&city=%E5%85%B1%E5%92%8C&src=qinggan-shanhu-roadbook&callnative=1"
         }
       ],
       "source_ids": [
@@ -457,6 +486,10 @@
           "https://jtyst.qinghai.gov.cn/jtyst/2023-04/07/article_2023040716250491156.html"
         ]
       },
+      "amap": {
+        "query": "青海湖二郎剑景区游客中心",
+        "city": "共和"
+      },
       "gallery": [
         "hero",
         "hero-second"
@@ -478,7 +511,7 @@
       "links": [
         {
           "label": "高德查址",
-          "url": "https://uri.amap.com/search?keyword=%E6%97%BA%E6%B9%96%E9%85%92%E5%BA%97%20%E9%BB%91%E9%A9%AC%E6%B2%B3%E9%95%87%E5%BA%97%20%E9%9D%92%E6%B5%B7%E5%85%B1%E5%92%8C&callnative=0"
+          "url": "https://uri.amap.com/search?keyword=%E6%97%BA%E6%B9%96%E9%85%92%E5%BA%97%20%E9%BB%91%E9%A9%AC%E6%B2%B3%E9%95%87%E5%BA%97%20%E9%9D%92%E6%B5%B7%E5%85%B1%E5%92%8C&city=%E5%85%B1%E5%92%8C&src=qinggan-shanhu-roadbook&callnative=1"
         }
       ],
       "source_ids": [],
@@ -513,6 +546,10 @@
           "https://hotels.ctrip.com/hotels/2280478.html"
         ]
       },
+      "amap": {
+        "query": "旺湖酒店 黑马河镇店 青海共和",
+        "city": "共和"
+      },
       "gallery": [
         "heimahe",
         "heimahe-second"
@@ -532,7 +569,7 @@
       "links": [
         {
           "label": "高德查址",
-          "url": "https://uri.amap.com/search?keyword=%E8%8C%B6%E5%8D%A1%E7%9B%90%E6%B9%96%E6%99%AF%E5%8C%BA%E6%B8%B8%E5%AE%A2%E4%B8%AD%E5%BF%83%20%E6%B5%B7%E8%A5%BF%E5%B7%9E%E4%B9%8C%E5%85%B0%E5%8E%BF%E8%8C%B6%E5%8D%A1%E9%95%87%E8%8C%B6%E5%8D%A1%E7%9B%90%E6%B9%96%E6%99%AF%E5%8C%BA%E6%B8%B8%E5%AE%A2%E4%B8%AD%E5%BF%83&callnative=0"
+          "url": "https://uri.amap.com/search?keyword=%E8%8C%B6%E5%8D%A1%E7%9B%90%E6%B9%96%E6%99%AF%E5%8C%BA%E6%B8%B8%E5%AE%A2%E4%B8%AD%E5%BF%83&city=%E4%B9%8C%E5%85%B0&src=qinggan-shanhu-roadbook&callnative=1"
         }
       ],
       "source_ids": [
@@ -573,6 +610,10 @@
           "https://www.chakasl.com/dynamics/detail/2531.html"
         ]
       },
+      "amap": {
+        "query": "茶卡盐湖景区游客中心",
+        "city": "乌兰"
+      },
       "gallery": [
         "chaka",
         "chaka-second"
@@ -592,7 +633,7 @@
       "links": [
         {
           "label": "高德查址",
-          "url": "https://uri.amap.com/search?keyword=%E6%97%A5%E6%9C%88%E5%B1%B1%E6%99%AF%E5%8C%BA%E6%B8%B8%E5%AE%A2%E4%B8%AD%E5%BF%83%20%E8%A5%BF%E5%AE%81%E5%B8%82%E6%B9%9F%E6%BA%90%E5%8E%BF%E6%97%A5%E6%9C%88%E8%97%8F%E6%97%8F%E4%B9%A1%E6%97%A5%E6%9C%88%E5%B1%B1%E6%99%AF%E5%8C%BA%E6%B8%B8%E5%AE%A2%E4%B8%AD%E5%BF%83&callnative=0"
+          "url": "https://uri.amap.com/search?keyword=%E6%97%A5%E6%9C%88%E5%B1%B1%E6%99%AF%E5%8C%BA%E6%B8%B8%E5%AE%A2%E4%B8%AD%E5%BF%83&city=%E6%B9%9F%E6%BA%90&src=qinggan-shanhu-roadbook&callnative=1"
         }
       ],
       "source_ids": [],
@@ -629,6 +670,10 @@
         ],
         "source_note": "湟源县文旅局介绍支持山口约3520米与景观；2026年县融媒体报道支持常年大风与高原现场条件。未来入口、票务和开放仍按当期核验。"
       },
+      "amap": {
+        "query": "日月山景区游客中心",
+        "city": "湟源"
+      },
       "gallery": [
         "riyue",
         "riyue-second"
@@ -648,7 +693,7 @@
       "links": [
         {
           "label": "高德查址",
-          "url": "https://uri.amap.com/search?keyword=%E8%A5%BF%E5%AE%81%E6%9B%B9%E5%AE%B6%E5%A0%A1%E5%9B%BD%E9%99%85%E6%9C%BA%E5%9C%BA%20XNN%20%E8%A5%BF%E5%AE%81%E6%9B%B9%E5%AE%B6%E5%A0%A1%E5%9B%BD%E9%99%85%E6%9C%BA%E5%9C%BA%EF%BC%9B%E5%85%B7%E4%BD%93%E8%88%AA%E7%AB%99%E6%A5%BC%E4%BB%A5%E7%A5%A8%E9%9D%A2%E4%B8%BA%E5%87%86&callnative=0"
+          "url": "https://uri.amap.com/search?keyword=%E8%A5%BF%E5%AE%81%E6%9B%B9%E5%AE%B6%E5%A0%A1%E5%9B%BD%E9%99%85%E6%9C%BA%E5%9C%BA&city=%E6%B5%B7%E4%B8%9C&src=qinggan-shanhu-roadbook&callnative=1"
         }
       ],
       "source_ids": [],
@@ -684,6 +729,10 @@
         ],
         "source_note": "夏都西宁政务号转载青海机场公司的T3投运公告；不采用仍写T2国内出发的旧航司页面。"
       },
+      "amap": {
+        "query": "西宁曹家堡国际机场",
+        "city": "海东"
+      },
       "gallery": [
         "xnn-1",
         "xnn-2"
@@ -703,7 +752,7 @@
       "links": [
         {
           "label": "高德查址",
-          "url": "https://uri.amap.com/search?keyword=%E5%85%A8%E5%AD%A3%E9%85%92%E5%BA%97%20%E5%85%B0%E5%B7%9E%E4%B8%AD%E5%B1%B1%E6%A1%A5%E5%BC%A0%E6%8E%96%E8%B7%AF%E6%AD%A5%E8%A1%8C%E8%A1%97%E5%BA%97%20%E5%BC%A0%E6%8E%96%E8%B7%AF29%E5%8F%B7&callnative=0"
+          "url": "https://uri.amap.com/search?keyword=%E5%85%A8%E5%AD%A3%E9%85%92%E5%BA%97%20%E5%85%B0%E5%B7%9E%E4%B8%AD%E5%B1%B1%E6%A1%A5%E5%BC%A0%E6%8E%96%E8%B7%AF%E6%AD%A5%E8%A1%8C%E8%A1%97%E5%BA%97%20%E5%BC%A0%E6%8E%96%E8%B7%AF29%E5%8F%B7&city=%E5%85%B0%E5%B7%9E&src=qinggan-shanhu-roadbook&callnative=1"
         }
       ],
       "source_ids": [],
@@ -738,6 +787,10 @@
           "https://hotels.ctrip.com/hotels/1889203.html"
         ]
       },
+      "amap": {
+        "query": "全季酒店 兰州中山桥张掖路步行街店 张掖路29号",
+        "city": "兰州"
+      },
       "gallery": [
         "lanzhou",
         "lanzhou-second"
@@ -757,7 +810,7 @@
       "links": [
         {
           "label": "高德查址",
-          "url": "https://uri.amap.com/search?keyword=%E5%A4%8F%E6%B2%B3%E7%8E%96%E7%9B%9B%E5%9B%BD%E9%99%85%E9%A5%AD%E5%BA%97%20%E4%BA%BA%E6%B0%91%E8%A5%BF%E8%A1%9729%E5%8F%B7&callnative=0"
+          "url": "https://uri.amap.com/search?keyword=%E5%A4%8F%E6%B2%B3%E7%8E%96%E7%9B%9B%E5%9B%BD%E9%99%85%E9%A5%AD%E5%BA%97%20%E4%BA%BA%E6%B0%91%E8%A5%BF%E8%A1%9729%E5%8F%B7&city=%E5%A4%8F%E6%B2%B3&src=qinggan-shanhu-roadbook&callnative=1"
         }
       ],
       "source_ids": [],
@@ -792,6 +845,10 @@
           "https://hotels.ctrip.com/hotels/1070469.html"
         ]
       },
+      "amap": {
+        "query": "夏河玖盛国际饭店 人民西街29号",
+        "city": "夏河"
+      },
       "gallery": [
         "labrang",
         "temple-detail"
@@ -811,7 +868,7 @@
       "links": [
         {
           "label": "高德查址",
-          "url": "https://uri.amap.com/search?keyword=%E6%B1%89%E5%BA%AD%E9%85%92%E5%BA%97%20%E5%90%8C%E4%BB%81%E8%BF%8E%E5%AE%BE%E5%A4%A7%E9%81%93%E5%BA%97%20%E9%9D%92%E6%B5%B7%E9%BB%84%E5%8D%97&callnative=0"
+          "url": "https://uri.amap.com/search?keyword=%E6%B1%89%E5%BA%AD%E9%85%92%E5%BA%97%20%E5%90%8C%E4%BB%81%E8%BF%8E%E5%AE%BE%E5%A4%A7%E9%81%93%E5%BA%97%20%E9%9D%92%E6%B5%B7%E9%BB%84%E5%8D%97&city=%E5%90%8C%E4%BB%81&src=qinggan-shanhu-roadbook&callnative=1"
         }
       ],
       "source_ids": [],
@@ -846,6 +903,10 @@
           "https://hotels.ctrip.com/hotels/134443993.html"
         ]
       },
+      "amap": {
+        "query": "汉庭酒店 同仁迎宾大道店 青海黄南",
+        "city": "同仁"
+      },
       "gallery": [
         "longwu",
         "longwu-second"
@@ -866,7 +927,7 @@
       "links": [
         {
           "label": "高德查址",
-          "url": "https://uri.amap.com/search?keyword=%E5%85%A8%E5%AD%A3%E9%85%92%E5%BA%97%20%E8%A5%BF%E5%AE%81%E5%A4%A7%E5%8D%81%E5%AD%97%E5%BA%97%20%E4%B8%9C%E5%A4%A7%E8%A1%9753%E5%8F%B7&callnative=0"
+          "url": "https://uri.amap.com/search?keyword=%E5%85%A8%E5%AD%A3%E9%85%92%E5%BA%97%20%E8%A5%BF%E5%AE%81%E5%A4%A7%E5%8D%81%E5%AD%97%E5%BA%97%20%E4%B8%9C%E5%A4%A7%E8%A1%9753%E5%8F%B7&city=%E8%A5%BF%E5%AE%81&src=qinggan-shanhu-roadbook&callnative=1"
         }
       ],
       "source_ids": [],
@@ -901,6 +962,10 @@
           "https://hotels.ctrip.com/hotels/2703246.html"
         ]
       },
+      "amap": {
+        "query": "全季酒店 西宁大十字店 东大街53号",
+        "city": "西宁"
+      },
       "gallery": [
         "xining",
         "xining-second"
@@ -920,7 +985,7 @@
       "links": [
         {
           "label": "高德查址",
-          "url": "https://uri.amap.com/search?keyword=%E5%8D%97%E5%85%B3%E6%B0%91%E6%97%8F%E9%A3%8E%E5%91%B3%E4%B8%80%E6%9D%A1%E8%A1%97%20%E5%85%B0%E5%B7%9E%E5%B8%82%E5%9F%8E%E5%85%B3%E5%8C%BA%E5%8D%97%E5%85%B3%E6%B0%91%E6%97%8F%E9%A3%8E%E5%91%B3%E4%B8%80%E6%9D%A1%E8%A1%97%E5%8F%8A%E5%91%A8%E8%BE%B9%E6%AD%A3%E8%A7%84%E9%A4%90%E9%A6%86&callnative=0"
+          "url": "https://uri.amap.com/search?keyword=%E5%8D%97%E5%85%B3%E6%B0%91%E6%97%8F%E9%A3%8E%E5%91%B3%E4%B8%80%E6%9D%A1%E8%A1%97&city=%E5%85%B0%E5%B7%9E&src=qinggan-shanhu-roadbook&callnative=1"
         }
       ],
       "source_ids": [],
@@ -955,6 +1020,11 @@
           "https://www.gswbj.gov.cn/a/2024/06/19/20831.html"
         ]
       },
+      "amap": {
+        "query": "南关民族风味一条街",
+        "city": "兰州",
+        "area_only": true
+      },
       "gallery": [
         "noodles",
         "handgrab"
@@ -974,7 +1044,7 @@
       "links": [
         {
           "label": "高德查址",
-          "url": "https://uri.amap.com/search?keyword=%E7%8F%A0%E7%A9%86%E6%9C%97%E7%8E%9B%E9%9F%B3%E4%B9%90%E8%97%8F%E9%A4%90%E5%90%A7%20%E5%A4%8F%E6%B2%B3%E5%8E%BF%E6%8B%89%E5%8D%9C%E6%A5%9E%E9%95%87%EF%BC%9B%E4%BB%A5%E9%AB%98%E5%BE%B7%E5%90%8C%E5%90%8D%E5%BA%97%E6%9C%80%E6%96%B0%E5%AE%9A%E4%BD%8D%E6%A0%B8%E9%AA%8C&callnative=0"
+          "url": "https://uri.amap.com/search?keyword=%E7%8F%A0%E7%A9%86%E6%9C%97%E7%8E%9B%E9%9F%B3%E4%B9%90%E8%97%8F%E9%A4%90%E5%90%A7&city=%E5%A4%8F%E6%B2%B3&src=qinggan-shanhu-roadbook&callnative=1"
         }
       ],
       "source_ids": [
@@ -1011,6 +1081,10 @@
           "https://www.xiahe.gov.cn/info/1163/41308.htm"
         ]
       },
+      "amap": {
+        "query": "珠穆朗玛音乐藏餐吧",
+        "city": "夏河"
+      },
       "gallery": [
         "tibetan",
         "juema"
@@ -1031,7 +1105,7 @@
       "links": [
         {
           "label": "高德查址",
-          "url": "https://uri.amap.com/search?keyword=%E9%9A%86%E5%8A%A1%E8%80%81%E5%9F%8E%E5%BE%B7%E5%90%88%E9%9A%86%E8%B7%AF%E9%A4%90%E9%A5%AE%E7%89%87%E5%8C%BA%20%E5%90%8C%E4%BB%81%E5%B8%82%E5%BE%B7%E5%90%88%E9%9A%86%E5%8D%97%E8%B7%AF%E9%9A%86%E5%8A%A1%E5%AF%BA%E5%91%A8%E8%BE%B9%E9%A4%90%E9%A6%86&callnative=0"
+          "url": "https://uri.amap.com/search?keyword=%E9%9A%86%E5%8A%A1%E5%AF%BA%20%E5%BE%B7%E5%90%88%E9%9A%86%E5%8D%97%E8%B7%AF&city=%E5%90%8C%E4%BB%81&src=qinggan-shanhu-roadbook&callnative=1"
         }
       ],
       "source_ids": [],
@@ -1068,6 +1142,11 @@
         ],
         "source_note": "来源支持隆务老街餐饮片区与地方食文化，不证明德合隆路任一门店实时菜单和营业；出发当天另核。"
       },
+      "amap": {
+        "query": "隆务寺 德合隆南路",
+        "city": "同仁",
+        "area_only": true
+      },
       "gallery": [
         "mianpian",
         "handgrab"
@@ -1088,7 +1167,7 @@
       "links": [
         {
           "label": "高德查址",
-          "url": "https://uri.amap.com/search?keyword=%E8%8E%AB%E5%AE%B6%E8%A1%97%E4%B8%8E%E5%A4%A7%E5%8D%81%E5%AD%97%E9%A4%90%E9%A5%AE%E7%89%87%E5%8C%BA%20%E8%A5%BF%E5%AE%81%E5%B8%82%E5%9F%8E%E4%B8%AD%E5%8C%BA%E8%8E%AB%E5%AE%B6%E8%A1%97%E5%8F%8A%E5%A4%A7%E5%8D%81%E5%AD%97%E5%91%A8%E8%BE%B9&callnative=0"
+          "url": "https://uri.amap.com/search?keyword=%E8%8E%AB%E5%AE%B6%E8%A1%97&city=%E8%A5%BF%E5%AE%81&src=qinggan-shanhu-roadbook&callnative=1"
         }
       ],
       "source_ids": [],
@@ -1124,6 +1203,11 @@
           "https://www.qhnews.com/newscenter/system/2026/04/02/030537300.shtml"
         ]
       },
+      "amap": {
+        "query": "莫家街",
+        "city": "西宁",
+        "area_only": true
+      },
       "gallery": [
         "niangpi",
         "tianpei"
@@ -1143,7 +1227,7 @@
       "links": [
         {
           "label": "高德查址",
-          "url": "https://uri.amap.com/search?keyword=%E8%8C%B6%E5%8D%A1%E9%95%87%E9%A4%90%E9%A5%AE%E7%89%87%E5%8C%BA%20%E4%B9%8C%E5%85%B0%E5%8E%BF%E8%8C%B6%E5%8D%A1%E9%95%87%E7%9B%90%E6%B9%96%E8%B7%AF%E9%99%84%E8%BF%91%E6%AD%A3%E8%A7%84%E9%A4%90%E9%A6%86&callnative=0"
+          "url": "https://uri.amap.com/search?keyword=%E8%8C%B6%E5%8D%A1%E9%95%87%20%E7%9B%90%E6%B9%96%E8%B7%AF&city=%E4%B9%8C%E5%85%B0&src=qinggan-shanhu-roadbook&callnative=1"
         }
       ],
       "source_ids": [],
@@ -1179,6 +1263,11 @@
         ],
         "source_note": "区域报道支持茶卡镇餐饮与茶卡羊等特色，不代表盐湖路具体门店已选定或已订桌。"
       },
+      "amap": {
+        "query": "茶卡镇 盐湖路",
+        "city": "乌兰",
+        "area_only": true
+      },
       "gallery": [
         "handgrab",
         "mianpian"
@@ -1199,7 +1288,7 @@
       "links": [
         {
           "label": "高德查址",
-          "url": "https://uri.amap.com/search?keyword=%E4%B8%B4%E5%A4%8F%E5%B8%82%E4%B8%AD%E5%BF%83%E4%BD%8F%E5%AE%BF%E7%89%87%E5%8C%BA%EF%BC%88%E4%BF%9D%E5%AE%88%E5%8F%98%E4%BD%93%EF%BC%89%20%E7%94%98%E8%82%83%E7%9C%81%E4%B8%B4%E5%A4%8F%E5%9B%9E%E6%97%8F%E8%87%AA%E6%B2%BB%E5%B7%9E%E4%B8%B4%E5%A4%8F%E5%B8%82%E7%BA%A2%E5%9B%AD%E8%B7%AF%E2%80%94%E5%9B%A2%E7%BB%93%E8%B7%AF%E5%B8%82%E4%B8%AD%E5%BF%83%E7%89%87%E5%8C%BA&callnative=0"
+          "url": "https://uri.amap.com/search?keyword=%E7%BA%A2%E5%9B%AD%E8%B7%AF%20%E5%9B%A2%E7%BB%93%E8%B7%AF&city=%E4%B8%B4%E5%A4%8F&src=qinggan-shanhu-roadbook&callnative=1"
         }
       ],
       "source_ids": [],
@@ -1231,9 +1320,14 @@
           }
         ],
         "source_urls": [
-          "https://uri.amap.com/search?keyword=%E4%B8%B4%E5%A4%8F%E5%B8%82%20%E7%BA%A2%E5%9B%AD%E8%B7%AF%20%E5%9B%A2%E7%BB%93%E8%B7%AF&callnative=0"
+          "https://uri.amap.com/search?keyword=%E4%B8%B4%E5%A4%8F%E5%B8%82%20%E7%BA%A2%E5%9B%AD%E8%B7%AF%20%E5%9B%A2%E7%BB%93%E8%B7%AF&callnative=1&src=qinggan-shanhu-roadbook"
         ],
         "source_note": "地图仅供临夏市中心道路片区位置查询。酒店尚待规划者另选，无已确认门店或可订房态的断言。"
+      },
+      "amap": {
+        "query": "红园路 团结路",
+        "city": "临夏",
+        "area_only": true
       },
       "gallery": [
         "linxia-1",
@@ -1286,7 +1380,7 @@
         "links": [
           {
             "label": "高德查址",
-            "url": "https://uri.amap.com/search?keyword=%E9%BB%84%E6%B2%B3%E6%AF%8D%E4%BA%B2%E9%9B%95%E5%A1%91%20%E5%85%B0%E5%B7%9E%E5%B8%82%E4%B8%83%E9%87%8C%E6%B2%B3%E5%8C%BA%E6%BB%A8%E6%B2%B3%E4%B8%AD%E8%B7%AF%EF%BC%8C%E5%B0%8F%E8%A5%BF%E6%B9%96%E5%85%AC%E5%9B%AD%E5%8C%97%E4%BE%A7%E9%BB%84%E6%B2%B3%E5%8D%97%E5%B2%B8&callnative=0"
+            "url": "https://uri.amap.com/search?keyword=%E9%BB%84%E6%B2%B3%E6%AF%8D%E4%BA%B2%E9%9B%95%E5%A1%91%20%E5%85%B0%E5%B7%9E%E5%B8%82%E4%B8%83%E9%87%8C%E6%B2%B3%E5%8C%BA%E6%BB%A8%E6%B2%B3%E4%B8%AD%E8%B7%AF%EF%BC%8C%E5%B0%8F%E8%A5%BF%E6%B9%96%E5%85%AC%E5%9B%AD%E5%8C%97%E4%BE%A7%E9%BB%84%E6%B2%B3%E5%8D%97%E5%B2%B8&callnative=1&src=qinggan-shanhu-roadbook"
           }
         ],
         "source_urls": [
@@ -1317,9 +1411,13 @@
       "links": [
         {
           "label": "高德查找",
-          "url": "https://uri.amap.com/search?keyword=%E9%BB%84%E6%B2%B3%E6%AF%8D%E4%BA%B2%E9%9B%95%E5%A1%91%20%E5%85%B0%E5%B7%9E%E5%B8%82%E4%B8%83%E9%87%8C%E6%B2%B3%E5%8C%BA%E6%BB%A8%E6%B2%B3%E4%B8%AD%E8%B7%AF%EF%BC%8C%E5%B0%8F%E8%A5%BF%E6%B9%96%E5%85%AC%E5%9B%AD%E5%8C%97%E4%BE%A7%E9%BB%84%E6%B2%B3%E5%8D%97%E5%B2%B8&callnative=0"
+          "url": "https://uri.amap.com/search?keyword=%E9%BB%84%E6%B2%B3%E6%AF%8D%E4%BA%B2%E9%9B%95%E5%A1%91&city=%E5%85%B0%E5%B7%9E&src=qinggan-shanhu-roadbook&callnative=1"
         }
       ],
+      "amap": {
+        "query": "黄河母亲雕塑",
+        "city": "兰州"
+      },
       "gallery": [
         "mother-1",
         "mother-2"
@@ -1371,7 +1469,7 @@
         "links": [
           {
             "label": "高德查址",
-            "url": "https://uri.amap.com/search?keyword=%E7%99%BD%E5%A1%94%E5%B1%B1%E5%85%AC%E5%9B%AD%E8%BF%91%E5%A4%84%E5%8F%B0%E5%9C%B0%20%E5%85%B0%E5%B7%9E%E5%B8%82%E5%9F%8E%E5%85%B3%E5%8C%BA%E5%8C%97%E6%BB%A8%E6%B2%B3%E4%B8%AD%E8%B7%AF%E7%99%BD%E5%A1%94%E5%B1%B1%E5%85%AC%E5%9B%AD%EF%BC%8C%E4%B8%AD%E5%B1%B1%E6%A1%A5%E5%8C%97%E4%BE%A7&callnative=0"
+            "url": "https://uri.amap.com/search?keyword=%E7%99%BD%E5%A1%94%E5%B1%B1%E5%85%AC%E5%9B%AD%E8%BF%91%E5%A4%84%E5%8F%B0%E5%9C%B0%20%E5%85%B0%E5%B7%9E%E5%B8%82%E5%9F%8E%E5%85%B3%E5%8C%BA%E5%8C%97%E6%BB%A8%E6%B2%B3%E4%B8%AD%E8%B7%AF%E7%99%BD%E5%A1%94%E5%B1%B1%E5%85%AC%E5%9B%AD%EF%BC%8C%E4%B8%AD%E5%B1%B1%E6%A1%A5%E5%8C%97%E4%BE%A7&callnative=1&src=qinggan-shanhu-roadbook"
           }
         ],
         "source_urls": [
@@ -1402,9 +1500,13 @@
       "links": [
         {
           "label": "高德查找",
-          "url": "https://uri.amap.com/search?keyword=%E7%99%BD%E5%A1%94%E5%B1%B1%E5%85%AC%E5%9B%AD%E8%BF%91%E5%A4%84%E5%8F%B0%E5%9C%B0%20%E5%85%B0%E5%B7%9E%E5%B8%82%E5%9F%8E%E5%85%B3%E5%8C%BA%E5%8C%97%E6%BB%A8%E6%B2%B3%E4%B8%AD%E8%B7%AF%E7%99%BD%E5%A1%94%E5%B1%B1%E5%85%AC%E5%9B%AD%EF%BC%8C%E4%B8%AD%E5%B1%B1%E6%A1%A5%E5%8C%97%E4%BE%A7&callnative=0"
+          "url": "https://uri.amap.com/search?keyword=%E7%99%BD%E5%A1%94%E5%B1%B1%E5%85%AC%E5%9B%AD&city=%E5%85%B0%E5%B7%9E&src=qinggan-shanhu-roadbook&callnative=1"
         }
       ],
+      "amap": {
+        "query": "白塔山公园",
+        "city": "兰州"
+      },
       "gallery": [
         "baita-2",
         "baita-1"
@@ -1456,7 +1558,7 @@
         "links": [
           {
             "label": "高德查址",
-            "url": "https://uri.amap.com/search?keyword=%E7%94%98%E8%82%83%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86%20%E5%85%B0%E5%B7%9E%E5%B8%82%E4%B8%83%E9%87%8C%E6%B2%B3%E5%8C%BA%E8%A5%BF%E6%B4%A5%E8%A5%BF%E8%B7%AF3%E5%8F%B7&callnative=0"
+            "url": "https://uri.amap.com/search?keyword=%E7%94%98%E8%82%83%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86%20%E5%85%B0%E5%B7%9E%E5%B8%82%E4%B8%83%E9%87%8C%E6%B2%B3%E5%8C%BA%E8%A5%BF%E6%B4%A5%E8%A5%BF%E8%B7%AF3%E5%8F%B7&callnative=1&src=qinggan-shanhu-roadbook"
           }
         ],
         "source_urls": [
@@ -1488,9 +1590,13 @@
       "links": [
         {
           "label": "高德查找",
-          "url": "https://uri.amap.com/search?keyword=%E7%94%98%E8%82%83%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86%20%E5%85%B0%E5%B7%9E%E5%B8%82%E4%B8%83%E9%87%8C%E6%B2%B3%E5%8C%BA%E8%A5%BF%E6%B4%A5%E8%A5%BF%E8%B7%AF3%E5%8F%B7&callnative=0"
+          "url": "https://uri.amap.com/search?keyword=%E7%94%98%E8%82%83%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86&city=%E5%85%B0%E5%B7%9E&src=qinggan-shanhu-roadbook&callnative=1"
         }
       ],
+      "amap": {
+        "query": "甘肃省博物馆",
+        "city": "兰州"
+      },
       "gallery": [
         "gansu-museum-1",
         "gansu-museum-2"
@@ -1544,7 +1650,7 @@
         "links": [
           {
             "label": "高德查址",
-            "url": "https://uri.amap.com/search?keyword=%E6%A1%91%E7%A7%91%E6%B9%BF%E5%9C%B0%E4%B8%8E%E8%8D%89%E5%8E%9F%E5%BC%80%E6%94%BE%E6%AD%A5%E9%81%93%20%E5%A4%8F%E6%B2%B3%E5%8E%BF%E6%A1%91%E7%A7%91%E9%95%87%E6%96%B9%E5%90%91%EF%BC%8C%E6%A1%91%E7%A7%91%E6%B9%BF%E5%9C%B0/%E8%8D%89%E5%8E%9F%E5%AE%9E%E9%99%85%E5%BC%80%E6%94%BE%E6%AD%A5%E9%81%93%E5%85%A5%E5%8F%A3&callnative=0"
+            "url": "https://uri.amap.com/search?keyword=%E6%A1%91%E7%A7%91%E6%B9%BF%E5%9C%B0%E4%B8%8E%E8%8D%89%E5%8E%9F%E5%BC%80%E6%94%BE%E6%AD%A5%E9%81%93%20%E5%A4%8F%E6%B2%B3%E5%8E%BF%E6%A1%91%E7%A7%91%E9%95%87%E6%96%B9%E5%90%91%EF%BC%8C%E6%A1%91%E7%A7%91%E6%B9%BF%E5%9C%B0%2F%E8%8D%89%E5%8E%9F%E5%AE%9E%E9%99%85%E5%BC%80%E6%94%BE%E6%AD%A5%E9%81%93%E5%85%A5%E5%8F%A3&callnative=1&src=qinggan-shanhu-roadbook"
           }
         ],
         "source_urls": [
@@ -1575,9 +1681,14 @@
       "links": [
         {
           "label": "高德查找",
-          "url": "https://uri.amap.com/search?keyword=%E6%A1%91%E7%A7%91%E6%B9%BF%E5%9C%B0%E4%B8%8E%E8%8D%89%E5%8E%9F%E5%BC%80%E6%94%BE%E6%AD%A5%E9%81%93%20%E5%A4%8F%E6%B2%B3%E5%8E%BF%E6%A1%91%E7%A7%91%E9%95%87%E6%96%B9%E5%90%91%EF%BC%8C%E6%A1%91%E7%A7%91%E6%B9%BF%E5%9C%B0/%E8%8D%89%E5%8E%9F%E5%AE%9E%E9%99%85%E5%BC%80%E6%94%BE%E6%AD%A5%E9%81%93%E5%85%A5%E5%8F%A3&callnative=0"
+          "url": "https://uri.amap.com/search?keyword=%E6%A1%91%E7%A7%91%E6%B9%BF%E5%9C%B0&city=%E5%A4%8F%E6%B2%B3&src=qinggan-shanhu-roadbook&callnative=1"
         }
       ],
+      "amap": {
+        "query": "桑科湿地",
+        "city": "夏河",
+        "area_only": true
+      },
       "gallery": [
         "sangke",
         "sangke-second"
@@ -1629,7 +1740,7 @@
         "links": [
           {
             "label": "高德查址",
-            "url": "https://uri.amap.com/search?keyword=%E5%90%BE%E5%B1%AF%E4%B8%8B%E5%AF%BA%E4%B8%8E%E5%90%BE%E5%B1%AF%E6%9D%91%20%E9%9D%92%E6%B5%B7%E7%9C%81%E9%BB%84%E5%8D%97%E5%B7%9E%E5%90%8C%E4%BB%81%E5%B8%82%E9%9A%86%E5%8A%A1%E6%B2%B3%E4%B8%9C%E5%B2%B8%E5%90%BE%E5%B1%AF%E4%B8%8B%E5%BA%84&callnative=0"
+            "url": "https://uri.amap.com/search?keyword=%E5%90%BE%E5%B1%AF%E4%B8%8B%E5%AF%BA%E4%B8%8E%E5%90%BE%E5%B1%AF%E6%9D%91%20%E9%9D%92%E6%B5%B7%E7%9C%81%E9%BB%84%E5%8D%97%E5%B7%9E%E5%90%8C%E4%BB%81%E5%B8%82%E9%9A%86%E5%8A%A1%E6%B2%B3%E4%B8%9C%E5%B2%B8%E5%90%BE%E5%B1%AF%E4%B8%8B%E5%BA%84&callnative=1&src=qinggan-shanhu-roadbook"
           }
         ],
         "source_urls": [
@@ -1660,9 +1771,13 @@
       "links": [
         {
           "label": "高德查找",
-          "url": "https://uri.amap.com/search?keyword=%E5%90%BE%E5%B1%AF%E4%B8%8B%E5%AF%BA%E4%B8%8E%E5%90%BE%E5%B1%AF%E6%9D%91%20%E9%9D%92%E6%B5%B7%E7%9C%81%E9%BB%84%E5%8D%97%E5%B7%9E%E5%90%8C%E4%BB%81%E5%B8%82%E9%9A%86%E5%8A%A1%E6%B2%B3%E4%B8%9C%E5%B2%B8%E5%90%BE%E5%B1%AF%E4%B8%8B%E5%BA%84&callnative=0"
+          "url": "https://uri.amap.com/search?keyword=%E5%90%BE%E5%B1%AF%E4%B8%8B%E5%AF%BA&city=%E5%90%8C%E4%BB%81&src=qinggan-shanhu-roadbook&callnative=1"
         }
       ],
+      "amap": {
+        "query": "吾屯下寺",
+        "city": "同仁"
+      },
       "gallery": [
         "wutun-1",
         "wutun-2"
@@ -1716,13 +1831,13 @@
         "links": [
           {
             "label": "高德查址",
-            "url": "https://uri.amap.com/search?keyword=%E9%9D%92%E6%B5%B7%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86%20%E8%A5%BF%E5%AE%81%E5%B8%82%E5%9F%8E%E8%A5%BF%E5%8C%BA%E8%A5%BF%E5%85%B3%E5%A4%A7%E8%A1%9758%E5%8F%B7%EF%BC%8C%E6%96%B0%E5%AE%81%E5%B9%BF%E5%9C%BA%E4%B8%9C%E4%BE%A7&callnative=0"
+            "url": "https://uri.amap.com/search?keyword=%E9%9D%92%E6%B5%B7%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86%20%E8%A5%BF%E5%AE%81%E5%B8%82%E5%9F%8E%E8%A5%BF%E5%8C%BA%E8%A5%BF%E5%85%B3%E5%A4%A7%E8%A1%9758%E5%8F%B7%EF%BC%8C%E6%96%B0%E5%AE%81%E5%B9%BF%E5%9C%BA%E4%B8%9C%E4%BE%A7&callnative=1&src=qinggan-shanhu-roadbook"
           }
         ],
         "source_urls": [
           "https://www.qhnews.com/newscenter/system/2026/10/09/030619183.shtml",
           "https://www.qhnews.com/newscenter/system/2026/06/29/030575707.shtml",
-          "https://ditu.amap.com/place/B0GUBRPRRN"
+          "https://uri.amap.com/marker?poiid=B0GUBRPRRN&src=qinggan-shanhu-roadbook&callnative=1"
         ],
         "image_plan": [
           {
@@ -1762,9 +1877,13 @@
       "links": [
         {
           "label": "高德查找",
-          "url": "https://uri.amap.com/search?keyword=%E9%9D%92%E6%B5%B7%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86%20%E8%A5%BF%E5%AE%81%E5%B8%82%E5%9F%8E%E8%A5%BF%E5%8C%BA%E8%A5%BF%E5%85%B3%E5%A4%A7%E8%A1%9758%E5%8F%B7%EF%BC%8C%E6%96%B0%E5%AE%81%E5%B9%BF%E5%9C%BA%E4%B8%9C%E4%BE%A7&callnative=0"
+          "url": "https://uri.amap.com/search?keyword=%E9%9D%92%E6%B5%B7%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86%20%E6%96%B0%E5%AE%81%E5%B9%BF%E5%9C%BA&city=%E8%A5%BF%E5%AE%81&src=qinggan-shanhu-roadbook&callnative=1"
         }
       ],
+      "amap": {
+        "query": "青海省博物馆 新宁广场",
+        "city": "西宁"
+      },
       "gallery": [
         "qinghai-museum-1",
         "qinghai-museum-2"
@@ -1818,7 +1937,7 @@
         "links": [
           {
             "label": "高德查址",
-            "url": "https://uri.amap.com/search?keyword=%E6%B0%B4%E4%BA%95%E5%B7%B7%C2%B7%E5%B7%B7%E4%B8%AD%E4%BA%95%20%E8%A5%BF%E5%AE%81%E5%B8%82%E5%9F%8E%E4%B8%AD%E5%8C%BA%E6%B0%B4%E4%BA%95%E5%B7%B7%E5%8C%97%E5%8F%A3%E8%A5%BF%E4%BE%A7%E5%B7%B7%E4%B8%AD%E4%BA%95%E9%9B%86%E5%B8%82&callnative=0"
+            "url": "https://uri.amap.com/search?keyword=%E6%B0%B4%E4%BA%95%E5%B7%B7%C2%B7%E5%B7%B7%E4%B8%AD%E4%BA%95%20%E8%A5%BF%E5%AE%81%E5%B8%82%E5%9F%8E%E4%B8%AD%E5%8C%BA%E6%B0%B4%E4%BA%95%E5%B7%B7%E5%8C%97%E5%8F%A3%E8%A5%BF%E4%BE%A7%E5%B7%B7%E4%B8%AD%E4%BA%95%E9%9B%86%E5%B8%82&callnative=1&src=qinggan-shanhu-roadbook"
           }
         ],
         "source_urls": [
@@ -1856,9 +1975,13 @@
       "links": [
         {
           "label": "高德查找",
-          "url": "https://uri.amap.com/search?keyword=%E6%B0%B4%E4%BA%95%E5%B7%B7%C2%B7%E5%B7%B7%E4%B8%AD%E4%BA%95%20%E8%A5%BF%E5%AE%81%E5%B8%82%E5%9F%8E%E4%B8%AD%E5%8C%BA%E6%B0%B4%E4%BA%95%E5%B7%B7%E5%8C%97%E5%8F%A3%E8%A5%BF%E4%BE%A7%E5%B7%B7%E4%B8%AD%E4%BA%95%E9%9B%86%E5%B8%82&callnative=0"
+          "url": "https://uri.amap.com/search?keyword=%E6%B0%B4%E4%BA%95%E5%B7%B7%20%E5%B7%B7%E4%B8%AD%E4%BA%95&city=%E8%A5%BF%E5%AE%81&src=qinggan-shanhu-roadbook&callnative=1"
         }
       ],
+      "amap": {
+        "query": "水井巷 巷中井",
+        "city": "西宁"
+      },
       "gallery": [
         "shuijing-1",
         "shuijing-2"
@@ -1915,7 +2038,7 @@
         "links": [
           {
             "label": "高德查址",
-            "url": "https://uri.amap.com/search?keyword=%E9%BB%91%E9%A9%AC%E6%B2%B3%E6%99%AF%E5%8C%BA%E6%AD%A3%E8%A7%84%E8%A7%82%E6%99%AF%E7%82%B9%20%E5%85%B1%E5%92%8C%E5%8E%BF%E9%BB%91%E9%A9%AC%E6%B2%B3%E9%9B%86%E9%95%87%E4%BB%A5%E8%A5%BF%E7%BA%A62%E5%85%AC%E9%87%8C%E7%9A%84%E9%9D%92%E6%B5%B7%E6%B9%96%E6%B2%BF%E5%B2%B8%EF%BC%8C%E6%99%AF%E5%8C%BA%E6%B8%B8%E5%AE%A2%E6%9C%8D%E5%8A%A1%E9%A9%BF%E7%AB%99&callnative=0"
+            "url": "https://uri.amap.com/search?keyword=%E9%BB%91%E9%A9%AC%E6%B2%B3%E6%99%AF%E5%8C%BA%E6%AD%A3%E8%A7%84%E8%A7%82%E6%99%AF%E7%82%B9%20%E5%85%B1%E5%92%8C%E5%8E%BF%E9%BB%91%E9%A9%AC%E6%B2%B3%E9%9B%86%E9%95%87%E4%BB%A5%E8%A5%BF%E7%BA%A62%E5%85%AC%E9%87%8C%E7%9A%84%E9%9D%92%E6%B5%B7%E6%B9%96%E6%B2%BF%E5%B2%B8%EF%BC%8C%E6%99%AF%E5%8C%BA%E6%B8%B8%E5%AE%A2%E6%9C%8D%E5%8A%A1%E9%A9%BF%E7%AB%99&callnative=1&src=qinggan-shanhu-roadbook"
           }
         ],
         "source_urls": [
@@ -1946,9 +2069,14 @@
       "links": [
         {
           "label": "高德查找",
-          "url": "https://uri.amap.com/search?keyword=%E9%BB%91%E9%A9%AC%E6%B2%B3%E6%99%AF%E5%8C%BA%E6%AD%A3%E8%A7%84%E8%A7%82%E6%99%AF%E7%82%B9%20%E5%85%B1%E5%92%8C%E5%8E%BF%E9%BB%91%E9%A9%AC%E6%B2%B3%E9%9B%86%E9%95%87%E4%BB%A5%E8%A5%BF%E7%BA%A62%E5%85%AC%E9%87%8C%E7%9A%84%E9%9D%92%E6%B5%B7%E6%B9%96%E6%B2%BF%E5%B2%B8%EF%BC%8C%E6%99%AF%E5%8C%BA%E6%B8%B8%E5%AE%A2%E6%9C%8D%E5%8A%A1%E9%A9%BF%E7%AB%99&callnative=0"
+          "url": "https://uri.amap.com/search?keyword=%E9%BB%91%E9%A9%AC%E6%B2%B3%E6%99%AF%E5%8C%BA&city=%E5%85%B1%E5%92%8C&src=qinggan-shanhu-roadbook&callnative=1"
         }
       ],
+      "amap": {
+        "query": "黑马河景区",
+        "city": "共和",
+        "area_only": true
+      },
       "gallery": [
         "heimahe",
         "heimahe-second"
@@ -3782,7 +3910,7 @@
       "description": "面一人一碗，加肉2–3小盘一起分。辣椒另放，二细或三细都好入口。",
       "price": "20–35元/人早餐；正餐35–60元",
       "where": "酒店附近正规面馆；马子禄大众巷店作早午候选，勿安排深夜。",
-      "url": "https://www.amap.com/place/B03A30AC6V"
+      "url": "https://uri.amap.com/marker?poiid=B03A30AC6V&src=qinggan-shanhu-roadbook&callnative=1"
     },
     {
       "name": "藏式牦牛汤锅",
@@ -3855,20 +3983,18 @@
         "entry": "TFU票面指定航站楼出发层；返程约定到达出口外合法接车区。",
         "image_plan": [
           {
-            "asset_id": "tfu-1",
-            "view": "2021年4月30日天府机场建筑航拍",
-            "caption": "据实拍生成 · 2021年4月30日天府机场建筑航拍",
-            "actual_subject": "成都天府国际机场整体建筑与机坪历史实拍；不指定本团航站楼或上/下客门",
-            "source_url": "https://www.xinhuanet.com/2021-06/27/c_1127602704.htm",
-            "status": "generated_verified"
+            "subject": "成都天府国际机场航站区",
+            "view": "TFU实际航站楼外观与标识",
+            "asset_id": null,
+            "caption": "TFU实际航站楼外观与标识；需对应实拍后重绘",
+            "status": "reference_required"
           },
           {
-            "asset_id": "tfu-2",
-            "view": "2021年6月27日T2自助值机实拍",
-            "caption": "据实拍生成 · 2021年6月27日T2自助值机实拍",
-            "actual_subject": "T2自助值机操作场景历史参考；人物口罩为原照片时代记录，航站楼、柜台与办理条件均需按实际票面复核，不作为当前集合点",
-            "source_url": "https://www.xinhuanet.com/2021-06/27/c_1127602704.htm",
-            "status": "generated_verified"
+            "subject": "成都天府国际机场航站区",
+            "view": "TFU陆侧交通接驳标识，避免虚构登机口",
+            "asset_id": null,
+            "caption": "TFU陆侧交通接驳标识，避免虚构登机口；需独立实拍后重绘",
+            "status": "reference_required"
           }
         ],
         "source_urls": [
@@ -3886,20 +4012,18 @@
         "entry": "LHW实际到达航站楼指定出口与停车接车区。",
         "image_plan": [
           {
-            "asset_id": "lhw-1",
-            "view": "2025年9月投运半年时的T3外景",
-            "caption": "据实拍生成 · 2025年9月投运半年时的T3外景",
-            "actual_subject": "中川机场T3启用后实际外景；不是T1/T2，也不是效果图。仅用于机场环境识别，车辆集合门牌须到达后与司机对表",
-            "source_url": "https://gansu.gansudaily.com.cn/system/2025/09/21/031250739.shtml",
-            "status": "generated_verified"
+            "subject": "兰州中川国际机场到达区",
+            "view": "LHW实际航站楼外立面与名称",
+            "asset_id": null,
+            "caption": "LHW实际航站楼外立面与名称；需对应实拍后重绘",
+            "status": "reference_required"
           },
           {
-            "asset_id": "lhw-2",
-            "view": "2025年3月20日T3投用首日实际大厅",
-            "caption": "据实拍生成 · 2025年3月20日T3投用首日实际大厅",
-            "actual_subject": "T3投用首日值机大厅实拍参考；人物与排队为历史场景，不承诺当日柜台、等候时间或到达出口",
-            "source_url": "https://www.gsjb.com/system/2025/03/20/031156397.shtml",
-            "status": "generated_verified"
+            "subject": "兰州中川国际机场到达区",
+            "view": "同一机场合法接车区/接驳指示实拍",
+            "asset_id": null,
+            "caption": "同一机场合法接车区/接驳指示实拍；需独立实拍后重绘",
+            "status": "reference_required"
           }
         ],
         "source_urls": [
@@ -3918,20 +4042,19 @@
         "entry": "兰州市城关区中山桥南侧临河步道入口。",
         "image_plan": [
           {
+            "subject": "兰州中山桥",
+            "view": "从黄河南岸看钢桥与白塔山的宽幅",
             "asset_id": "lanzhou",
-            "view": "黄河南岸广场斜看中山桥与白塔山",
-            "caption": "据实拍生成 · 水彩旅行写生 · 黄河南岸广场斜看中山桥与白塔山",
-            "actual_subject": "兰州中山桥、黄河与白塔山",
-            "source_url": "https://xgs.newgscloud.com/pages/2024/09/14/c6e038dc05fc4ef6a2ba16b98d5cae2d.html",
-            "status": "generated_verified"
+            "caption": "从黄河南岸看钢桥与白塔山的宽幅；据实拍生成",
+            "status": "existing_generated",
+            "source_url": "https://xgs.newgscloud.com/pages/2024/09/14/c6e038dc05fc4ef6a2ba16b98d5cae2d.html"
           },
           {
+            "subject": "兰州中山桥",
+            "view": "铁桥钢桁架与河面近景；必须来自中山桥另一独立视角",
             "asset_id": "lanzhou-second",
-            "view": "从桥面正面望向钢架拱与行人",
-            "caption": "据实拍生成 · 从桥面正面望向钢架拱与行人",
-            "actual_subject": "历史桥面独立视角参考，与黄河远景主图不同；不作为当日人流或落客口证明",
-            "source_url": "https://k.sina.cn/article_5097050290_12fced0b2001001asy.html",
-            "status": "generated_verified"
+            "caption": "铁桥钢桁架与河面近景；必须来自中山桥另一独立视角；需独立实拍后重绘",
+            "status": "generation_pending"
           }
         ],
         "source_urls": [
@@ -3949,20 +4072,19 @@
         "entry": "夏河县拉卜楞镇拉卜楞寺景区游客接待处。",
         "image_plan": [
           {
+            "subject": "拉卜楞寺",
+            "view": "寺院群与夏河山谷真实全景",
             "asset_id": "labrang",
-            "view": "山坡俯瞰谷地寺院全景",
-            "caption": "据实拍生成 · 水彩旅行写生 · 山坡俯瞰谷地寺院全景",
-            "actual_subject": "甘肃夏河拉卜楞寺与大夏河谷地",
-            "source_url": "https://www.xiahe.gov.cn/info/1160/5088.htm",
-            "status": "generated_verified"
+            "caption": "寺院群与夏河山谷真实全景；据实拍生成",
+            "status": "existing_generated",
+            "source_url": "https://www.xiahe.gov.cn/info/1160/5088.htm"
           },
           {
-            "asset_id": "temple-detail",
-            "view": "廊道内部透视：经轮左侧、步道右侧",
-            "caption": "据实拍生成 · 水彩旅行写生 · 廊道内部透视：经轮左侧、步道右侧",
-            "actual_subject": "夏河拉卜楞寺转经廊彩绘经轮与木构细节",
-            "source_url": "https://www.sohu.com/a/713729889_407180",
-            "status": "generated_verified"
+            "subject": "拉卜楞寺",
+            "view": "拉卜楞寺转经廊/经筒独立近景，不能借用隆务或其他寺院",
+            "asset_id": null,
+            "caption": "拉卜楞寺转经廊/经筒独立近景，不能借用隆务或其他寺院；需独立实拍后重绘",
+            "status": "reference_required"
           }
         ],
         "source_urls": [
@@ -3980,20 +4102,19 @@
         "entry": "甘加镇沿线由司机核实的合法开放停车处；出发前补具体定位。",
         "image_plan": [
           {
+            "subject": "甘加草原",
+            "view": "同主体草甸、村落与远山宽幅",
             "asset_id": "ganjia",
-            "view": "轻俯视草甸、弧形栈道与白帐篷",
-            "caption": "据实拍生成 · 水彩旅行写生 · 轻俯视草甸、弧形栈道与白帐篷",
-            "actual_subject": "甘加草原文旅图片中的帐篷营地与木栈道，非收费入口指引",
-            "source_url": "https://www.tibet.cn/cn/news/zcdt/202308/t20230822_7471185.html",
-            "status": "generated_verified"
+            "caption": "同主体草甸、村落与远山宽幅；据实拍生成",
+            "status": "existing_generated",
+            "source_url": "https://www.tibet.cn/cn/news/zcdt/202308/t20230822_7471185.html"
           },
           {
+            "subject": "甘加草原",
+            "view": "甘加另一独立道路许可观景角度，保留白石崖实际相对位置",
             "asset_id": "ganjia-second",
-            "view": "白石崖、八角城与耕地的航拍独立视角",
-            "caption": "据实拍生成 · 白石崖、八角城与耕地的航拍独立视角",
-            "actual_subject": "甘加八角城和白石崖航拍景观参考；不表示主线进入古城收费区或开放无人机飞行",
-            "source_url": "https://news.rednet.cn/content/2019/06/22/5608370.html",
-            "status": "generated_verified"
+            "caption": "甘加另一独立道路许可观景角度，保留白石崖实际相对位置；需独立实拍后重绘",
+            "status": "generation_pending"
           }
         ],
         "source_urls": [
@@ -4012,20 +4133,19 @@
         "entry": "同仁市隆务镇德合隆南路隆务寺接待入口。",
         "image_plan": [
           {
+            "subject": "同仁隆务寺",
+            "view": "隆务寺彩檐黄墙与门庭",
             "asset_id": "longwu",
-            "view": "山门近侧仰视彩檐、黄墙与石狮",
-            "caption": "据实拍生成 · 水彩旅行写生 · 山门近侧仰视彩檐、黄墙与石狮",
-            "actual_subject": "青海同仁隆务寺山门，张添福实拍所示视角",
-            "source_url": "https://www.tibetcul.com/zhuanti/whzt/42537.html",
-            "status": "generated_verified"
+            "caption": "隆务寺彩檐黄墙与门庭；据实拍生成",
+            "status": "existing_generated",
+            "source_url": "https://www.tibetcul.com/zhuanti/whzt/42537.html"
           },
           {
+            "subject": "同仁隆务寺",
+            "view": "同一寺院门外街巷与入口独立实拍；殿内须有拍摄许可",
             "asset_id": "longwu-second",
-            "view": "院内门廊、经轮与后方殿堂的独立近景",
-            "caption": "据实拍生成 · 院内门廊、经轮与后方殿堂的独立近景",
-            "actual_subject": "隆务寺院落景观参考；不作为售票入口或殿堂开放证据",
-            "source_url": "https://www.tibetcul.com/zhuanti/whzt/42537.html",
-            "status": "generated_verified"
+            "caption": "同一寺院门外街巷与入口独立实拍；殿内须有拍摄许可；需独立实拍后重绘",
+            "status": "generation_pending"
           }
         ],
         "source_urls": [
@@ -4043,20 +4163,18 @@
         "entry": "西宁市城北区生物科技产业园区经二路36号，核对青海藏文化博物院。",
         "image_plan": [
           {
+            "subject": "青海藏文化博物院",
+            "view": "确为该院的建筑与馆名",
             "asset_id": "museum",
-            "view": "历史建筑正面与花坛",
-            "caption": "据实拍生成 · 历史建筑正面与花坛",
-            "actual_subject": "2016年报道历史外观参考；不代表当前入口或新馆房貌",
-            "source_url": "https://paper.people.com.cn/rmrbhwb/html/2016-03/26/content_1664345.htm",
-            "status": "generated_verified"
+            "caption": "确为该院的建筑与馆名；需对应实拍后重绘",
+            "status": "generation_pending"
           },
           {
+            "subject": "青海藏文化博物院",
+            "view": "获准拍摄的藏文化展陈/长卷细节；不得使用青海省博物馆替代",
             "asset_id": "museum-second",
-            "view": "展厅内墙长卷与室内透视",
-            "caption": "据实拍生成 · 展厅内墙长卷与室内透视",
-            "actual_subject": "依据2024年展厅实拍再绘，只表达展览空间氛围，不作展品细节复制",
-            "source_url": "https://wlt.xizang.gov.cn/xwzx_69/wlyw/wldt/202504/t20250418_473859.html",
-            "status": "generated_verified"
+            "caption": "获准拍摄的藏文化展陈/长卷细节；不得使用青海省博物馆替代；需独立实拍后重绘",
+            "status": "generation_pending"
           }
         ],
         "source_urls": [
@@ -4075,20 +4193,18 @@
         "entry": "青海湖二郎剑景区游客中心正规入园口。",
         "image_plan": [
           {
-            "asset_id": "hero",
-            "view": "近岸平视：草甸前景、窄湖带与大幅云天",
-            "caption": "据实拍生成 · 水彩旅行写生 · 近岸平视：草甸前景、窄湖带与大幅云天",
-            "actual_subject": "青海湖近岸草甸与湖面，原实拍未提供精确入口定位",
-            "source_url": "https://bbs.zol.com.cn/dcbbs/d14_163664_0.html",
-            "status": "generated_verified"
+            "subject": "青海湖二郎剑景区",
+            "view": "二郎剑实际湖岸与开放步道，不用泛青海湖照片冒充入口",
+            "asset_id": null,
+            "caption": "二郎剑实际湖岸与开放步道，不用泛青海湖照片冒充入口；需对应实拍后重绘",
+            "status": "reference_required"
           },
           {
-            "asset_id": "hero-second",
-            "view": "湖岸标石与雪山湖面的独立地面视角",
-            "caption": "据实拍生成 · 湖岸标石与雪山湖面的独立地面视角",
-            "actual_subject": "历史湖岸景观参考，保留原片雪山状态；不表示夏季必有积雪或标石为实际集合入口",
-            "source_url": "https://westernchinatour.com/seikai/Qinghai-Lake.html",
-            "status": "generated_verified"
+            "subject": "青海湖二郎剑景区",
+            "view": "二郎剑游客中心或景区方向指示独立角度",
+            "asset_id": null,
+            "caption": "二郎剑游客中心或景区方向指示独立角度；需独立实拍后重绘",
+            "status": "reference_required"
           }
         ],
         "source_urls": [
@@ -4107,20 +4223,19 @@
         "entry": "黑马河镇已确认酒店；本线候选旺湖酒店黑马河镇店，实际门牌以订单为准。",
         "image_plan": [
           {
+            "subject": "黑马河镇及其湖岸关系",
+            "view": "黑马河实景日出仅作周边景观参考",
             "asset_id": "heimahe",
-            "view": "西岸平视向东看日出、湖面与岸边人群",
-            "caption": "据实拍生成 · 水彩旅行写生 · 西岸平视向东看日出、湖面与岸边人群",
-            "actual_subject": "青海湖黑马河日出报道实拍湖岸场景，不保证实时天气",
-            "source_url": "https://www.qhnews.com/qhly/system/2025/06/06/030405372.shtml",
-            "status": "generated_verified"
+            "caption": "黑马河实景日出仅作周边景观参考；据实拍生成",
+            "status": "existing_generated",
+            "source_url": "https://www.qhnews.com/qhly/system/2025/06/06/030405372.shtml"
           },
           {
-            "asset_id": "heimahe-second",
-            "view": "黑马河生态观景点湖岸与设施的航拍独立视角",
-            "caption": "据实拍生成 · 黑马河生态观景点湖岸与设施的航拍独立视角",
-            "actual_subject": "实际为黑马河生态观景点航拍，和原黑马河日出图为独立视角；历史景观参考不作导航、入口布局或无人机许可证明",
-            "source_url": "https://www.tibet3.com/news/zangqu/qh/2026-07/07/content_500495908.html",
-            "status": "generated_verified"
+            "subject": "黑马河镇及其湖岸关系",
+            "view": "黑马河镇道路与实际候选酒店外观，不能拿日出图当房间视野",
+            "asset_id": null,
+            "caption": "黑马河镇道路与实际候选酒店外观，不能拿日出图当房间视野；需独立实拍后重绘",
+            "status": "reference_required"
           }
         ],
         "source_urls": [
@@ -4138,20 +4253,19 @@
         "entry": "乌兰县茶卡镇茶卡盐湖景区游客中心。",
         "image_plan": [
           {
+            "subject": "茶卡盐湖景区",
+            "view": "盐面与镜面全景",
             "asset_id": "chaka",
-            "view": "平视远山与镜面倒影，保留实拍两位远处游客",
-            "caption": "据实拍生成 · 水彩旅行写生 · 平视远山与镜面倒影，保留实拍两位远处游客",
-            "actual_subject": "茶卡盐湖实拍中的雪山与倒影；历史景观参考，不保证夏季雪况",
-            "source_url": "https://j.people.com.cn/n3/2021/0714/c94475-9871910.html",
-            "status": "generated_verified"
+            "caption": "盐面与镜面全景；据实拍生成",
+            "status": "existing_generated",
+            "source_url": "https://j.people.com.cn/n3/2021/0714/c94475-9871910.html"
           },
           {
+            "subject": "茶卡盐湖景区",
+            "view": "茶卡盐湖真实小火车/步道另一独立视角；不能用天空壹号",
             "asset_id": "chaka-second",
-            "view": "黄色小火车侧面与盐湖倒影",
-            "caption": "据实拍生成 · 黄色小火车侧面与盐湖倒影",
-            "actual_subject": "实拍黄色列车侧面视角；景观参考不保证当期车型、班次或天气",
-            "source_url": "https://www.chakasl.com/pc/dynamics/detail/2551.html",
-            "status": "generated_verified"
+            "caption": "茶卡盐湖真实小火车/步道另一独立视角；不能用天空壹号；需独立实拍后重绘",
+            "status": "generation_pending"
           }
         ],
         "source_urls": [
@@ -4171,20 +4285,18 @@
         "entry": "湟源县日月藏族乡日月山景区游客中心正规入口。",
         "image_plan": [
           {
+            "subject": "日月山景区",
+            "view": "日月山实际山口与亭阁全景",
             "asset_id": "riyue",
-            "view": "日月山标石、草坡与山顶亭台全景",
-            "caption": "据实拍生成 · 日月山标石、草坡与山顶亭台全景",
-            "actual_subject": "日月山真实山脚视角；历史景观参考，不证明当前票务或开放区域",
-            "source_url": "https://dp.pconline.com.cn/photo/list_3395251.html",
-            "status": "generated_verified"
+            "caption": "日月山实际山口与亭阁全景；需对应实拍后重绘",
+            "status": "generation_pending"
           },
           {
+            "subject": "日月山景区",
+            "view": "游客中心至近处开放步道的另一实拍角度",
             "asset_id": "riyue-second",
-            "view": "亭台与圆形石台、经幡的独立近景",
-            "caption": "据实拍生成 · 亭台与圆形石台、经幡的独立近景",
-            "actual_subject": "日月山亭台近景参考；与山脚标石图为独立视角",
-            "source_url": "https://www.visitourchina.com/xining/attraction/riyue-mountain.html",
-            "status": "generated_verified"
+            "caption": "游客中心至近处开放步道的另一实拍角度；需独立实拍后重绘",
+            "status": "generation_pending"
           }
         ],
         "source_urls": [
@@ -4204,20 +4316,18 @@
         "entry": "XNN票面指定航站楼出发层。",
         "image_plan": [
           {
-            "asset_id": "xnn-1",
-            "view": "2025年8月启用日T3外部与机场后方山体",
-            "caption": "据实拍生成 · 2025年8月启用日T3外部与机场后方山体",
-            "actual_subject": "曹家堡T3启用时实际外景，不是已停用T2；仅为机场环境参考，不作具体值机口、落客层或进场路线证明",
-            "source_url": "https://www.cnr.cn/xzpd/20250808/t20250808_527309433.shtml",
-            "status": "generated_verified"
+            "subject": "西宁曹家堡国际机场",
+            "view": "实际航站楼陆侧外观与名称",
+            "asset_id": null,
+            "caption": "实际航站楼陆侧外观与名称；需对应实拍后重绘",
+            "status": "reference_required"
           },
           {
-            "asset_id": "xnn-2",
-            "view": "2025年8月7日出发大厅实景与主题雕塑",
-            "caption": "据实拍生成 · 2025年8月7日出发大厅实景与主题雕塑",
-            "actual_subject": "T3实际出发大厅及当时中华水塔主题雕塑/雪豹形象；布置为历史实拍，不能据此约定当前集合位置或承诺雕塑仍在原处",
-            "source_url": "https://www.cnr.cn/xzpd/20250808/t20250808_527309433.shtml",
-            "status": "generated_verified"
+            "subject": "西宁曹家堡国际机场",
+            "view": "同一机场出发/值机指示，避开未经核实的航站楼号码",
+            "asset_id": null,
+            "caption": "同一机场出发/值机指示，避开未经核实的航站楼号码；需独立实拍后重绘",
+            "status": "reference_required"
           }
         ],
         "source_urls": [
@@ -4236,20 +4346,19 @@
         "entry": "全季酒店兰州中山桥张掖路步行街店，城关区张掖路29号。",
         "image_plan": [
           {
+            "subject": "兰州张掖路酒店片区",
+            "view": "兰州中山桥周边城市景观参考，非房型",
             "asset_id": "lanzhou",
-            "view": "黄河南岸广场斜看中山桥与白塔山",
-            "caption": "据实拍生成 · 水彩旅行写生 · 黄河南岸广场斜看中山桥与白塔山",
-            "actual_subject": "兰州中山桥、黄河与白塔山",
-            "source_url": "https://xgs.newgscloud.com/pages/2024/09/14/c6e038dc05fc4ef6a2ba16b98d5cae2d.html",
-            "status": "generated_verified"
+            "caption": "兰州中山桥周边城市景观参考，非房型；据实拍生成",
+            "status": "existing_generated",
+            "source_url": "https://xgs.newgscloud.com/pages/2024/09/14/c6e038dc05fc4ef6a2ba16b98d5cae2d.html"
           },
           {
-            "asset_id": "lanzhou-second",
-            "view": "从桥面正面望向钢架拱与行人",
-            "caption": "据实拍生成 · 从桥面正面望向钢架拱与行人",
-            "actual_subject": "历史桥面独立视角参考，与黄河远景主图不同；不作为当日人流或落客口证明",
-            "source_url": "https://k.sina.cn/article_5097050290_12fced0b2001001asy.html",
-            "status": "generated_verified"
+            "subject": "兰州张掖路酒店片区",
+            "view": "该全季门店真实外观或接待大堂，不能由通用酒店图生成",
+            "asset_id": null,
+            "caption": "该全季门店真实外观或接待大堂，不能由通用酒店图生成；需独立实拍后重绘",
+            "status": "reference_required"
           }
         ],
         "source_urls": [
@@ -4267,20 +4376,19 @@
         "entry": "夏河玖盛国际饭店，拉卜楞镇人民西街29号；以订单确认为准。",
         "image_plan": [
           {
+            "subject": "夏河玖盛国际饭店与拉卜楞镇",
+            "view": "拉卜楞镇/寺院周边景观参考，非客房",
             "asset_id": "labrang",
-            "view": "山坡俯瞰谷地寺院全景",
-            "caption": "据实拍生成 · 水彩旅行写生 · 山坡俯瞰谷地寺院全景",
-            "actual_subject": "甘肃夏河拉卜楞寺与大夏河谷地",
-            "source_url": "https://www.xiahe.gov.cn/info/1160/5088.htm",
-            "status": "generated_verified"
+            "caption": "拉卜楞镇/寺院周边景观参考，非客房；据实拍生成",
+            "status": "existing_generated",
+            "source_url": "https://www.xiahe.gov.cn/info/1160/5088.htm"
           },
           {
-            "asset_id": "temple-detail",
-            "view": "廊道内部透视：经轮左侧、步道右侧",
-            "caption": "据实拍生成 · 水彩旅行写生 · 廊道内部透视：经轮左侧、步道右侧",
-            "actual_subject": "夏河拉卜楞寺转经廊彩绘经轮与木构细节",
-            "source_url": "https://www.sohu.com/a/713729889_407180",
-            "status": "generated_verified"
+            "subject": "夏河玖盛国际饭店与拉卜楞镇",
+            "view": "玖盛国际饭店对应门店外立面与入口实拍",
+            "asset_id": null,
+            "caption": "玖盛国际饭店对应门店外立面与入口实拍；需独立实拍后重绘",
+            "status": "reference_required"
           }
         ],
         "source_urls": [
@@ -4298,20 +4406,18 @@
         "entry": "汉庭酒店同仁迎宾大道店，北出口加油站东北侧约150米资料位置。",
         "image_plan": [
           {
-            "asset_id": "longwu",
-            "view": "山门近侧仰视彩檐、黄墙与石狮",
-            "caption": "据实拍生成 · 水彩旅行写生 · 山门近侧仰视彩檐、黄墙与石狮",
-            "actual_subject": "青海同仁隆务寺山门，张添福实拍所示视角",
-            "source_url": "https://www.tibetcul.com/zhuanti/whzt/42537.html",
-            "status": "generated_verified"
+            "subject": "同仁迎宾大道汉庭门店",
+            "view": "同仁城市景观仅作城市参考，需标实际主体",
+            "asset_id": null,
+            "caption": "同仁城市景观仅作城市参考，需标实际主体；需对应实拍后重绘",
+            "status": "reference_required"
           },
           {
-            "asset_id": "longwu-second",
-            "view": "院内门廊、经轮与后方殿堂的独立近景",
-            "caption": "据实拍生成 · 院内门廊、经轮与后方殿堂的独立近景",
-            "actual_subject": "隆务寺院落景观参考；不作为售票入口或殿堂开放证据",
-            "source_url": "https://www.tibetcul.com/zhuanti/whzt/42537.html",
-            "status": "generated_verified"
+            "subject": "同仁迎宾大道汉庭门店",
+            "view": "该汉庭门店外观与酒店入口独立实拍",
+            "asset_id": null,
+            "caption": "该汉庭门店外观与酒店入口独立实拍；需独立实拍后重绘",
+            "status": "reference_required"
           }
         ],
         "source_urls": [
@@ -4329,20 +4435,19 @@
         "entry": "全季酒店西宁大十字店，城中区东大街53号。",
         "image_plan": [
           {
+            "subject": "西宁大十字全季与周边",
+            "view": "西宁市区街巷作周边参考，非门店",
             "asset_id": "xining",
-            "view": "沿街平视：街市、摊位与人流纵深",
-            "caption": "据实拍生成 · 水彩旅行写生 · 沿街平视：街市、摊位与人流纵深",
-            "actual_subject": "西宁下南关街市井街景，不表示某一具体店面",
-            "source_url": "https://www.qhnews.com/newscenter/system/2024/03/25/030183959.shtml",
-            "status": "generated_verified"
+            "caption": "西宁市区街巷作周边参考，非门店；据实拍生成",
+            "status": "existing_generated",
+            "source_url": "https://www.qhnews.com/newscenter/system/2024/03/25/030183959.shtml"
           },
           {
-            "asset_id": "xining-second",
-            "view": "下南关街市集纵深与灯笼、摊棚",
-            "caption": "据实拍生成 · 下南关街市集纵深与灯笼、摊棚",
-            "actual_subject": "实际拍摄对象为西宁下南关街；不能当莫家街或具体餐馆图片，招牌不承担信息功能",
-            "source_url": "https://www.qhnews.com/newscenter/system/2026/06/23/030572959.shtml",
-            "status": "generated_verified"
+            "subject": "西宁大十字全季与周边",
+            "view": "该全季门店真实入口及东大街道路标识",
+            "asset_id": null,
+            "caption": "该全季门店真实入口及东大街道路标识；需独立实拍后重绘",
+            "status": "reference_required"
           }
         ],
         "source_urls": [
@@ -4360,20 +4465,19 @@
         "entry": "兰州市城关区南关民族风味一条街实际营业餐馆。",
         "image_plan": [
           {
+            "subject": "兰州南关餐饮片区",
+            "view": "牛肉面菜式参考，非店家出品",
             "asset_id": "noodles",
-            "view": "斜俯视牛肉面碗特写，后方牛肉小碟入画",
-            "caption": "据实拍生成 · 水彩旅行写生 · 斜俯视牛肉面碗特写，后方牛肉小碟入画",
-            "actual_subject": "兰州牛肉面菜式：清汤、萝卜、面条、蒜苗香菜与辣油",
-            "source_url": "https://www.sohu.com/a/548007639_121106869",
-            "status": "generated_verified"
+            "caption": "牛肉面菜式参考，非店家出品；据实拍生成",
+            "status": "existing_generated",
+            "source_url": "https://www.sohu.com/a/548007639_121106869"
           },
           {
-            "asset_id": "handgrab",
-            "view": "斜俯视白盘带骨熟羊肉",
-            "caption": "据实拍生成 · 水彩旅行写生 · 斜俯视白盘带骨熟羊肉",
-            "actual_subject": "青海手抓羊肉菜式参考；不表示特定店铺出品",
-            "source_url": "https://www.guide.gov.cn/gdly/tsms/content_412479",
-            "status": "generated_verified"
+            "subject": "兰州南关餐饮片区",
+            "view": "南关餐饮街区店招与步行环境真实照片",
+            "asset_id": null,
+            "caption": "南关餐饮街区店招与步行环境真实照片；需独立实拍后重绘",
+            "status": "reference_required"
           }
         ],
         "source_urls": [
@@ -4391,20 +4495,19 @@
         "entry": "夏河县拉卜楞镇珠穆朗玛音乐藏餐吧当前营业门店。",
         "image_plan": [
           {
+            "subject": "夏河珠穆朗玛音乐藏餐吧",
+            "view": "藏式牦牛汤锅菜式参考，不证明该店当天出品",
             "asset_id": "tibetan",
-            "view": "斜俯视铜制烟囱火锅与掀盖动作、涮肉和蔬菜桌面",
-            "caption": "据实拍生成 · 水彩旅行写生 · 斜俯视铜制烟囱火锅与掀盖动作、涮肉和蔬菜桌面",
-            "actual_subject": "夏河餐馆介绍实拍中的藏式铜锅及涮肉桌面，不表示餐馆当前菜式或报价",
-            "source_url": "https://www.xiahe.gov.cn/info/1163/41308.htm",
-            "status": "generated_verified"
+            "caption": "藏式牦牛汤锅菜式参考，不证明该店当天出品；据实拍生成",
+            "status": "existing_generated",
+            "source_url": "https://www.xiahe.gov.cn/info/1163/41308.htm"
           },
           {
-            "asset_id": "juema",
-            "view": "花瓷碗中白米饭、蕨麻与酥油的菜式近景",
-            "caption": "据实拍生成 · 菜式参考",
-            "actual_subject": "甘南蕨麻米饭菜式参考，照片实际出自合作市旅游资料；不表示夏河某店出品",
-            "source_url": "https://www.hezuo.gov.cn/info/1189/65067.htm",
-            "status": "generated_verified"
+            "subject": "夏河珠穆朗玛音乐藏餐吧",
+            "view": "该门店真实招牌/堂食环境，未核实前不画虚构室内",
+            "asset_id": null,
+            "caption": "该门店真实招牌/堂食环境，未核实前不画虚构室内；需独立实拍后重绘",
+            "status": "reference_required"
           }
         ],
         "source_urls": [
@@ -4422,20 +4525,18 @@
         "entry": "同仁市德合隆南路隆务寺周边明码标价餐馆。",
         "image_plan": [
           {
-            "asset_id": "mianpian",
-            "view": "红汤汁中不规则揪面片、肉片与蔬菜的菜式近景",
-            "caption": "据实拍生成 · 菜式参考",
-            "actual_subject": "依据图中炒/烩尕面片形式绘制，不代表汤面片的所有做法或某店出品",
-            "source_url": "https://www.gonghe.gov.cn/hnywlj__xwzx/hnyw/content_1013649156",
-            "status": "generated_verified"
+            "subject": "同仁德合隆路餐饮片区",
+            "view": "同仁真实街巷/餐馆外观，不能用西宁街景",
+            "asset_id": null,
+            "caption": "同仁真实街巷/餐馆外观，不能用西宁街景；需对应实拍后重绘",
+            "status": "reference_required"
           },
           {
-            "asset_id": "handgrab",
-            "view": "斜俯视白盘带骨熟羊肉",
-            "caption": "据实拍生成 · 水彩旅行写生 · 斜俯视白盘带骨熟羊肉",
-            "actual_subject": "青海手抓羊肉菜式参考；不表示特定店铺出品",
-            "source_url": "https://www.guide.gov.cn/gdly/tsms/content_412479",
-            "status": "generated_verified"
+            "subject": "同仁德合隆路餐饮片区",
+            "view": "对应热汤面片菜式参考；须独立于店家环境标注",
+            "asset_id": null,
+            "caption": "对应热汤面片菜式参考；须独立于店家环境标注；需独立实拍后重绘",
+            "status": "reference_required"
           }
         ],
         "source_urls": [
@@ -4455,20 +4556,19 @@
         "entry": "西宁市城中区莫家街与大十字周边实际营业店，按当天地图定位。",
         "image_plan": [
           {
-            "asset_id": "niangpi",
-            "view": "宽条黄酿皮、面筋与酸辣调味的菜式近景",
-            "caption": "据实拍生成 · 菜式参考",
-            "actual_subject": "青海酿皮菜式参考，不代表所推荐店家实际出品；宽黄皮、面筋和调味与参考一致",
-            "source_url": "https://www.gonghe.gov.cn/hnywlj__xwzx/hnyw/content_1013649156",
-            "status": "generated_verified"
+            "subject": "西宁莫家街餐饮片区",
+            "view": "青海手抓羊肉菜式参考",
+            "asset_id": "handgrab",
+            "caption": "青海手抓羊肉菜式参考；据实拍生成",
+            "status": "existing_generated",
+            "source_url": "https://www.guide.gov.cn/gdly/tsms/content_412479"
           },
           {
-            "asset_id": "tianpei",
-            "view": "白瓷碗中湿润发酵谷粒的菜式近景",
-            "caption": "据实拍生成 · 菜式参考",
-            "actual_subject": "青海甜醅菜式参考，不代表所推荐店家实际出品；保留发酵谷粒形态，不画成酸奶/米布丁",
-            "source_url": "https://www.gonghe.gov.cn/hnywlj__xwzx/hnyw/content_1013649156",
-            "status": "generated_verified"
+            "subject": "西宁莫家街餐饮片区",
+            "view": "莫家街实际店招与街巷独立照片；不以泛西宁街景作精确入口",
+            "asset_id": null,
+            "caption": "莫家街实际店招与街巷独立照片；不以泛西宁街景作精确入口；需独立实拍后重绘",
+            "status": "reference_required"
           }
         ],
         "source_urls": [
@@ -4487,20 +4587,19 @@
         "entry": "乌兰县茶卡镇盐湖路附近正规餐馆，司机确认可停车处。",
         "image_plan": [
           {
+            "subject": "茶卡镇盐湖路餐饮",
+            "view": "手抓羊肉仅作菜式参考，不称该店出品",
             "asset_id": "handgrab",
-            "view": "斜俯视白盘带骨熟羊肉",
-            "caption": "据实拍生成 · 水彩旅行写生 · 斜俯视白盘带骨熟羊肉",
-            "actual_subject": "青海手抓羊肉菜式参考；不表示特定店铺出品",
-            "source_url": "https://www.guide.gov.cn/gdly/tsms/content_412479",
-            "status": "generated_verified"
+            "caption": "手抓羊肉仅作菜式参考，不称该店出品；据实拍生成",
+            "status": "existing_generated",
+            "source_url": "https://www.guide.gov.cn/gdly/tsms/content_412479"
           },
           {
-            "asset_id": "mianpian",
-            "view": "红汤汁中不规则揪面片、肉片与蔬菜的菜式近景",
-            "caption": "据实拍生成 · 菜式参考",
-            "actual_subject": "依据图中炒/烩尕面片形式绘制，不代表汤面片的所有做法或某店出品",
-            "source_url": "https://www.gonghe.gov.cn/hnywlj__xwzx/hnyw/content_1013649156",
-            "status": "generated_verified"
+            "subject": "茶卡镇盐湖路餐饮",
+            "view": "茶卡镇实际街道/餐馆招牌；不使用黑马河照片替代",
+            "asset_id": null,
+            "caption": "茶卡镇实际街道/餐馆招牌；不使用黑马河照片替代；需独立实拍后重绘",
+            "status": "reference_required"
           }
         ],
         "source_urls": [
@@ -4519,24 +4618,22 @@
         "entry": "临夏市红园路—团结路市中心实际已确认酒店门店。",
         "image_plan": [
           {
-            "asset_id": "linxia-1",
-            "view": "八坊十三巷民居院落的2026年独立实拍",
-            "caption": "据实拍生成 · 八坊十三巷民居院落的2026年独立实拍",
-            "actual_subject": "实际对象为临夏八坊十三巷民居院落，只作当地住宿片区附近人文环境参考，不表示酒店房貌、预约入户或本团必访院落",
-            "source_url": "https://local.cctv.cn/2026/04/24/ARTId1qXxH16rzXnzxp3aLAF260424.shtml",
-            "status": "generated_verified"
+            "subject": "临夏市中心住宿片区",
+            "view": "临夏红园路/团结路城市环境，非兰州",
+            "asset_id": null,
+            "caption": "临夏红园路/团结路城市环境，非兰州；需对应实拍后重绘",
+            "status": "reference_required"
           },
           {
-            "asset_id": "linxia-2",
-            "view": "八坊十三巷灯笼街巷夜景的独立实拍",
-            "caption": "据实拍生成 · 八坊十三巷灯笼街巷夜景的独立实拍",
-            "actual_subject": "实际对象为临夏八坊十三巷街巷；仅作住宿片区周边参考，不表示某家酒店、餐馆或夜间营业承诺",
-            "source_url": "https://ydyl.gansu.gov.cn/gsydyl/spgs/slgsspgs/202605/t20260511_36243.html",
-            "status": "generated_verified"
+            "subject": "临夏市中心住宿片区",
+            "view": "最终选定酒店的真实门牌与外立面，未落实前不展示虚构客房",
+            "asset_id": null,
+            "caption": "最终选定酒店的真实门牌与外立面，未落实前不展示虚构客房；需独立实拍后重绘",
+            "status": "reference_required"
           }
         ],
         "source_urls": [
-          "https://uri.amap.com/search?keyword=%E4%B8%B4%E5%A4%8F%E5%B8%82%20%E7%BA%A2%E5%9B%AD%E8%B7%AF%20%E5%9B%A2%E7%BB%93%E8%B7%AF&callnative=0"
+          "https://uri.amap.com/search?keyword=%E4%B8%B4%E5%A4%8F%E5%B8%82%20%E7%BA%A2%E5%9B%AD%E8%B7%AF%20%E5%9B%A2%E7%BB%93%E8%B7%AF&callnative=1&src=qinggan-shanhu-roadbook"
         ],
         "source_note": "地图仅供临夏市中心道路片区位置查询。酒店尚待规划者另选，无已确认门店或可订房态的断言。"
       }
@@ -4577,7 +4674,7 @@
         "links": [
           {
             "label": "高德查址",
-            "url": "https://uri.amap.com/search?keyword=%E9%BB%84%E6%B2%B3%E6%AF%8D%E4%BA%B2%E9%9B%95%E5%A1%91%20%E5%85%B0%E5%B7%9E%E5%B8%82%E4%B8%83%E9%87%8C%E6%B2%B3%E5%8C%BA%E6%BB%A8%E6%B2%B3%E4%B8%AD%E8%B7%AF%EF%BC%8C%E5%B0%8F%E8%A5%BF%E6%B9%96%E5%85%AC%E5%9B%AD%E5%8C%97%E4%BE%A7%E9%BB%84%E6%B2%B3%E5%8D%97%E5%B2%B8&callnative=0"
+            "url": "https://uri.amap.com/search?keyword=%E9%BB%84%E6%B2%B3%E6%AF%8D%E4%BA%B2%E9%9B%95%E5%A1%91%20%E5%85%B0%E5%B7%9E%E5%B8%82%E4%B8%83%E9%87%8C%E6%B2%B3%E5%8C%BA%E6%BB%A8%E6%B2%B3%E4%B8%AD%E8%B7%AF%EF%BC%8C%E5%B0%8F%E8%A5%BF%E6%B9%96%E5%85%AC%E5%9B%AD%E5%8C%97%E4%BE%A7%E9%BB%84%E6%B2%B3%E5%8D%97%E5%B2%B8&callnative=1&src=qinggan-shanhu-roadbook"
           }
         ],
         "source_urls": [
@@ -4586,20 +4683,20 @@
         ],
         "image_plan": [
           {
+            "subject": "兰州黄河母亲雕塑",
+            "view": "母亲与婴儿雕塑正侧面全貌，黄河在背景",
             "asset_id": "mother-1",
-            "view": "广场正前偏左全景：花坛、母子雕塑、柳树与城市背景",
-            "caption": "据实拍生成 · 水彩旅行写生 · 广场正前偏左全景：花坛、母子雕塑、柳树与城市背景",
-            "actual_subject": "兰州黄河母亲雕塑及前方花坛，历史实拍所示景观",
-            "source_url": "https://www.gswbj.gov.cn/a/2025/02/24/24159.html",
-            "status": "generated_verified"
+            "caption": "母亲与婴儿雕塑正侧面全貌，黄河在背景；需对应实拍后重绘",
+            "status": "generation_pending",
+            "actual_subject": "兰州黄河母亲雕塑"
           },
           {
+            "subject": "兰州黄河母亲雕塑",
+            "view": "从步行广场看雕塑基座水纹与人物细部",
             "asset_id": "mother-2",
-            "view": "雕塑正前近景：母子形象与前景绿篱",
-            "caption": "据实拍生成 · 水彩旅行写生 · 雕塑正前近景：母子形象与前景绿篱",
-            "actual_subject": "兰州黄河母亲粉色花岗岩母子雕塑",
-            "source_url": "https://www.xinhuanet.com/2021-05/09/c_1127425451.htm",
-            "status": "generated_verified"
+            "caption": "从步行广场看雕塑基座水纹与人物细部；需独立实拍后重绘",
+            "status": "generation_pending",
+            "actual_subject": "兰州黄河母亲雕塑"
           }
         ],
         "exclusive_group": "lanzhou-d1-evening-choice"
@@ -4639,7 +4736,7 @@
         "links": [
           {
             "label": "高德查址",
-            "url": "https://uri.amap.com/search?keyword=%E7%99%BD%E5%A1%94%E5%B1%B1%E5%85%AC%E5%9B%AD%E8%BF%91%E5%A4%84%E5%8F%B0%E5%9C%B0%20%E5%85%B0%E5%B7%9E%E5%B8%82%E5%9F%8E%E5%85%B3%E5%8C%BA%E5%8C%97%E6%BB%A8%E6%B2%B3%E4%B8%AD%E8%B7%AF%E7%99%BD%E5%A1%94%E5%B1%B1%E5%85%AC%E5%9B%AD%EF%BC%8C%E4%B8%AD%E5%B1%B1%E6%A1%A5%E5%8C%97%E4%BE%A7&callnative=0"
+            "url": "https://uri.amap.com/search?keyword=%E7%99%BD%E5%A1%94%E5%B1%B1%E5%85%AC%E5%9B%AD%E8%BF%91%E5%A4%84%E5%8F%B0%E5%9C%B0%20%E5%85%B0%E5%B7%9E%E5%B8%82%E5%9F%8E%E5%85%B3%E5%8C%BA%E5%8C%97%E6%BB%A8%E6%B2%B3%E4%B8%AD%E8%B7%AF%E7%99%BD%E5%A1%94%E5%B1%B1%E5%85%AC%E5%9B%AD%EF%BC%8C%E4%B8%AD%E5%B1%B1%E6%A1%A5%E5%8C%97%E4%BE%A7&callnative=1&src=qinggan-shanhu-roadbook"
           }
         ],
         "source_urls": [
@@ -4648,20 +4745,20 @@
         ],
         "image_plan": [
           {
-            "asset_id": "baita-2",
-            "view": "较低层牌楼正面仰视：彩绘梁柱与中央上行石阶",
-            "caption": "据实拍生成 · 水彩旅行写生 · 较低层牌楼正面仰视：彩绘梁柱与中央上行石阶",
-            "actual_subject": "兰州白塔山公园牌楼与较低层建筑景观",
-            "source_url": "https://gs.ifeng.com/c/88ri4r128rt",
-            "status": "generated_verified"
+            "subject": "兰州白塔山公园",
+            "view": "从中山桥北岸看山门、坡路与白塔的实际关系",
+            "asset_id": "baita-1",
+            "caption": "从中山桥北岸看山门、坡路与白塔的实际关系；需对应实拍后重绘",
+            "status": "generation_pending",
+            "actual_subject": "兰州白塔山公园"
           },
           {
-            "asset_id": "baita-1",
-            "view": "白塔前低角度仰视竖幅：塔身、圆基与碑石",
-            "caption": "据实拍生成 · 水彩旅行写生 · 白塔前低角度仰视竖幅：塔身、圆基与碑石",
-            "actual_subject": "兰州白塔山较高处的白塔近景，需继续登高，非近台地范围",
-            "source_url": "https://k.sina.cn/article_5097050290_12fced0b2001001asy.html",
-            "status": "generated_verified"
+            "subject": "兰州白塔山公园",
+            "view": "白塔山近处台地朝黄河中山桥方向的独立视角",
+            "asset_id": "baita-2",
+            "caption": "白塔山近处台地朝黄河中山桥方向的独立视角；需独立实拍后重绘",
+            "status": "generation_pending",
+            "actual_subject": "兰州白塔山公园"
           }
         ],
         "exclusive_group": "lanzhou-d1-evening-choice"
@@ -4701,7 +4798,7 @@
         "links": [
           {
             "label": "高德查址",
-            "url": "https://uri.amap.com/search?keyword=%E7%94%98%E8%82%83%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86%20%E5%85%B0%E5%B7%9E%E5%B8%82%E4%B8%83%E9%87%8C%E6%B2%B3%E5%8C%BA%E8%A5%BF%E6%B4%A5%E8%A5%BF%E8%B7%AF3%E5%8F%B7&callnative=0"
+            "url": "https://uri.amap.com/search?keyword=%E7%94%98%E8%82%83%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86%20%E5%85%B0%E5%B7%9E%E5%B8%82%E4%B8%83%E9%87%8C%E6%B2%B3%E5%8C%BA%E8%A5%BF%E6%B4%A5%E8%A5%BF%E8%B7%AF3%E5%8F%B7&callnative=1&src=qinggan-shanhu-roadbook"
           }
         ],
         "source_urls": [
@@ -4710,20 +4807,20 @@
         ],
         "image_plan": [
           {
+            "subject": "甘肃省博物馆",
+            "view": "甘肃省博物馆公众入口与馆名外观",
             "asset_id": "gansu-museum-1",
-            "view": "从台阶下正看中部竖窗、门廊与两侧蓝色玻璃",
-            "caption": "据实拍生成 · 从台阶下正看中部竖窗、门廊与两侧蓝色玻璃",
-            "actual_subject": "甘肃省博物馆历史入口外观，门头横幅为原片当时陈设，不代表当前展览",
-            "source_url": "https://www.chinadiscovery.com/lanzhou-tours/lanzhou-attractions.html",
-            "status": "generated_verified"
+            "caption": "甘肃省博物馆公众入口与馆名外观；需对应实拍后重绘",
+            "status": "generation_pending",
+            "actual_subject": "甘肃省博物馆"
           },
           {
+            "subject": "甘肃省博物馆",
+            "view": "获准拍摄的彩陶/丝路展厅独立角度，不虚构铜奔马当日展出位置",
             "asset_id": "gansu-museum-2",
-            "view": "以刻字粗石牌为前景、馆舍与国旗为后景的独立角度",
-            "caption": "据实拍生成 · 以刻字粗石牌为前景、馆舍与国旗为后景的独立角度",
-            "actual_subject": "兰州甘肃省博物馆门前石刻铭牌与历史建筑，非室内展厅",
-            "source_url": "https://jiu.ifeng.com/c/87HLJleWEoN",
-            "status": "generated_verified"
+            "caption": "获准拍摄的彩陶/丝路展厅独立角度，不虚构铜奔马当日展出位置；需独立实拍后重绘",
+            "status": "generation_pending",
+            "actual_subject": "甘肃省博物馆"
           }
         ],
         "exclusive_group": "lanzhou-d1-evening-choice",
@@ -4766,7 +4863,7 @@
         "links": [
           {
             "label": "高德查址",
-            "url": "https://uri.amap.com/search?keyword=%E6%A1%91%E7%A7%91%E6%B9%BF%E5%9C%B0%E4%B8%8E%E8%8D%89%E5%8E%9F%E5%BC%80%E6%94%BE%E6%AD%A5%E9%81%93%20%E5%A4%8F%E6%B2%B3%E5%8E%BF%E6%A1%91%E7%A7%91%E9%95%87%E6%96%B9%E5%90%91%EF%BC%8C%E6%A1%91%E7%A7%91%E6%B9%BF%E5%9C%B0/%E8%8D%89%E5%8E%9F%E5%AE%9E%E9%99%85%E5%BC%80%E6%94%BE%E6%AD%A5%E9%81%93%E5%85%A5%E5%8F%A3&callnative=0"
+            "url": "https://uri.amap.com/search?keyword=%E6%A1%91%E7%A7%91%E6%B9%BF%E5%9C%B0%E4%B8%8E%E8%8D%89%E5%8E%9F%E5%BC%80%E6%94%BE%E6%AD%A5%E9%81%93%20%E5%A4%8F%E6%B2%B3%E5%8E%BF%E6%A1%91%E7%A7%91%E9%95%87%E6%96%B9%E5%90%91%EF%BC%8C%E6%A1%91%E7%A7%91%E6%B9%BF%E5%9C%B0%2F%E8%8D%89%E5%8E%9F%E5%AE%9E%E9%99%85%E5%BC%80%E6%94%BE%E6%AD%A5%E9%81%93%E5%85%A5%E5%8F%A3&callnative=1&src=qinggan-shanhu-roadbook"
           }
         ],
         "source_urls": [
@@ -4774,20 +4871,20 @@
         ],
         "image_plan": [
           {
+            "subject": "夏河桑科草原与湿地",
+            "view": "桑科草甸、河谷与云影宽幅",
             "asset_id": "sangke",
-            "view": "低视点草丛黄花、草甸与低丘远景",
-            "caption": "据实拍生成 · 水彩旅行写生 · 低视点草丛黄花、草甸与低丘远景",
-            "actual_subject": "桑科草原低丘与夏季花草",
-            "source_url": "https://grassland.china.com.cn/2015-07/14/content_8067037_8.htm",
-            "status": "generated_verified"
+            "caption": "桑科草甸、河谷与云影宽幅；据实拍生成",
+            "status": "existing_generated",
+            "actual_subject": "夏河桑科草原与湿地"
           },
           {
-            "asset_id": "sangke-second",
-            "view": "桑科草原羊群与群山的独立地面视角",
-            "caption": "据实拍生成 · 桑科草原羊群与群山的独立地面视角",
-            "actual_subject": "桑科草原实际羊群草坡视角，与花草前景主图不同；不代表可进入私人牧场或可投喂牲畜",
-            "source_url": "https://www.xiahe.gov.cn/info/3246/40321.htm",
-            "status": "generated_verified"
+            "subject": "夏河桑科草原与湿地",
+            "view": "桑科湿地开放栈道与水面近景，不用甘加崖壁替代",
+            "asset_id": null,
+            "caption": "桑科湿地开放栈道与水面近景，不用甘加崖壁替代；需独立实拍后重绘",
+            "status": "reference_required",
+            "actual_subject": "夏河桑科草原与湿地"
           }
         ],
         "exclusive_group": "xiahe-d3-grass-choice",
@@ -4828,7 +4925,7 @@
         "links": [
           {
             "label": "高德查址",
-            "url": "https://uri.amap.com/search?keyword=%E5%90%BE%E5%B1%AF%E4%B8%8B%E5%AF%BA%E4%B8%8E%E5%90%BE%E5%B1%AF%E6%9D%91%20%E9%9D%92%E6%B5%B7%E7%9C%81%E9%BB%84%E5%8D%97%E5%B7%9E%E5%90%8C%E4%BB%81%E5%B8%82%E9%9A%86%E5%8A%A1%E6%B2%B3%E4%B8%9C%E5%B2%B8%E5%90%BE%E5%B1%AF%E4%B8%8B%E5%BA%84&callnative=0"
+            "url": "https://uri.amap.com/search?keyword=%E5%90%BE%E5%B1%AF%E4%B8%8B%E5%AF%BA%E4%B8%8E%E5%90%BE%E5%B1%AF%E6%9D%91%20%E9%9D%92%E6%B5%B7%E7%9C%81%E9%BB%84%E5%8D%97%E5%B7%9E%E5%90%8C%E4%BB%81%E5%B8%82%E9%9A%86%E5%8A%A1%E6%B2%B3%E4%B8%9C%E5%B2%B8%E5%90%BE%E5%B1%AF%E4%B8%8B%E5%BA%84&callnative=1&src=qinggan-shanhu-roadbook"
           }
         ],
         "source_urls": [
@@ -4837,20 +4934,20 @@
         ],
         "image_plan": [
           {
+            "subject": "同仁吾屯下寺",
+            "view": "吾屯下寺真实外院、塔与入口完整关系",
             "asset_id": "wutun-1",
-            "view": "庭院左侧斜望主殿外观、白布门帘与石阶",
-            "caption": "据实拍生成 · 水彩旅行写生 · 庭院左侧斜望主殿外观、白布门帘与石阶",
-            "actual_subject": "同仁吾屯下寺主殿庭院历史外观，不表示当前开放状态",
-            "source_url": "https://www.fjdh.cn/ffzt/fjhy/ahsy2013/05/131227242434.html",
-            "status": "generated_verified"
+            "caption": "吾屯下寺真实外院、塔与入口完整关系；需对应实拍后重绘",
+            "status": "generation_pending",
+            "actual_subject": "同仁吾屯下寺"
           },
           {
+            "subject": "同仁吾屯下寺",
+            "view": "经许可的吾屯下寺彩绘/唐卡工艺独立细节，严禁隆务寺照片混用",
             "asset_id": "wutun-2",
-            "view": "庭院侧面纵深：带小亭顶的佛像、低层彩绘廊房与花圃",
-            "caption": "据实拍生成 · 水彩旅行写生 · 庭院侧面纵深：带小亭顶的佛像、低层彩绘廊房与花圃",
-            "actual_subject": "同仁吾屯下寺庭院佛像廊历史实拍",
-            "source_url": "https://www.fjdh.cn/ffzt/fjhy/ahsy2013/05/131227242434.html",
-            "status": "generated_verified"
+            "caption": "经许可的吾屯下寺彩绘/唐卡工艺独立细节，严禁隆务寺照片混用；需独立实拍后重绘",
+            "status": "generation_pending",
+            "actual_subject": "同仁吾屯下寺"
           }
         ],
         "exclusive_group": "tongren-d4-culture-choice"
@@ -4891,30 +4988,30 @@
         "links": [
           {
             "label": "高德查址",
-            "url": "https://uri.amap.com/search?keyword=%E9%9D%92%E6%B5%B7%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86%20%E8%A5%BF%E5%AE%81%E5%B8%82%E5%9F%8E%E8%A5%BF%E5%8C%BA%E8%A5%BF%E5%85%B3%E5%A4%A7%E8%A1%9758%E5%8F%B7%EF%BC%8C%E6%96%B0%E5%AE%81%E5%B9%BF%E5%9C%BA%E4%B8%9C%E4%BE%A7&callnative=0"
+            "url": "https://uri.amap.com/search?keyword=%E9%9D%92%E6%B5%B7%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86%20%E8%A5%BF%E5%AE%81%E5%B8%82%E5%9F%8E%E8%A5%BF%E5%8C%BA%E8%A5%BF%E5%85%B3%E5%A4%A7%E8%A1%9758%E5%8F%B7%EF%BC%8C%E6%96%B0%E5%AE%81%E5%B9%BF%E5%9C%BA%E4%B8%9C%E4%BE%A7&callnative=1&src=qinggan-shanhu-roadbook"
           }
         ],
         "source_urls": [
           "https://www.qhnews.com/newscenter/system/2026/10/09/030619183.shtml",
           "https://www.qhnews.com/newscenter/system/2026/06/29/030575707.shtml",
-          "https://ditu.amap.com/place/B0GUBRPRRN"
+          "https://uri.amap.com/marker?poiid=B0GUBRPRRN&src=qinggan-shanhu-roadbook&callnative=1"
         ],
         "image_plan": [
           {
+            "subject": "青海省博物馆",
+            "view": "西关大街58号馆舍与新宁广场关系",
             "asset_id": "qinghai-museum-1",
-            "view": "建筑左前方斜望：主楼、立柱、石阶与前方花坛",
-            "caption": "据实拍生成 · 水彩旅行写生 · 建筑左前方斜望：主楼、立柱、石阶与前方花坛",
-            "actual_subject": "西宁青海省博物馆历史外观，非青藏高原藏文化博物院",
-            "source_url": "https://www.keguanjp.com/kgjp_jiaoliu/kgjp_jl_renwu/pt20210817000002.html",
-            "status": "generated_verified"
+            "caption": "西关大街58号馆舍与新宁广场关系；需对应实拍后重绘",
+            "status": "generation_pending",
+            "actual_subject": "青海省博物馆"
           },
           {
+            "subject": "青海省博物馆",
+            "view": "获准拍摄的青海历史/考古展厅独立视角，不能用藏文化博物院替代",
             "asset_id": "qinghai-museum-2",
-            "view": "建筑右前方斜望：主楼、右侧翼楼、广场与冬季植被",
-            "caption": "据实拍生成 · 水彩旅行写生 · 建筑右前方斜望：主楼、右侧翼楼、广场与冬季植被",
-            "actual_subject": "西宁青海省博物馆历史冬季外观，非青藏高原藏文化博物院",
-            "source_url": "https://touch.travel.qunar.com/comment/10157520556",
-            "status": "generated_verified"
+            "caption": "获准拍摄的青海历史/考古展厅独立视角，不能用藏文化博物院替代；需独立实拍后重绘",
+            "status": "generation_pending",
+            "actual_subject": "青海省博物馆"
           }
         ],
         "exclusive_group": "xining-cultural-museum-choice",
@@ -4969,7 +5066,7 @@
         "links": [
           {
             "label": "高德查址",
-            "url": "https://uri.amap.com/search?keyword=%E6%B0%B4%E4%BA%95%E5%B7%B7%C2%B7%E5%B7%B7%E4%B8%AD%E4%BA%95%20%E8%A5%BF%E5%AE%81%E5%B8%82%E5%9F%8E%E4%B8%AD%E5%8C%BA%E6%B0%B4%E4%BA%95%E5%B7%B7%E5%8C%97%E5%8F%A3%E8%A5%BF%E4%BE%A7%E5%B7%B7%E4%B8%AD%E4%BA%95%E9%9B%86%E5%B8%82&callnative=0"
+            "url": "https://uri.amap.com/search?keyword=%E6%B0%B4%E4%BA%95%E5%B7%B7%C2%B7%E5%B7%B7%E4%B8%AD%E4%BA%95%20%E8%A5%BF%E5%AE%81%E5%B8%82%E5%9F%8E%E4%B8%AD%E5%8C%BA%E6%B0%B4%E4%BA%95%E5%B7%B7%E5%8C%97%E5%8F%A3%E8%A5%BF%E4%BE%A7%E5%B7%B7%E4%B8%AD%E4%BA%95%E9%9B%86%E5%B8%82&callnative=1&src=qinggan-shanhu-roadbook"
           }
         ],
         "source_urls": [
@@ -4978,20 +5075,20 @@
         ],
         "image_plan": [
           {
+            "subject": "西宁水井巷北口与巷中井",
+            "view": "水井巷北口西侧真实街口与巷中井招牌",
             "asset_id": "shuijing-1",
-            "view": "从门外斜看水井巷老集市蓝边招牌、砖墙与玻璃门",
-            "caption": "据实拍生成 · 从门外斜看水井巷老集市蓝边招牌、砖墙与玻璃门",
-            "actual_subject": "青海新闻网2024-12报道的西宁巷中井老集市入口；非水井巷旧牌坊",
-            "source_url": "https://www.qhnews.com/index/system/2024/12/30/030327639.shtml",
-            "status": "generated_verified"
+            "caption": "水井巷北口西侧真实街口与巷中井招牌；需对应实拍后重绘",
+            "status": "generation_pending",
+            "actual_subject": "西宁水井巷北口与巷中井"
           },
           {
+            "subject": "西宁水井巷北口与巷中井",
+            "view": "巷中井室内实际店招与用餐空间另一角度，不借用莫家街",
             "asset_id": "shuijing-2",
-            "view": "外部楼梯、三字方招牌与食堂店招的独立街面视角",
-            "caption": "据实拍生成 · 外部楼梯、三字方招牌与食堂店招的独立街面视角",
-            "actual_subject": "青海新闻网2024-12报道的水井巷巷中井外立面店招与楼梯；不是室内场景",
-            "source_url": "https://www.qhnews.com/newscenter/system/2024/12/28/030326517.shtml",
-            "status": "generated_verified"
+            "caption": "巷中井室内实际店招与用餐空间另一角度，不借用莫家街；需独立实拍后重绘",
+            "status": "generation_pending",
+            "actual_subject": "西宁水井巷北口与巷中井"
           }
         ],
         "alternative_route_use": {
@@ -5042,7 +5139,7 @@
         "links": [
           {
             "label": "高德查址",
-            "url": "https://uri.amap.com/search?keyword=%E9%BB%91%E9%A9%AC%E6%B2%B3%E6%99%AF%E5%8C%BA%E6%AD%A3%E8%A7%84%E8%A7%82%E6%99%AF%E7%82%B9%20%E5%85%B1%E5%92%8C%E5%8E%BF%E9%BB%91%E9%A9%AC%E6%B2%B3%E9%9B%86%E9%95%87%E4%BB%A5%E8%A5%BF%E7%BA%A62%E5%85%AC%E9%87%8C%E7%9A%84%E9%9D%92%E6%B5%B7%E6%B9%96%E6%B2%BF%E5%B2%B8%EF%BC%8C%E6%99%AF%E5%8C%BA%E6%B8%B8%E5%AE%A2%E6%9C%8D%E5%8A%A1%E9%A9%BF%E7%AB%99&callnative=0"
+            "url": "https://uri.amap.com/search?keyword=%E9%BB%91%E9%A9%AC%E6%B2%B3%E6%99%AF%E5%8C%BA%E6%AD%A3%E8%A7%84%E8%A7%82%E6%99%AF%E7%82%B9%20%E5%85%B1%E5%92%8C%E5%8E%BF%E9%BB%91%E9%A9%AC%E6%B2%B3%E9%9B%86%E9%95%87%E4%BB%A5%E8%A5%BF%E7%BA%A62%E5%85%AC%E9%87%8C%E7%9A%84%E9%9D%92%E6%B5%B7%E6%B9%96%E6%B2%BF%E5%B2%B8%EF%BC%8C%E6%99%AF%E5%8C%BA%E6%B8%B8%E5%AE%A2%E6%9C%8D%E5%8A%A1%E9%A9%BF%E7%AB%99&callnative=1&src=qinggan-shanhu-roadbook"
           }
         ],
         "source_urls": [
@@ -5051,20 +5148,20 @@
         ],
         "image_plan": [
           {
+            "subject": "青海湖黑马河正规观景点",
+            "view": "黑马河湖岸日出真实全景，仅为天气与场景参考",
             "asset_id": "heimahe",
-            "view": "西岸平视向东看日出、湖面与岸边人群",
-            "caption": "据实拍生成 · 水彩旅行写生 · 西岸平视向东看日出、湖面与岸边人群",
-            "actual_subject": "青海湖黑马河日出报道实拍湖岸场景，不保证实时天气",
-            "source_url": "https://www.qhnews.com/qhly/system/2025/06/06/030405372.shtml",
-            "status": "generated_verified"
+            "caption": "黑马河湖岸日出真实全景，仅为天气与场景参考；据实拍生成",
+            "status": "existing_generated",
+            "actual_subject": "青海湖黑马河正规观景点"
           },
           {
-            "asset_id": "heimahe-second",
-            "view": "黑马河生态观景点湖岸与设施的航拍独立视角",
-            "caption": "据实拍生成 · 黑马河生态观景点湖岸与设施的航拍独立视角",
-            "actual_subject": "实际为黑马河生态观景点航拍，和原黑马河日出图为独立视角；历史景观参考不作导航、入口布局或无人机许可证明",
-            "source_url": "https://www.tibet3.com/news/zangqu/qh/2026-07/07/content_500495908.html",
-            "status": "generated_verified"
+            "subject": "青海湖黑马河正规观景点",
+            "view": "黑马河正规游客驿站/观景步道与摆渡口另一角度",
+            "asset_id": null,
+            "caption": "黑马河正规游客驿站/观景步道与摆渡口另一角度；需独立实拍后重绘",
+            "status": "reference_required",
+            "actual_subject": "青海湖黑马河正规观景点"
           }
         ],
         "gallery_notice": "当前仅首幅有同主体实拍重绘参考；第二幅独立视角待补，不得把裁切或镜像当成另一视角。"
